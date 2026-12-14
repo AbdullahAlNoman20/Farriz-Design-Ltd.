@@ -1,0 +1,50 @@
+[
+ {
+  "orderId": "ord-005",
+  "date": "2026-02-01",
+  "requestedBy": "Rafiq Hasan",
+  "status": "Received",
+  "items": [
+   {
+    "_id": "q1",
+    "type": "Yarn",
+    "item": "Acrylic blend",
+    "color": "Black",
+    "unit": "kg",
+    "reqQty": 800,
+    "issuedQty": 800,
+    "balance": 0
+   }
+  ],
+  "id": "mat-001",
+  "reqNo": "REQ-00001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ },
+ {
+  "orderId": "ord-016",
+  "date": "2026-12-10",
+  "requestedBy": "Rafiq Hasan",
+  "status": "Ordered",
+  "items": [
+   {
+    "_id": "q2",
+    "type": "Yarn",
+    "item": "Viscose/Nylon",
+    "color": "Ecru",
+    "unit": "kg",
+    "reqQty": 900,
+    "issuedQty": 0,
+    "balance": 900
+   }
+  ],
+  "id": "mat-002",
+  "reqNo": "REQ-00002",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ }
+]

@@ -1,0 +1,932 @@
+[
+ {
+  "row": 5,
+  "style": "6442X - Tank top",
+  "po": "R8420",
+  "cust": "CITI TRENDS",
+  "newpo": true,
+  "desc": "S/l abstract print top/ Wideleg pant - 70% Viscose 30% Poly - 12gg",
+  "weight": "10 lbs",
+  "color": "BLACK/RUST",
+  "qty": 1500,
+  "price": 2.8,
+  "value": 4200,
+  "ship": "2026-02-02",
+  "fex": "2026-02-02",
+  "label": "SERENDIPTY BY R7",
+  "stages": [
+   {
+    "stage": "1st Fit Sample",
+    "send": "2026-01-08",
+    "rcv": "2026-01-21",
+    "comment": "AWC"
+   },
+   {
+    "stage": "PP Sample",
+    "send": "2026-02-10",
+    "rcv": "2026-02-18",
+    "comment": "Apvd"
+   },
+   {
+    "stage": "TOP Sample",
+    "send": "2026-03-02",
+    "rcv": "2026-03-14",
+    "comment": "Apvd"
+   }
+  ],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": "2026-03-01",
+   "inv": "CKCL/FDI-14/2026"
+  },
+  "ship_qty": 1512,
+  "ship_val": 4233.599999999999,
+  "short": null,
+  "excess": 12,
+  "cancel": null,
+  "special": null,
+  "pt": "Yes",
+  "pt_sent": "2026-02-03",
+  "pt_rcv": "2026-02-07",
+  "remark": null,
+  "comp": [
+   {
+    "type": "Care Label",
+    "val": "Apvd 1.13.26"
+   },
+   {
+    "type": "Shipping Mark",
+    "val": "Apvd 1.24.26"
+   },
+   {
+    "type": "Poly Bag",
+    "val": "Apvd 1.30.26"
+   }
+  ],
+  "img": "corus-CORUS-r5-c2.jpg"
+ },
+ {
+  "row": 6,
+  "style": "6443X - Pant",
+  "po": "R8420",
+  "cust": "CITI TRENDS",
+  "newpo": false,
+  "desc": null,
+  "weight": "17 lbs",
+  "color": "BLACK/RUST",
+  "qty": 1500,
+  "price": 7,
+  "value": 10500,
+  "ship": "2026-02-02",
+  "fex": null,
+  "label": null,
+  "stages": [],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": null,
+   "inv": null
+  },
+  "ship_qty": 1512,
+  "ship_val": 10584,
+  "short": null,
+  "excess": 12,
+  "cancel": null,
+  "special": null,
+  "pt": null,
+  "pt_sent": null,
+  "pt_rcv": null,
+  "remark": null,
+  "comp": [],
+  "img": null
+ },
+ {
+  "row": 7,
+  "style": "1115X - Tube Top",
+  "po": "R8424",
+  "cust": "CITI TRENDS",
+  "newpo": true,
+  "desc": "Chevron tube/ Chevron Skirt - 100% Acrylic Cotton like 2/27 With lining -  12gg",
+  "weight": "5 lbs",
+  "color": "NEUTRAL COMBO",
+  "qty": 1800,
+  "price": 2.5,
+  "value": 4500,
+  "ship": "2026-02-02",
+  "fex": "2026-02-02",
+  "label": "SERENDIPTY BY R7",
+  "stages": [
+   {
+    "stage": "1st Fit Sample",
+    "send": "2026-01-08",
+    "rcv": null,
+    "comment": null
+   },
+   {
+    "stage": "PP Sample",
+    "send": "2026-02-06",
+    "rcv": "2026-02-14",
+    "comment": "Not Apvd"
+   },
+   {
+    "stage": "2nd PP Sample",
+    "send": "2026-02-19",
+    "rcv": "2026-03-05",
+    "comment": "Apvd"
+   },
+   {
+    "stage": "TOP Sample",
+    "send": "2026-03-06",
+    "rcv": "2026-03-30",
+    "comment": "Apvd"
+   }
+  ],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": null,
+   "inv": null
+  },
+  "ship_qty": 1854,
+  "ship_val": 4635,
+  "short": null,
+  "excess": 54,
+  "cancel": null,
+  "special": null,
+  "pt": null,
+  "pt_sent": null,
+  "pt_rcv": null,
+  "remark": null,
+  "comp": [],
+  "img": "corus-CORUS-r7-c2.jpg"
+ },
+ {
+  "row": 8,
+  "style": "1116X - Skirt",
+  "po": "R8424",
+  "cust": "CITI TRENDS",
+  "newpo": false,
+  "desc": null,
+  "weight": "10.70 lbs",
+  "color": "NEUTRAL COMBO",
+  "qty": 1800,
+  "price": 6,
+  "value": 10800,
+  "ship": "2026-02-02",
+  "fex": null,
+  "label": null,
+  "stages": [],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": null,
+   "inv": null
+  },
+  "ship_qty": 1854,
+  "ship_val": 11124,
+  "short": null,
+  "excess": 54,
+  "cancel": null,
+  "special": null,
+  "pt": null,
+  "pt_sent": null,
+  "pt_rcv": null,
+  "remark": null,
+  "comp": [],
+  "img": null
+ },
+ {
+  "row": 9,
+  "style": 1606,
+  "po": "R8440",
+  "cust": "RAINBOW",
+  "newpo": true,
+  "desc": "S/L RIB BOW PLEATED,  70% VISCOSE, 30% POLY, 12gg",
+  "weight": "8 lbs",
+  "color": "BLACK",
+  "qty": 1200,
+  "price": 4,
+  "value": 4800,
+  "ship": "2026-02-23",
+  "fex": "2026-02-20",
+  "label": "TRENDY THREADS",
+  "stages": [
+   {
+    "stage": "1st Fit Sample",
+    "send": "2026-01-16",
+    "rcv": "2026-01-28",
+    "comment": "Apvd"
+   },
+   {
+    "stage": "PP Sample",
+    "send": "2026-02-23",
+    "rcv": "2026-03-07",
+    "comment": "Apvd"
+   },
+   {
+    "stage": "TOP Sample",
+    "send": "2026-03-08",
+    "rcv": null,
+    "comment": null
+   }
+  ],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": "2026-03-08",
+   "inv": "CKCL/FDI-18/2026"
+  },
+  "ship_qty": 1224,
+  "ship_val": 4896,
+  "short": null,
+  "excess": 24,
+  "cancel": null,
+  "special": "have 5/Pcs satine bow",
+  "pt": "Yes",
+  "pt_sent": "2026-01-24",
+  "pt_rcv": "2026-02-10",
+  "remark": null,
+  "comp": [
+   {
+    "type": "Shipping Mark",
+    "val": "Apvd 2.5.26"
+   },
+   {
+    "type": "Poly Bag",
+    "val": "Apvd 2.17.26"
+   }
+  ],
+  "img": "corus-CORUS-r9-c2.jpg"
+ },
+ {
+  "row": 12,
+  "style": 1571,
+  "po": "R8447",
+  "cust": "RAINBOW",
+  "newpo": true,
+  "desc": "KNIT TUBE GEOMETRIC MAXI - 70% Viscose 30% Poly - 12gg",
+  "weight": "9.50 lbs",
+  "color": "OFF WHITE/ BLACK",
+  "qty": 1800,
+  "price": 4.5,
+  "value": 8100,
+  "ship": "2026-04-06",
+  "fex": "2026-03-30",
+  "label": "TRENDY THREADS",
+  "stages": [
+   {
+    "stage": "1st Fit Sample",
+    "send": "2026-02-19",
+    "rcv": "2026-03-05",
+    "comment": "Apvd"
+   },
+   {
+    "stage": "PP Sample",
+    "send": "2026-03-12",
+    "rcv": "2026-03-30",
+    "comment": "AWC"
+   },
+   {
+    "stage": "2nd PP Sample",
+    "send": "2026-04-06",
+    "rcv": "2026-04-15",
+    "comment": "Apvd"
+   },
+   {
+    "stage": "TOP Sample",
+    "send": "2026-04-23",
+    "rcv": "2026-05-05",
+    "comment": "Apvd"
+   }
+  ],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": "2026-04-04",
+   "inv": "CKCL/FDI-46/2026"
+  },
+  "ship_qty": 1824,
+  "ship_val": 8208,
+  "short": null,
+  "excess": 24,
+  "cancel": null,
+  "special": null,
+  "pt": "Yes",
+  "pt_sent": "2026-03-05",
+  "pt_rcv": "2026-04-02",
+  "remark": null,
+  "comp": [
+   {
+    "type": "Care Label",
+    "val": "Apvd 3.5.26"
+   },
+   {
+    "type": "Shipping Mark",
+    "val": "Apvd 4.2.26"
+   },
+   {
+    "type": "Poly Bag",
+    "val": "3.31.26"
+   }
+  ],
+  "img": "corus-CORUS-r12-c2.jpg"
+ },
+ {
+  "row": 13,
+  "style": "1571X",
+  "po": "R8448",
+  "cust": null,
+  "newpo": true,
+  "desc": null,
+  "weight": "11.50 lbs",
+  "color": "OFF WHITE/ BLACK",
+  "qty": 600,
+  "price": 4.9,
+  "value": 2940,
+  "ship": null,
+  "fex": null,
+  "label": null,
+  "stages": [
+   {
+    "stage": "1st Fit Sample",
+    "send": null,
+    "rcv": "2026-03-05",
+    "comment": "not Apvd"
+   },
+   {
+    "stage": "2nd Fit Sample",
+    "send": "2026-03-12",
+    "rcv": "2026-03-30",
+    "comment": "AWC"
+   }
+  ],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": null,
+   "inv": null
+  },
+  "ship_qty": 624,
+  "ship_val": 3057.6000000000004,
+  "short": null,
+  "excess": 24,
+  "cancel": null,
+  "special": null,
+  "pt": null,
+  "pt_sent": null,
+  "pt_rcv": null,
+  "remark": null,
+  "comp": [],
+  "img": null
+ },
+ {
+  "row": 14,
+  "style": 1556,
+  "po": "R8451",
+  "cust": "RAINBOW",
+  "newpo": true,
+  "desc": "KNIT TUBE LEAF MAXI - 70% Viscose 30% Poly - 12gg",
+  "weight": "9.50 lbs",
+  "color": "BLACK/ WHITE",
+  "qty": 1800,
+  "price": 4.5,
+  "value": 8100,
+  "ship": "2026-04-06",
+  "fex": "2026-03-30",
+  "label": "TRENDY THREADS",
+  "stages": [
+   {
+    "stage": "1st Fit Sample",
+    "send": "2026-02-19",
+    "rcv": "2026-03-05",
+    "comment": "Apvd"
+   },
+   {
+    "stage": "PP Sample",
+    "send": "2026-03-12",
+    "rcv": null,
+    "comment": null
+   },
+   {
+    "stage": "2nd PP Sample",
+    "send": "2026-04-06",
+    "rcv": "2026-04-15",
+    "comment": "Apvd"
+   },
+   {
+    "stage": "TOP Sample",
+    "send": "2026-04-23",
+    "rcv": null,
+    "comment": null
+   }
+  ],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": null,
+   "inv": null
+  },
+  "ship_qty": 1824,
+  "ship_val": 8208,
+  "short": null,
+  "excess": 24,
+  "cancel": null,
+  "special": null,
+  "pt": null,
+  "pt_sent": null,
+  "pt_rcv": null,
+  "remark": null,
+  "comp": [],
+  "img": "corus-CORUS-r14-c2.jpg"
+ },
+ {
+  "row": 15,
+  "style": "1556X",
+  "po": "R8452",
+  "cust": null,
+  "newpo": true,
+  "desc": null,
+  "weight": "11.50 lbs",
+  "color": "BLACK/ WHITE",
+  "qty": 600,
+  "price": 4.9,
+  "value": 2940,
+  "ship": null,
+  "fex": null,
+  "label": null,
+  "stages": [
+   {
+    "stage": "1st Fit Sample",
+    "send": null,
+    "rcv": "2026-03-05",
+    "comment": "not Apvd"
+   },
+   {
+    "stage": "2nd Fit Sample",
+    "send": "2026-03-12",
+    "rcv": "2026-03-30",
+    "comment": "AWC"
+   }
+  ],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": null,
+   "inv": null
+  },
+  "ship_qty": 600,
+  "ship_val": 2940,
+  "short": 0,
+  "excess": 0,
+  "cancel": 0,
+  "special": null,
+  "pt": null,
+  "pt_sent": null,
+  "pt_rcv": null,
+  "remark": null,
+  "comp": [],
+  "img": null
+ },
+ {
+  "row": 16,
+  "style": 1611,
+  "po": "R8463",
+  "cust": "RAINBOW",
+  "newpo": true,
+  "desc": "S/L MAXI BRA HARDWARE - 70% Viscose 30% Poly - 12gg",
+  "weight": "11 lbs",
+  "color": "BLACK",
+  "qty": 1200,
+  "price": 6,
+  "value": 7200,
+  "ship": "2026-04-06",
+  "fex": "2026-03-30",
+  "label": "TRENDY THREADS",
+  "stages": [
+   {
+    "stage": "1st Fit Sample",
+    "send": "2026-03-06",
+    "rcv": "2026-03-30",
+    "comment": "Apvd"
+   },
+   {
+    "stage": "PP Sample",
+    "send": "2026-04-06",
+    "rcv": "2026-04-15",
+    "comment": "Apvd"
+   },
+   {
+    "stage": "TOP Sample",
+    "send": "2026-05-07",
+    "rcv": "2026-05-20",
+    "comment": "Apvd"
+   }
+  ],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": null,
+   "inv": null
+  },
+  "ship_qty": 1188,
+  "ship_val": 7128,
+  "short": -12,
+  "excess": null,
+  "cancel": -12,
+  "special": "have 1/pcs hardware",
+  "pt": null,
+  "pt_sent": null,
+  "pt_rcv": null,
+  "remark": null,
+  "comp": [],
+  "img": "corus-CORUS-r16-c2.jpg"
+ },
+ {
+  "row": 20,
+  "style": 1069,
+  "po": "R8473",
+  "cust": "RAINBOW",
+  "newpo": true,
+  "desc": "ADJUSTABLE STRAP POINTELLE (26\" LINED), 100% Acrylic 2/32 With lining - 7gg",
+  "weight": "9.50 lbs",
+  "color": "BLACK/ WHITE",
+  "qty": 1200,
+  "price": 4.8,
+  "value": 5760,
+  "ship": "2026-04-20",
+  "fex": null,
+  "label": "TRENDY THREADS",
+  "stages": [
+   {
+    "stage": "1st Fit Sample",
+    "send": "2026-03-16",
+    "rcv": "2026-03-30",
+    "comment": "Apvd"
+   },
+   {
+    "stage": "PP Sample",
+    "send": "2026-04-11",
+    "rcv": "2026-04-18",
+    "comment": "Apvd"
+   },
+   {
+    "stage": "TOP Sample",
+    "send": "2026-05-26",
+    "rcv": null,
+    "comment": null
+   }
+  ],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": null,
+   "inv": "CKCL/FDI-72/2026"
+  },
+  "ship_qty": 1224,
+  "ship_val": 5875.2,
+  "short": null,
+  "excess": 24,
+  "cancel": null,
+  "special": "Have metal ring/slider",
+  "pt": "Yes",
+  "pt_sent": "2026-04-25",
+  "pt_rcv": "2026-05-13",
+  "remark": null,
+  "comp": [
+   {
+    "type": "Care Label",
+    "val": "Apvd 4.22.26"
+   },
+   {
+    "type": "Shipping Mark",
+    "val": "Apvd 4.22.26"
+   },
+   {
+    "type": "Poly Bag",
+    "val": "Apvd 4.23.26"
+   }
+  ],
+  "img": null
+ },
+ {
+  "row": 22,
+  "style": "1069X",
+  "po": "R8474",
+  "cust": null,
+  "newpo": true,
+  "desc": null,
+  "weight": "11.50 lbs",
+  "color": "BLACK/ WHITE",
+  "qty": 600,
+  "price": 5.3,
+  "value": 3180,
+  "ship": "2026-04-20",
+  "fex": null,
+  "label": null,
+  "stages": [],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": null,
+   "inv": null
+  },
+  "ship_qty": 600,
+  "ship_val": 3180,
+  "short": null,
+  "excess": 0,
+  "cancel": null,
+  "special": null,
+  "pt": null,
+  "pt_sent": null,
+  "pt_rcv": null,
+  "remark": null,
+  "comp": [],
+  "img": "corus-CORUS-r21-c2.jpg"
+ },
+ {
+  "row": 24,
+  "style": 7891,
+  "po": "R8489",
+  "cust": "RAINBOW",
+  "newpo": true,
+  "desc": "DAISY BOUCLE - 52% Viscose 28% Polyester 20% Nylon  2/48 PBT - 12gg",
+  "weight": "9.50 lbs",
+  "color": "BLACK/ WHITE",
+  "qty": 1200,
+  "price": 4.3,
+  "value": 5160,
+  "ship": "2026-06-01",
+  "fex": "2026-05-10",
+  "label": "TRENDY THREADS",
+  "stages": [
+   {
+    "stage": "1st Fit Sample",
+    "send": "2026-03-31",
+    "rcv": "2026-04-11",
+    "comment": "Apvd"
+   },
+   {
+    "stage": "PP Sample",
+    "send": "2026-04-30",
+    "rcv": "2026-05-13",
+    "comment": "Apvd"
+   }
+  ],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": null,
+   "inv": null
+  },
+  "ship_qty": null,
+  "ship_val": 0,
+  "short": -1200,
+  "excess": -1200,
+  "cancel": -1200,
+  "special": null,
+  "pt": null,
+  "pt_sent": "2026-05-16",
+  "pt_rcv": "2026-06-07",
+  "remark": null,
+  "comp": [
+   {
+    "type": "Care Label",
+    "val": "Apvd 4.15.26"
+   },
+   {
+    "type": "Shipping Mark",
+    "val": "Apvd 5.14.26"
+   },
+   {
+    "type": "Poly Bag",
+    "val": "Apvd 6.6.26"
+   }
+  ],
+  "img": null
+ },
+ {
+  "row": 27,
+  "style": "7891X",
+  "po": "R8490",
+  "cust": null,
+  "newpo": true,
+  "desc": null,
+  "weight": "11.50 lbs",
+  "color": "BLACK/ WHITE",
+  "qty": 600,
+  "price": 4.8,
+  "value": 2880,
+  "ship": "2026-06-01",
+  "fex": null,
+  "label": null,
+  "stages": [
+   {
+    "stage": "1st Fit Sample",
+    "send": "2026-03-18",
+    "rcv": "2026-04-04",
+    "comment": "Apvd"
+   },
+   {
+    "stage": "PP Sample",
+    "send": "2026-04-30",
+    "rcv": "2026-05-13",
+    "comment": "Apvd"
+   }
+  ],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": null,
+   "inv": null
+  },
+  "ship_qty": null,
+  "ship_val": 0,
+  "short": -600,
+  "excess": -600,
+  "cancel": -600,
+  "special": null,
+  "pt": null,
+  "pt_sent": null,
+  "pt_rcv": null,
+  "remark": null,
+  "comp": [],
+  "img": "corus-CORUS-r26-c2.jpg"
+ },
+ {
+  "row": 30,
+  "style": 6830,
+  "po": "R8672",
+  "cust": "GABES",
+  "newpo": true,
+  "desc": null,
+  "weight": "9.50 lbs",
+  "color": "Blue Flower",
+  "qty": 720,
+  "price": 4.3,
+  "value": 3096,
+  "ship": "2026-06-22",
+  "fex": "2026-05-21",
+  "label": "TRENDY THREADS",
+  "stages": [],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": null,
+   "inv": null
+  },
+  "ship_qty": null,
+  "ship_val": 0,
+  "short": -720,
+  "excess": -720,
+  "cancel": -720,
+  "special": null,
+  "pt": "No need Tix",
+  "pt_sent": null,
+  "pt_rcv": null,
+  "remark": null,
+  "comp": [],
+  "img": null
+ },
+ {
+  "row": 31,
+  "style": 7892,
+  "po": "R8491",
+  "cust": "RAINBOW",
+  "newpo": true,
+  "desc": "BOUCLE BUTTERFLY - 52%Viscose28% Polyester 20% Nylon  2/48 PBT - 12gg",
+  "weight": "9.50 lbs",
+  "color": "BLACK/ WHITE",
+  "qty": 960,
+  "price": 4.3,
+  "value": 4128,
+  "ship": "2026-06-01",
+  "fex": "2026-05-10",
+  "label": "TRENDY THREADS",
+  "stages": [
+   {
+    "stage": "1st Fit Sample",
+    "send": "2026-03-18",
+    "rcv": "2026-04-04",
+    "comment": "Apvd"
+   },
+   {
+    "stage": "PP Sample",
+    "send": "2026-04-30",
+    "rcv": "2026-05-13",
+    "comment": "Apvd"
+   }
+  ],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": null,
+   "inv": null
+  },
+  "ship_qty": null,
+  "ship_val": 0,
+  "short": -960,
+  "excess": -960,
+  "cancel": -960,
+  "special": null,
+  "pt": null,
+  "pt_sent": "2026-05-16",
+  "pt_rcv": "2026-06-07",
+  "remark": null,
+  "comp": [],
+  "img": null
+ },
+ {
+  "row": 34,
+  "style": "7892X",
+  "po": "R8492",
+  "cust": null,
+  "newpo": true,
+  "desc": null,
+  "weight": "11.50 lbs",
+  "color": "BLACK/ WHITE",
+  "qty": 480,
+  "price": 4.8,
+  "value": 2304,
+  "ship": "2026-06-01",
+  "fex": null,
+  "label": null,
+  "stages": [
+   {
+    "stage": "PP Sample",
+    "send": "2026-04-30",
+    "rcv": "2026-05-13",
+    "comment": "Apvd"
+   }
+  ],
+  "prod": {
+   "yarn": null,
+   "knit": null,
+   "link": null,
+   "fin": null,
+   "insp": null,
+   "exf": null,
+   "inv": null
+  },
+  "ship_qty": null,
+  "ship_val": 0,
+  "short": -480,
+  "excess": -480,
+  "cancel": -480,
+  "special": null,
+  "pt": null,
+  "pt_sent": null,
+  "pt_rcv": null,
+  "remark": null,
+  "comp": [],
+  "img": "corus-CORUS-r32-c2.jpg"
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "orderId": "ord-016",
+  "buyerId": "buy-002",
+  "styleNo": "2151X_2152X",
+  "itemDescription": "S/L VERTICAL STRIPE BUTTON FRONT TOP + WIDE-LEG PANT",
+  "content": "VISCOSE / NYLON",
+  "gauge": "12GG",
+  "currency": "USD",
+  "totalQty": 2400,
+  "paymentTerms": "LC at sight",
+  "version": "V2",
+  "date": "2026-08-24",
+  "status": "Negotiating",
+  "commercialPct": 2,
+  "commissionPct": 5,
+  "marginPct": 0,
+  "buyerTargetPrice": 4,
+  "items": [
+   {
+    "_id": "c1",
+    "category": "Yarn",
+    "description": "Viscose/Nylon",
+    "composition": "2/28Nm",
+    "qty": 0.3,
+    "unit": "kg",
+    "price": 9.6,
+    "basis": "per pc",
+    "perPc": 2.88
+   },
+   {
+    "_id": "c2",
+    "category": "Knitting",
+    "description": "12GG flat-knit",
+    "composition": "",
+    "qty": 1,
+    "unit": "pc",
+    "price": 0.55,
+    "basis": "per pc",
+    "perPc": 0.55
+   },
+   {
+    "_id": "c3",
+    "category": "Linking",
+    "description": "Linking & mending",
+    "composition": "",
+    "qty": 1,
+    "unit": "pc",
+    "price": 0.22,
+    "basis": "per pc",
+    "perPc": 0.22
+   },
+   {
+    "_id": "c4",
+    "category": "Finishing",
+    "description": "Wash, press, finish",
+    "composition": "",
+    "qty": 1,
+    "unit": "pc",
+    "price": 0.18,
+    "basis": "per pc",
+    "perPc": 0.18
+   },
+   {
+    "_id": "c5",
+    "category": "Trims & Accessories",
+    "description": "Labels, buttons, tags",
+    "composition": "",
+    "qty": 1,
+    "unit": "set",
+    "price": 0.14,
+    "basis": "per pc",
+    "perPc": 0.14
+   },
+   {
+    "_id": "c6",
+    "category": "Packing",
+    "description": "Poly + carton share",
+    "composition": "",
+    "qty": 1,
+    "unit": "pc",
+    "price": 0.1,
+    "basis": "per pc",
+    "perPc": 0.1
+   }
+  ],
+  "id": "cos-001",
+  "costNo": "CST-00001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "subtotalPerPc": 4.07,
+  "fobPerPc": 4.37,
+  "fobPerDz": 52.44,
+  "commissionPerPc": 0.218
+ }
+]

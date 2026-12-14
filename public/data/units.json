@@ -1,0 +1,47 @@
+[
+ {
+  "name": "pcs",
+  "status": "Active",
+  "id": "uni-001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ },
+ {
+  "name": "dzn",
+  "status": "Active",
+  "id": "uni-002",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ },
+ {
+  "name": "kg",
+  "status": "Active",
+  "id": "uni-003",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ },
+ {
+  "name": "meter",
+  "status": "Active",
+  "id": "uni-004",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ },
+ {
+  "name": "set",
+  "status": "Active",
+  "id": "uni-005",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ }
+]

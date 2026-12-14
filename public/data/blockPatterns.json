@@ -1,0 +1,62 @@
+[
+ {
+  "orderId": "ord-016",
+  "buyerId": "buy-002",
+  "styleNo": "2151X_2152X",
+  "itemDescription": "S/L VERTICAL STRIPE BUTTON FRONT TOP + WIDE-LEG PANT",
+  "season": "Spring",
+  "fit": "Regular",
+  "sizeRange": "1X-3X",
+  "gauge": "12GG",
+  "version": "V1",
+  "date": "2026-08-25",
+  "status": "In CAD",
+  "patternMaker": "Pattern Master (demo)",
+  "cadFile": "2151X_2152X_V1.dxf",
+  "baseSize": "2X",
+  "shrinkLength": 3,
+  "shrinkWidth": 2,
+  "markerWidth": 60,
+  "markerLength": 180,
+  "markerEfficiency": 82,
+  "gradingNote": "1X = base −, 3X = base +, see measurement sheet",
+  "pieces": [
+   {
+    "_id": "p1",
+    "piece": "Front body",
+    "cutQty": 1,
+    "fabric": "Viscose/Nylon",
+    "grain": "Lengthwise",
+    "length": 22,
+    "width": 18,
+    "notes": ""
+   },
+   {
+    "_id": "p2",
+    "piece": "Back body",
+    "cutQty": 1,
+    "fabric": "Viscose/Nylon",
+    "grain": "Lengthwise",
+    "length": 22,
+    "width": 18,
+    "notes": ""
+   },
+   {
+    "_id": "p3",
+    "piece": "Pant leg",
+    "cutQty": 2,
+    "fabric": "Viscose/Nylon",
+    "grain": "Lengthwise",
+    "length": 44,
+    "width": 13,
+    "notes": ""
+   }
+  ],
+  "id": "blo-001",
+  "bpNo": "BP-00001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ }
+]

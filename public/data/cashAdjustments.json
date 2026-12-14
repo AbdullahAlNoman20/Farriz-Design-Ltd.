@@ -1,0 +1,28 @@
+[
+ {
+  "type": "Cash Increase",
+  "date": "2026-11-01",
+  "amount": 5000,
+  "note": "Main cash",
+  "description": "Opening cash",
+  "id": "cas-001",
+  "txnNo": "CSH-00001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ },
+ {
+  "type": "Cash Reduce",
+  "date": "2026-11-20",
+  "amount": 400,
+  "note": "Petty cash",
+  "description": "Stationery",
+  "id": "cas-002",
+  "txnNo": "CSH-00002",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ }
+]

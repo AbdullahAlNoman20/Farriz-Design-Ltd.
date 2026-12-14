@@ -1,0 +1,40 @@
+[
+ {
+  "orderId": "ord-016",
+  "supplierId": "sup-001",
+  "category": "Yarn",
+  "orderDate": "2026-12-03",
+  "deliveryDate": "2027-01-15",
+  "paymentTerms": "LC 60 days",
+  "status": "Ordered",
+  "lines": [
+   {
+    "_id": "y1",
+    "item": "Viscose/Nylon 2/28Nm",
+    "description": "Ecru",
+    "color": "Ecru",
+    "unit": "kg",
+    "qty": 900,
+    "unitPrice": 9.5,
+    "amount": 8550
+   },
+   {
+    "_id": "y2",
+    "item": "Viscose/Nylon 2/28Nm",
+    "description": "Navy",
+    "color": "Navy",
+    "unit": "kg",
+    "qty": 300,
+    "unitPrice": 9.8,
+    "amount": 2940
+   }
+  ],
+  "id": "pur-001",
+  "poNo": "MPO-00001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "totalAmount": 11490
+ }
+]

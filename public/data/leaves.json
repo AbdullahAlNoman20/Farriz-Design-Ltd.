@@ -1,0 +1,33 @@
+[
+ {
+  "employeeId": "emp-002",
+  "type": "Casual",
+  "fromDate": "2026-12-15",
+  "toDate": "2026-12-16",
+  "reason": "Family event",
+  "status": "Pending",
+  "id": "lea-001",
+  "leaveNo": "LV-0001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "days": 2
+ },
+ {
+  "employeeId": "emp-005",
+  "type": "Sick",
+  "fromDate": "2026-11-22",
+  "toDate": "2026-11-23",
+  "reason": "Fever",
+  "status": "Approved",
+  "approvedBy": "Farriz Admin",
+  "id": "lea-002",
+  "leaveNo": "LV-0002",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "days": 2
+ }
+]

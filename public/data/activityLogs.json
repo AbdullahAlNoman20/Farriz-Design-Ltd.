@@ -1,0 +1,15 @@
+[
+ {
+  "id": "log-1",
+  "at": "2026-12-01T09:00:00.000Z",
+  "userId": "usr-admin",
+  "userName": "Farriz Admin",
+  "role": "admin",
+  "action": "created",
+  "entity": "orders",
+  "recordId": "ord-001",
+  "recordLabel": "ORD-00001",
+  "changes": [],
+  "note": "Seed import from Excel tracker"
+ }
+]

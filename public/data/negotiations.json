@@ -1,0 +1,41 @@
+[
+ {
+  "date": "2026-11-18",
+  "inquiryId": "inq-003",
+  "buyerId": "buy-003",
+  "styleNo": "DEMO-902",
+  "qty": 3600,
+  "ourPrice": 7.2,
+  "buyerCounter": 6.6,
+  "agreedPrice": 0,
+  "status": "Open",
+  "rounds": [
+   {
+    "_id": "n1",
+    "date": "2026-11-16",
+    "round": 1,
+    "ourPrice": 7.4,
+    "buyerCounter": 6.4,
+    "by": "Olivia Carter",
+    "notes": "",
+    "gap": 1
+   },
+   {
+    "_id": "n2",
+    "date": "2026-11-18",
+    "round": 2,
+    "ourPrice": 7.2,
+    "buyerCounter": 6.6,
+    "by": "Olivia Carter",
+    "notes": "",
+    "gap": 0.6
+   }
+  ],
+  "id": "neg-001",
+  "negNo": "NEG-00001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ }
+]

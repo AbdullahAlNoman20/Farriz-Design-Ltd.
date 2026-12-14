@@ -1,0 +1,60 @@
+[
+ {
+  "id": "n-1fah0w",
+  "type": "success",
+  "title": "Welcome to Farriz ERP",
+  "message": "Your workspace is ready. Fill an order once — every sheet auto-fills from it.",
+  "roles": [],
+  "userId": null,
+  "link": "",
+  "entity": "",
+  "recordId": "",
+  "changes": [],
+  "actorId": "usr-admin",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "readBy": [
+   "usr-admin"
+  ]
+ },
+ {
+  "id": "n-vu2dd9",
+  "type": "info",
+  "title": "Demo data loaded",
+  "message": "Orders, samples and approvals were imported from the merchandiser’s Excel tracker.",
+  "roles": [
+   "admin",
+   "bd_office",
+   "us_office"
+  ],
+  "userId": null,
+  "link": "",
+  "entity": "",
+  "recordId": "",
+  "changes": [],
+  "actorId": "usr-admin",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "readBy": [
+   "usr-admin"
+  ]
+ },
+ {
+  "id": "n-6d7hzs",
+  "type": "warning",
+  "title": "Samples waiting for buyer",
+  "message": "Open the Order Tracker to see samples without a buyer comment.",
+  "roles": [
+   "bd_office",
+   "us_office"
+  ],
+  "userId": null,
+  "link": "",
+  "entity": "",
+  "recordId": "",
+  "changes": [],
+  "actorId": "usr-admin",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "readBy": [
+   "usr-admin"
+  ]
+ }
+]

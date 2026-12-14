@@ -1,0 +1,1900 @@
+[
+ {
+  "orderId": "ord-001",
+  "buyerId": "buy-001",
+  "styleNo": "6442X",
+  "shipmentDate": "2026-02-02",
+  "factoryExDate": "2026-02-02",
+  "factoryId": "fac-001",
+  "tasks": [
+   {
+    "_id": "ord-00160",
+    "task": "Buyer PO received & order booked",
+    "owner": "US Office",
+    "plannedDate": "2025-12-04",
+    "actualDate": "2025-12-06",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00155",
+    "task": "Tech pack / BOM / measurement issued to factory",
+    "owner": "BD Office",
+    "plannedDate": "2025-12-09",
+    "actualDate": "2025-12-11",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00150",
+    "task": "Yarn booking & BTB LC",
+    "owner": "Sourcing",
+    "plannedDate": "2025-12-14",
+    "actualDate": "2025-12-16",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00145",
+    "task": "1st Fit sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2025-12-19",
+    "actualDate": "2025-12-21",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00140",
+    "task": "Lab dip / knit-down submitted",
+    "owner": "BD Office",
+    "plannedDate": "2025-12-24",
+    "actualDate": "2025-12-26",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00138",
+    "task": "Accessories & main label approval",
+    "owner": "Sourcing",
+    "plannedDate": "2025-12-26",
+    "actualDate": "2025-12-28",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00130",
+    "task": "PP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-01-03",
+    "actualDate": "2026-01-05",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00126",
+    "task": "Bulk yarn in-house",
+    "owner": "Factory",
+    "plannedDate": "2026-01-07",
+    "actualDate": "2026-01-09",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00124",
+    "task": "Compliance approvals (care label, shipping mark, poly, DC sticker, price ticket)",
+    "owner": "BD Office",
+    "plannedDate": "2026-01-09",
+    "actualDate": "2026-01-11",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00122",
+    "task": "PP meeting & bulk start approval",
+    "owner": "BD Office",
+    "plannedDate": "2026-01-11",
+    "actualDate": "2026-01-13",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00120",
+    "task": "Knitting start",
+    "owner": "Factory",
+    "plannedDate": "2026-01-13",
+    "actualDate": "2026-01-15",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00114",
+    "task": "Linking start",
+    "owner": "Factory",
+    "plannedDate": "2026-01-19",
+    "actualDate": "2026-01-21",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0019",
+    "task": "Finishing start",
+    "owner": "Factory",
+    "plannedDate": "2026-01-24",
+    "actualDate": "2026-01-26",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0018",
+    "task": "TOP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-01-25",
+    "actualDate": "2026-01-27",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0013",
+    "task": "Final inspection",
+    "owner": "QC",
+    "plannedDate": "2026-01-30",
+    "actualDate": "2026-02-01",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0010",
+    "task": "Ex-factory",
+    "owner": "Factory",
+    "plannedDate": "2026-02-02",
+    "actualDate": "2026-02-04",
+    "remarks": ""
+   }
+  ],
+  "id": "tna-001",
+  "tnaNo": "TNA-00001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "progress": 100,
+  "delayed": 0
+ },
+ {
+  "orderId": "ord-002",
+  "buyerId": "buy-001",
+  "styleNo": "1115X",
+  "shipmentDate": "2026-02-02",
+  "factoryExDate": "2026-02-02",
+  "factoryId": "fac-002",
+  "tasks": [
+   {
+    "_id": "ord-00260",
+    "task": "Buyer PO received & order booked",
+    "owner": "US Office",
+    "plannedDate": "2025-12-04",
+    "actualDate": "2025-12-04",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00255",
+    "task": "Tech pack / BOM / measurement issued to factory",
+    "owner": "BD Office",
+    "plannedDate": "2025-12-09",
+    "actualDate": "2025-12-09",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00250",
+    "task": "Yarn booking & BTB LC",
+    "owner": "Sourcing",
+    "plannedDate": "2025-12-14",
+    "actualDate": "2025-12-14",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00245",
+    "task": "1st Fit sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2025-12-19",
+    "actualDate": "2025-12-19",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00240",
+    "task": "Lab dip / knit-down submitted",
+    "owner": "BD Office",
+    "plannedDate": "2025-12-24",
+    "actualDate": "2025-12-24",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00238",
+    "task": "Accessories & main label approval",
+    "owner": "Sourcing",
+    "plannedDate": "2025-12-26",
+    "actualDate": "2025-12-26",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00230",
+    "task": "PP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-01-03",
+    "actualDate": "2026-01-03",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00226",
+    "task": "Bulk yarn in-house",
+    "owner": "Factory",
+    "plannedDate": "2026-01-07",
+    "actualDate": "2026-01-07",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00224",
+    "task": "Compliance approvals (care label, shipping mark, poly, DC sticker, price ticket)",
+    "owner": "BD Office",
+    "plannedDate": "2026-01-09",
+    "actualDate": "2026-01-09",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00222",
+    "task": "PP meeting & bulk start approval",
+    "owner": "BD Office",
+    "plannedDate": "2026-01-11",
+    "actualDate": "2026-01-11",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00220",
+    "task": "Knitting start",
+    "owner": "Factory",
+    "plannedDate": "2026-01-13",
+    "actualDate": "2026-01-13",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00214",
+    "task": "Linking start",
+    "owner": "Factory",
+    "plannedDate": "2026-01-19",
+    "actualDate": "2026-01-19",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0029",
+    "task": "Finishing start",
+    "owner": "Factory",
+    "plannedDate": "2026-01-24",
+    "actualDate": "2026-01-24",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0028",
+    "task": "TOP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-01-25",
+    "actualDate": "2026-01-25",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0023",
+    "task": "Final inspection",
+    "owner": "QC",
+    "plannedDate": "2026-01-30",
+    "actualDate": "2026-01-30",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0020",
+    "task": "Ex-factory",
+    "owner": "Factory",
+    "plannedDate": "2026-02-02",
+    "actualDate": "2026-02-02",
+    "remarks": ""
+   }
+  ],
+  "id": "tna-002",
+  "tnaNo": "TNA-00002",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "progress": 100,
+  "delayed": 0
+ },
+ {
+  "orderId": "ord-003",
+  "buyerId": "buy-002",
+  "styleNo": "1606",
+  "shipmentDate": "2026-02-23",
+  "factoryExDate": "2026-02-20",
+  "factoryId": "fac-003",
+  "tasks": [
+   {
+    "_id": "ord-00360",
+    "task": "Buyer PO received & order booked",
+    "owner": "US Office",
+    "plannedDate": "2025-12-22",
+    "actualDate": "2025-12-22",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00355",
+    "task": "Tech pack / BOM / measurement issued to factory",
+    "owner": "BD Office",
+    "plannedDate": "2025-12-27",
+    "actualDate": "2025-12-27",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00350",
+    "task": "Yarn booking & BTB LC",
+    "owner": "Sourcing",
+    "plannedDate": "2026-01-01",
+    "actualDate": "2026-01-01",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00345",
+    "task": "1st Fit sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-01-06",
+    "actualDate": "2026-01-06",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00340",
+    "task": "Lab dip / knit-down submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-01-11",
+    "actualDate": "2026-01-11",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00338",
+    "task": "Accessories & main label approval",
+    "owner": "Sourcing",
+    "plannedDate": "2026-01-13",
+    "actualDate": "2026-01-13",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00330",
+    "task": "PP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-01-21",
+    "actualDate": "2026-01-21",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00326",
+    "task": "Bulk yarn in-house",
+    "owner": "Factory",
+    "plannedDate": "2026-01-25",
+    "actualDate": "2026-01-25",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00324",
+    "task": "Compliance approvals (care label, shipping mark, poly, DC sticker, price ticket)",
+    "owner": "BD Office",
+    "plannedDate": "2026-01-27",
+    "actualDate": "2026-01-27",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00322",
+    "task": "PP meeting & bulk start approval",
+    "owner": "BD Office",
+    "plannedDate": "2026-01-29",
+    "actualDate": "2026-01-29",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00320",
+    "task": "Knitting start",
+    "owner": "Factory",
+    "plannedDate": "2026-01-31",
+    "actualDate": "2026-01-31",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00314",
+    "task": "Linking start",
+    "owner": "Factory",
+    "plannedDate": "2026-02-06",
+    "actualDate": "2026-02-06",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0039",
+    "task": "Finishing start",
+    "owner": "Factory",
+    "plannedDate": "2026-02-11",
+    "actualDate": "2026-02-11",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0038",
+    "task": "TOP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-02-12",
+    "actualDate": "2026-02-12",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0033",
+    "task": "Final inspection",
+    "owner": "QC",
+    "plannedDate": "2026-02-17",
+    "actualDate": "2026-02-17",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0030",
+    "task": "Ex-factory",
+    "owner": "Factory",
+    "plannedDate": "2026-02-20",
+    "actualDate": "2026-02-20",
+    "remarks": ""
+   }
+  ],
+  "id": "tna-003",
+  "tnaNo": "TNA-00003",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "progress": 100,
+  "delayed": 0
+ },
+ {
+  "orderId": "ord-004",
+  "buyerId": "buy-002",
+  "styleNo": "1571",
+  "shipmentDate": "2026-04-06",
+  "factoryExDate": "2026-03-30",
+  "factoryId": "fac-001",
+  "tasks": [
+   {
+    "_id": "ord-00460",
+    "task": "Buyer PO received & order booked",
+    "owner": "US Office",
+    "plannedDate": "2026-01-29",
+    "actualDate": "2026-01-29",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00455",
+    "task": "Tech pack / BOM / measurement issued to factory",
+    "owner": "BD Office",
+    "plannedDate": "2026-02-03",
+    "actualDate": "2026-02-03",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00450",
+    "task": "Yarn booking & BTB LC",
+    "owner": "Sourcing",
+    "plannedDate": "2026-02-08",
+    "actualDate": "2026-02-08",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00445",
+    "task": "1st Fit sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-02-13",
+    "actualDate": "2026-02-13",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00440",
+    "task": "Lab dip / knit-down submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-02-18",
+    "actualDate": "2026-02-18",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00438",
+    "task": "Accessories & main label approval",
+    "owner": "Sourcing",
+    "plannedDate": "2026-02-20",
+    "actualDate": "2026-02-20",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00430",
+    "task": "PP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-02-28",
+    "actualDate": "2026-02-28",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00426",
+    "task": "Bulk yarn in-house",
+    "owner": "Factory",
+    "plannedDate": "2026-03-04",
+    "actualDate": "2026-03-04",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00424",
+    "task": "Compliance approvals (care label, shipping mark, poly, DC sticker, price ticket)",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-06",
+    "actualDate": "2026-03-06",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00422",
+    "task": "PP meeting & bulk start approval",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-08",
+    "actualDate": "2026-03-08",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00420",
+    "task": "Knitting start",
+    "owner": "Factory",
+    "plannedDate": "2026-03-10",
+    "actualDate": "2026-03-10",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00414",
+    "task": "Linking start",
+    "owner": "Factory",
+    "plannedDate": "2026-03-16",
+    "actualDate": "2026-03-16",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0049",
+    "task": "Finishing start",
+    "owner": "Factory",
+    "plannedDate": "2026-03-21",
+    "actualDate": "2026-03-21",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0048",
+    "task": "TOP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-22",
+    "actualDate": "2026-03-22",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0043",
+    "task": "Final inspection",
+    "owner": "QC",
+    "plannedDate": "2026-03-27",
+    "actualDate": "2026-03-27",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0040",
+    "task": "Ex-factory",
+    "owner": "Factory",
+    "plannedDate": "2026-03-30",
+    "actualDate": "2026-03-30",
+    "remarks": ""
+   }
+  ],
+  "id": "tna-004",
+  "tnaNo": "TNA-00004",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "progress": 100,
+  "delayed": 0
+ },
+ {
+  "orderId": "ord-005",
+  "buyerId": "buy-002",
+  "styleNo": "1571X",
+  "shipmentDate": "",
+  "factoryExDate": "",
+  "factoryId": "fac-002",
+  "tasks": [
+   {
+    "_id": "ord-00560",
+    "task": "Buyer PO received & order booked",
+    "owner": "US Office",
+    "plannedDate": "2026-10-31",
+    "actualDate": "2026-11-02",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00555",
+    "task": "Tech pack / BOM / measurement issued to factory",
+    "owner": "BD Office",
+    "plannedDate": "2026-11-05",
+    "actualDate": "2026-11-07",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00550",
+    "task": "Yarn booking & BTB LC",
+    "owner": "Sourcing",
+    "plannedDate": "2026-11-10",
+    "actualDate": "2026-11-12",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00545",
+    "task": "1st Fit sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-11-15",
+    "actualDate": "2026-11-17",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00540",
+    "task": "Lab dip / knit-down submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-11-20",
+    "actualDate": "2026-11-22",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00538",
+    "task": "Accessories & main label approval",
+    "owner": "Sourcing",
+    "plannedDate": "2026-11-22",
+    "actualDate": "2026-11-24",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00530",
+    "task": "PP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-11-30",
+    "actualDate": "2026-12-02",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00526",
+    "task": "Bulk yarn in-house",
+    "owner": "Factory",
+    "plannedDate": "2026-12-04",
+    "actualDate": "2026-12-06",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00524",
+    "task": "Compliance approvals (care label, shipping mark, poly, DC sticker, price ticket)",
+    "owner": "BD Office",
+    "plannedDate": "2026-12-06",
+    "actualDate": "2026-12-08",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00522",
+    "task": "PP meeting & bulk start approval",
+    "owner": "BD Office",
+    "plannedDate": "2026-12-08",
+    "actualDate": "2026-12-10",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00520",
+    "task": "Knitting start",
+    "owner": "Factory",
+    "plannedDate": "2026-12-10",
+    "actualDate": "2026-12-12",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00514",
+    "task": "Linking start",
+    "owner": "Factory",
+    "plannedDate": "2026-12-16",
+    "actualDate": "2026-12-18",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0059",
+    "task": "Finishing start",
+    "owner": "Factory",
+    "plannedDate": "2026-12-21",
+    "actualDate": "2026-12-23",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0058",
+    "task": "TOP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-12-22",
+    "actualDate": "2026-12-24",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0053",
+    "task": "Final inspection",
+    "owner": "QC",
+    "plannedDate": "2026-12-27",
+    "actualDate": "2026-12-29",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0050",
+    "task": "Ex-factory",
+    "owner": "Factory",
+    "plannedDate": "2026-12-30",
+    "actualDate": "2027-01-01",
+    "remarks": ""
+   }
+  ],
+  "id": "tna-005",
+  "tnaNo": "TNA-00005",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "progress": 100,
+  "delayed": 0
+ },
+ {
+  "orderId": "ord-006",
+  "buyerId": "buy-002",
+  "styleNo": "1556",
+  "shipmentDate": "2026-04-06",
+  "factoryExDate": "2026-03-30",
+  "factoryId": "fac-003",
+  "tasks": [
+   {
+    "_id": "ord-00660",
+    "task": "Buyer PO received & order booked",
+    "owner": "US Office",
+    "plannedDate": "2026-01-29",
+    "actualDate": "2026-01-29",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00655",
+    "task": "Tech pack / BOM / measurement issued to factory",
+    "owner": "BD Office",
+    "plannedDate": "2026-02-03",
+    "actualDate": "2026-02-03",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00650",
+    "task": "Yarn booking & BTB LC",
+    "owner": "Sourcing",
+    "plannedDate": "2026-02-08",
+    "actualDate": "2026-02-08",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00645",
+    "task": "1st Fit sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-02-13",
+    "actualDate": "2026-02-13",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00640",
+    "task": "Lab dip / knit-down submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-02-18",
+    "actualDate": "2026-02-18",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00638",
+    "task": "Accessories & main label approval",
+    "owner": "Sourcing",
+    "plannedDate": "2026-02-20",
+    "actualDate": "2026-02-20",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00630",
+    "task": "PP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-02-28",
+    "actualDate": "2026-02-28",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00626",
+    "task": "Bulk yarn in-house",
+    "owner": "Factory",
+    "plannedDate": "2026-03-04",
+    "actualDate": "2026-03-04",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00624",
+    "task": "Compliance approvals (care label, shipping mark, poly, DC sticker, price ticket)",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-06",
+    "actualDate": "2026-03-06",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00622",
+    "task": "PP meeting & bulk start approval",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-08",
+    "actualDate": "2026-03-08",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00620",
+    "task": "Knitting start",
+    "owner": "Factory",
+    "plannedDate": "2026-03-10",
+    "actualDate": "2026-03-10",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00614",
+    "task": "Linking start",
+    "owner": "Factory",
+    "plannedDate": "2026-03-16",
+    "actualDate": "2026-03-16",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0069",
+    "task": "Finishing start",
+    "owner": "Factory",
+    "plannedDate": "2026-03-21",
+    "actualDate": "2026-03-21",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0068",
+    "task": "TOP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-22",
+    "actualDate": "2026-03-22",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0063",
+    "task": "Final inspection",
+    "owner": "QC",
+    "plannedDate": "2026-03-27",
+    "actualDate": "2026-03-27",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0060",
+    "task": "Ex-factory",
+    "owner": "Factory",
+    "plannedDate": "2026-03-30",
+    "actualDate": "2026-03-30",
+    "remarks": ""
+   }
+  ],
+  "id": "tna-006",
+  "tnaNo": "TNA-00006",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "progress": 100,
+  "delayed": 0
+ },
+ {
+  "orderId": "ord-007",
+  "buyerId": "buy-002",
+  "styleNo": "1556X",
+  "shipmentDate": "",
+  "factoryExDate": "",
+  "factoryId": "fac-001",
+  "tasks": [
+   {
+    "_id": "ord-00760",
+    "task": "Buyer PO received & order booked",
+    "owner": "US Office",
+    "plannedDate": "2026-10-31",
+    "actualDate": "2026-10-31",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00755",
+    "task": "Tech pack / BOM / measurement issued to factory",
+    "owner": "BD Office",
+    "plannedDate": "2026-11-05",
+    "actualDate": "2026-11-05",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00750",
+    "task": "Yarn booking & BTB LC",
+    "owner": "Sourcing",
+    "plannedDate": "2026-11-10",
+    "actualDate": "2026-11-10",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00745",
+    "task": "1st Fit sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-11-15",
+    "actualDate": "2026-11-15",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00740",
+    "task": "Lab dip / knit-down submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-11-20",
+    "actualDate": "2026-11-20",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00738",
+    "task": "Accessories & main label approval",
+    "owner": "Sourcing",
+    "plannedDate": "2026-11-22",
+    "actualDate": "2026-11-22",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00730",
+    "task": "PP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-11-30",
+    "actualDate": "2026-11-30",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00726",
+    "task": "Bulk yarn in-house",
+    "owner": "Factory",
+    "plannedDate": "2026-12-04",
+    "actualDate": "2026-12-04",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00724",
+    "task": "Compliance approvals (care label, shipping mark, poly, DC sticker, price ticket)",
+    "owner": "BD Office",
+    "plannedDate": "2026-12-06",
+    "actualDate": "2026-12-06",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00722",
+    "task": "PP meeting & bulk start approval",
+    "owner": "BD Office",
+    "plannedDate": "2026-12-08",
+    "actualDate": "2026-12-08",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00720",
+    "task": "Knitting start",
+    "owner": "Factory",
+    "plannedDate": "2026-12-10",
+    "actualDate": "2026-12-10",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00714",
+    "task": "Linking start",
+    "owner": "Factory",
+    "plannedDate": "2026-12-16",
+    "actualDate": "2026-12-16",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0079",
+    "task": "Finishing start",
+    "owner": "Factory",
+    "plannedDate": "2026-12-21",
+    "actualDate": "2026-12-21",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0078",
+    "task": "TOP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-12-22",
+    "actualDate": "2026-12-22",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0073",
+    "task": "Final inspection",
+    "owner": "QC",
+    "plannedDate": "2026-12-27",
+    "actualDate": "2026-12-27",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0070",
+    "task": "Ex-factory",
+    "owner": "Factory",
+    "plannedDate": "2026-12-30",
+    "actualDate": "2026-12-30",
+    "remarks": ""
+   }
+  ],
+  "id": "tna-007",
+  "tnaNo": "TNA-00007",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "progress": 100,
+  "delayed": 0
+ },
+ {
+  "orderId": "ord-008",
+  "buyerId": "buy-002",
+  "styleNo": "1611",
+  "shipmentDate": "2026-04-06",
+  "factoryExDate": "2026-03-30",
+  "factoryId": "fac-002",
+  "tasks": [
+   {
+    "_id": "ord-00860",
+    "task": "Buyer PO received & order booked",
+    "owner": "US Office",
+    "plannedDate": "2026-01-29",
+    "actualDate": "2026-01-29",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00855",
+    "task": "Tech pack / BOM / measurement issued to factory",
+    "owner": "BD Office",
+    "plannedDate": "2026-02-03",
+    "actualDate": "2026-02-03",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00850",
+    "task": "Yarn booking & BTB LC",
+    "owner": "Sourcing",
+    "plannedDate": "2026-02-08",
+    "actualDate": "2026-02-08",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00845",
+    "task": "1st Fit sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-02-13",
+    "actualDate": "2026-02-13",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00840",
+    "task": "Lab dip / knit-down submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-02-18",
+    "actualDate": "2026-02-18",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00838",
+    "task": "Accessories & main label approval",
+    "owner": "Sourcing",
+    "plannedDate": "2026-02-20",
+    "actualDate": "2026-02-20",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00830",
+    "task": "PP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-02-28",
+    "actualDate": "2026-02-28",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00826",
+    "task": "Bulk yarn in-house",
+    "owner": "Factory",
+    "plannedDate": "2026-03-04",
+    "actualDate": "2026-03-04",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00824",
+    "task": "Compliance approvals (care label, shipping mark, poly, DC sticker, price ticket)",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-06",
+    "actualDate": "2026-03-06",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00822",
+    "task": "PP meeting & bulk start approval",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-08",
+    "actualDate": "2026-03-08",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00820",
+    "task": "Knitting start",
+    "owner": "Factory",
+    "plannedDate": "2026-03-10",
+    "actualDate": "2026-03-10",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00814",
+    "task": "Linking start",
+    "owner": "Factory",
+    "plannedDate": "2026-03-16",
+    "actualDate": "2026-03-16",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0089",
+    "task": "Finishing start",
+    "owner": "Factory",
+    "plannedDate": "2026-03-21",
+    "actualDate": "2026-03-21",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0088",
+    "task": "TOP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-22",
+    "actualDate": "2026-03-22",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0083",
+    "task": "Final inspection",
+    "owner": "QC",
+    "plannedDate": "2026-03-27",
+    "actualDate": "2026-03-27",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0080",
+    "task": "Ex-factory",
+    "owner": "Factory",
+    "plannedDate": "2026-03-30",
+    "actualDate": "2026-03-30",
+    "remarks": ""
+   }
+  ],
+  "id": "tna-008",
+  "tnaNo": "TNA-00008",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "progress": 100,
+  "delayed": 0
+ },
+ {
+  "orderId": "ord-009",
+  "buyerId": "buy-002",
+  "styleNo": "1069",
+  "shipmentDate": "2026-04-20",
+  "factoryExDate": "2026-04-20",
+  "factoryId": "fac-003",
+  "tasks": [
+   {
+    "_id": "ord-00960",
+    "task": "Buyer PO received & order booked",
+    "owner": "US Office",
+    "plannedDate": "2026-02-19",
+    "actualDate": "2026-02-21",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00955",
+    "task": "Tech pack / BOM / measurement issued to factory",
+    "owner": "BD Office",
+    "plannedDate": "2026-02-24",
+    "actualDate": "2026-02-26",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00950",
+    "task": "Yarn booking & BTB LC",
+    "owner": "Sourcing",
+    "plannedDate": "2026-03-01",
+    "actualDate": "2026-03-03",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00945",
+    "task": "1st Fit sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-06",
+    "actualDate": "2026-03-08",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00940",
+    "task": "Lab dip / knit-down submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-11",
+    "actualDate": "2026-03-13",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00938",
+    "task": "Accessories & main label approval",
+    "owner": "Sourcing",
+    "plannedDate": "2026-03-13",
+    "actualDate": "2026-03-15",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00930",
+    "task": "PP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-21",
+    "actualDate": "2026-03-23",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00926",
+    "task": "Bulk yarn in-house",
+    "owner": "Factory",
+    "plannedDate": "2026-03-25",
+    "actualDate": "2026-03-27",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00924",
+    "task": "Compliance approvals (care label, shipping mark, poly, DC sticker, price ticket)",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-27",
+    "actualDate": "2026-03-29",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00922",
+    "task": "PP meeting & bulk start approval",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-29",
+    "actualDate": "2026-03-31",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00920",
+    "task": "Knitting start",
+    "owner": "Factory",
+    "plannedDate": "2026-03-31",
+    "actualDate": "2026-04-02",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-00914",
+    "task": "Linking start",
+    "owner": "Factory",
+    "plannedDate": "2026-04-06",
+    "actualDate": "2026-04-08",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0099",
+    "task": "Finishing start",
+    "owner": "Factory",
+    "plannedDate": "2026-04-11",
+    "actualDate": "2026-04-13",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0098",
+    "task": "TOP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-04-12",
+    "actualDate": "2026-04-14",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0093",
+    "task": "Final inspection",
+    "owner": "QC",
+    "plannedDate": "2026-04-17",
+    "actualDate": "2026-04-19",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0090",
+    "task": "Ex-factory",
+    "owner": "Factory",
+    "plannedDate": "2026-04-20",
+    "actualDate": "2026-04-22",
+    "remarks": ""
+   }
+  ],
+  "id": "tna-009",
+  "tnaNo": "TNA-00009",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "progress": 100,
+  "delayed": 0
+ },
+ {
+  "orderId": "ord-010",
+  "buyerId": "buy-002",
+  "styleNo": "1069X",
+  "shipmentDate": "2026-04-20",
+  "factoryExDate": "2026-04-20",
+  "factoryId": "fac-001",
+  "tasks": [
+   {
+    "_id": "ord-01060",
+    "task": "Buyer PO received & order booked",
+    "owner": "US Office",
+    "plannedDate": "2026-02-19",
+    "actualDate": "2026-02-19",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01055",
+    "task": "Tech pack / BOM / measurement issued to factory",
+    "owner": "BD Office",
+    "plannedDate": "2026-02-24",
+    "actualDate": "2026-02-24",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01050",
+    "task": "Yarn booking & BTB LC",
+    "owner": "Sourcing",
+    "plannedDate": "2026-03-01",
+    "actualDate": "2026-03-01",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01045",
+    "task": "1st Fit sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-06",
+    "actualDate": "2026-03-06",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01040",
+    "task": "Lab dip / knit-down submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-11",
+    "actualDate": "2026-03-11",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01038",
+    "task": "Accessories & main label approval",
+    "owner": "Sourcing",
+    "plannedDate": "2026-03-13",
+    "actualDate": "2026-03-13",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01030",
+    "task": "PP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-21",
+    "actualDate": "2026-03-21",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01026",
+    "task": "Bulk yarn in-house",
+    "owner": "Factory",
+    "plannedDate": "2026-03-25",
+    "actualDate": "2026-03-25",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01024",
+    "task": "Compliance approvals (care label, shipping mark, poly, DC sticker, price ticket)",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-27",
+    "actualDate": "2026-03-27",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01022",
+    "task": "PP meeting & bulk start approval",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-29",
+    "actualDate": "2026-03-29",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01020",
+    "task": "Knitting start",
+    "owner": "Factory",
+    "plannedDate": "2026-03-31",
+    "actualDate": "2026-03-31",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01014",
+    "task": "Linking start",
+    "owner": "Factory",
+    "plannedDate": "2026-04-06",
+    "actualDate": "2026-04-06",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0109",
+    "task": "Finishing start",
+    "owner": "Factory",
+    "plannedDate": "2026-04-11",
+    "actualDate": "2026-04-11",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0108",
+    "task": "TOP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-04-12",
+    "actualDate": "2026-04-12",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0103",
+    "task": "Final inspection",
+    "owner": "QC",
+    "plannedDate": "2026-04-17",
+    "actualDate": "2026-04-17",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0100",
+    "task": "Ex-factory",
+    "owner": "Factory",
+    "plannedDate": "2026-04-20",
+    "actualDate": "2026-04-20",
+    "remarks": ""
+   }
+  ],
+  "id": "tna-010",
+  "tnaNo": "TNA-00010",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "progress": 100,
+  "delayed": 0
+ },
+ {
+  "orderId": "ord-011",
+  "buyerId": "buy-002",
+  "styleNo": "7891",
+  "shipmentDate": "2026-06-01",
+  "factoryExDate": "2026-05-10",
+  "factoryId": "fac-002",
+  "tasks": [
+   {
+    "_id": "ord-01160",
+    "task": "Buyer PO received & order booked",
+    "owner": "US Office",
+    "plannedDate": "2026-03-11",
+    "actualDate": "2026-03-11",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01155",
+    "task": "Tech pack / BOM / measurement issued to factory",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-16",
+    "actualDate": "2026-03-16",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01150",
+    "task": "Yarn booking & BTB LC",
+    "owner": "Sourcing",
+    "plannedDate": "2026-03-21",
+    "actualDate": "2026-03-21",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01145",
+    "task": "1st Fit sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-26",
+    "actualDate": "2026-03-26",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01140",
+    "task": "Lab dip / knit-down submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-03-31",
+    "actualDate": "2026-03-31",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01138",
+    "task": "Accessories & main label approval",
+    "owner": "Sourcing",
+    "plannedDate": "2026-04-02",
+    "actualDate": "2026-04-02",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01130",
+    "task": "PP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-04-10",
+    "actualDate": "2026-04-10",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01126",
+    "task": "Bulk yarn in-house",
+    "owner": "Factory",
+    "plannedDate": "2026-04-14",
+    "actualDate": "2026-04-14",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01124",
+    "task": "Compliance approvals (care label, shipping mark, poly, DC sticker, price ticket)",
+    "owner": "BD Office",
+    "plannedDate": "2026-04-16",
+    "actualDate": "2026-04-16",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01122",
+    "task": "PP meeting & bulk start approval",
+    "owner": "BD Office",
+    "plannedDate": "2026-04-18",
+    "actualDate": "2026-04-18",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01120",
+    "task": "Knitting start",
+    "owner": "Factory",
+    "plannedDate": "2026-04-20",
+    "actualDate": "2026-04-20",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01114",
+    "task": "Linking start",
+    "owner": "Factory",
+    "plannedDate": "2026-04-26",
+    "actualDate": "2026-04-26",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0119",
+    "task": "Finishing start",
+    "owner": "Factory",
+    "plannedDate": "2026-05-01",
+    "actualDate": "2026-05-01",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0118",
+    "task": "TOP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-05-02",
+    "actualDate": "2026-05-02",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0113",
+    "task": "Final inspection",
+    "owner": "QC",
+    "plannedDate": "2026-05-07",
+    "actualDate": "2026-05-07",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0110",
+    "task": "Ex-factory",
+    "owner": "Factory",
+    "plannedDate": "2026-05-10",
+    "actualDate": "2026-05-10",
+    "remarks": ""
+   }
+  ],
+  "id": "tna-011",
+  "tnaNo": "TNA-00011",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "progress": 100,
+  "delayed": 0
+ },
+ {
+  "orderId": "ord-012",
+  "buyerId": "buy-002",
+  "styleNo": "7891X",
+  "shipmentDate": "2026-06-01",
+  "factoryExDate": "2026-06-01",
+  "factoryId": "fac-003",
+  "tasks": [
+   {
+    "_id": "ord-01260",
+    "task": "Buyer PO received & order booked",
+    "owner": "US Office",
+    "plannedDate": "2026-04-02",
+    "actualDate": "2026-04-02",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01255",
+    "task": "Tech pack / BOM / measurement issued to factory",
+    "owner": "BD Office",
+    "plannedDate": "2026-04-07",
+    "actualDate": "2026-04-07",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01250",
+    "task": "Yarn booking & BTB LC",
+    "owner": "Sourcing",
+    "plannedDate": "2026-04-12",
+    "actualDate": "2026-04-12",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01245",
+    "task": "1st Fit sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-04-17",
+    "actualDate": "2026-04-17",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01240",
+    "task": "Lab dip / knit-down submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-04-22",
+    "actualDate": "2026-04-22",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01238",
+    "task": "Accessories & main label approval",
+    "owner": "Sourcing",
+    "plannedDate": "2026-04-24",
+    "actualDate": "2026-04-24",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01230",
+    "task": "PP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-05-02",
+    "actualDate": "2026-05-02",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01226",
+    "task": "Bulk yarn in-house",
+    "owner": "Factory",
+    "plannedDate": "2026-05-06",
+    "actualDate": "2026-05-06",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01224",
+    "task": "Compliance approvals (care label, shipping mark, poly, DC sticker, price ticket)",
+    "owner": "BD Office",
+    "plannedDate": "2026-05-08",
+    "actualDate": "2026-05-08",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01222",
+    "task": "PP meeting & bulk start approval",
+    "owner": "BD Office",
+    "plannedDate": "2026-05-10",
+    "actualDate": "2026-05-10",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01220",
+    "task": "Knitting start",
+    "owner": "Factory",
+    "plannedDate": "2026-05-12",
+    "actualDate": "2026-05-12",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-01214",
+    "task": "Linking start",
+    "owner": "Factory",
+    "plannedDate": "2026-05-18",
+    "actualDate": "2026-05-18",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0129",
+    "task": "Finishing start",
+    "owner": "Factory",
+    "plannedDate": "2026-05-23",
+    "actualDate": "2026-05-23",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0128",
+    "task": "TOP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2026-05-24",
+    "actualDate": "2026-05-24",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0123",
+    "task": "Final inspection",
+    "owner": "QC",
+    "plannedDate": "2026-05-29",
+    "actualDate": "2026-05-29",
+    "remarks": ""
+   },
+   {
+    "_id": "ord-0120",
+    "task": "Ex-factory",
+    "owner": "Factory",
+    "plannedDate": "2026-06-01",
+    "actualDate": "2026-06-01",
+    "remarks": ""
+   }
+  ],
+  "id": "tna-012",
+  "tnaNo": "TNA-00012",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "progress": 100,
+  "delayed": 0
+ },
+ {
+  "orderId": "ord-016",
+  "buyerId": "buy-002",
+  "styleNo": "2151X_2152X",
+  "shipmentDate": "2027-03-15",
+  "factoryExDate": "2027-03-10",
+  "factoryId": "fac-003",
+  "tasks": [
+   {
+    "_id": "t0",
+    "task": "Buyer PO received & order booked",
+    "owner": "US Office",
+    "plannedDate": "2027-01-09",
+    "actualDate": "2027-01-09",
+    "remarks": ""
+   },
+   {
+    "_id": "t1",
+    "task": "Tech pack / BOM / measurement issued to factory",
+    "owner": "BD Office",
+    "plannedDate": "2027-01-14",
+    "actualDate": "2027-01-14",
+    "remarks": ""
+   },
+   {
+    "_id": "t2",
+    "task": "Yarn booking & BTB LC",
+    "owner": "Sourcing",
+    "plannedDate": "2027-01-19",
+    "actualDate": "2027-01-19",
+    "remarks": ""
+   },
+   {
+    "_id": "t3",
+    "task": "1st Fit sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2027-01-24",
+    "actualDate": "",
+    "remarks": ""
+   },
+   {
+    "_id": "t4",
+    "task": "Lab dip / knit-down submitted",
+    "owner": "BD Office",
+    "plannedDate": "2027-01-29",
+    "actualDate": "",
+    "remarks": ""
+   },
+   {
+    "_id": "t5",
+    "task": "Accessories & main label approval",
+    "owner": "Sourcing",
+    "plannedDate": "2027-01-31",
+    "actualDate": "",
+    "remarks": ""
+   },
+   {
+    "_id": "t6",
+    "task": "PP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2027-02-08",
+    "actualDate": "",
+    "remarks": ""
+   },
+   {
+    "_id": "t7",
+    "task": "Bulk yarn in-house",
+    "owner": "Factory",
+    "plannedDate": "2027-02-12",
+    "actualDate": "",
+    "remarks": ""
+   },
+   {
+    "_id": "t8",
+    "task": "Compliance approvals (care label, shipping mark, poly, DC sticker, price ticket)",
+    "owner": "BD Office",
+    "plannedDate": "2027-02-14",
+    "actualDate": "",
+    "remarks": ""
+   },
+   {
+    "_id": "t9",
+    "task": "PP meeting & bulk start approval",
+    "owner": "BD Office",
+    "plannedDate": "2027-02-16",
+    "actualDate": "",
+    "remarks": ""
+   },
+   {
+    "_id": "t10",
+    "task": "Knitting start",
+    "owner": "Factory",
+    "plannedDate": "2027-02-18",
+    "actualDate": "",
+    "remarks": ""
+   },
+   {
+    "_id": "t11",
+    "task": "Linking start",
+    "owner": "Factory",
+    "plannedDate": "2027-02-24",
+    "actualDate": "",
+    "remarks": ""
+   },
+   {
+    "_id": "t12",
+    "task": "Finishing start",
+    "owner": "Factory",
+    "plannedDate": "2027-03-01",
+    "actualDate": "",
+    "remarks": ""
+   },
+   {
+    "_id": "t13",
+    "task": "TOP sample submitted",
+    "owner": "BD Office",
+    "plannedDate": "2027-03-02",
+    "actualDate": "",
+    "remarks": ""
+   },
+   {
+    "_id": "t14",
+    "task": "Final inspection",
+    "owner": "QC",
+    "plannedDate": "2027-03-07",
+    "actualDate": "",
+    "remarks": ""
+   },
+   {
+    "_id": "t15",
+    "task": "Ex-factory",
+    "owner": "Factory",
+    "plannedDate": "2027-03-10",
+    "actualDate": "",
+    "remarks": ""
+   }
+  ],
+  "id": "tna-013",
+  "tnaNo": "TNA-00013",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "progress": 19,
+  "delayed": 0
+ }
+]

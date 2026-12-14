@@ -1,0 +1,128 @@
+[
+ {
+  "orderId": "ord-013",
+  "date": "2026-12-09",
+  "line": "Line 2",
+  "buyerId": "buy-003",
+  "styleNo": "6830",
+  "factoryId": "fac-001",
+  "totalQty": 720,
+  "stages": [
+   {
+    "_id": "s10",
+    "stage": "Knitting",
+    "daily": 380,
+    "total": 380,
+    "received": "",
+    "balance": 340
+   },
+   {
+    "_id": "s20",
+    "stage": "Linking",
+    "daily": 300,
+    "total": 300,
+    "received": "",
+    "balance": 420
+   },
+   {
+    "_id": "s30",
+    "stage": "Finishing",
+    "daily": 150,
+    "total": 150,
+    "received": "",
+    "balance": 570
+   }
+  ],
+  "id": "dai-001",
+  "prodNo": "DPR-00001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "totalToday": 830
+ },
+ {
+  "orderId": "ord-013",
+  "date": "2026-12-10",
+  "line": "Line 2",
+  "buyerId": "buy-003",
+  "styleNo": "6830",
+  "factoryId": "fac-001",
+  "totalQty": 720,
+  "stages": [
+   {
+    "_id": "s11",
+    "stage": "Knitting",
+    "daily": 390,
+    "total": 775,
+    "received": "",
+    "balance": 0
+   },
+   {
+    "_id": "s21",
+    "stage": "Linking",
+    "daily": 312,
+    "total": 600,
+    "received": "",
+    "balance": 120
+   },
+   {
+    "_id": "s31",
+    "stage": "Finishing",
+    "daily": 170,
+    "total": 300,
+    "received": "",
+    "balance": 420
+   }
+  ],
+  "id": "dai-002",
+  "prodNo": "DPR-00002",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "totalToday": 872
+ },
+ {
+  "orderId": "ord-013",
+  "date": "2026-12-11",
+  "line": "Line 2",
+  "buyerId": "buy-003",
+  "styleNo": "6830",
+  "factoryId": "fac-001",
+  "totalQty": 720,
+  "stages": [
+   {
+    "_id": "s12",
+    "stage": "Knitting",
+    "daily": 400,
+    "total": 1170,
+    "received": "",
+    "balance": 0
+   },
+   {
+    "_id": "s22",
+    "stage": "Linking",
+    "daily": 324,
+    "total": 900,
+    "received": "",
+    "balance": 0
+   },
+   {
+    "_id": "s32",
+    "stage": "Finishing",
+    "daily": 190,
+    "total": 450,
+    "received": "",
+    "balance": 270
+   }
+  ],
+  "id": "dai-003",
+  "prodNo": "DPR-00003",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "totalToday": 914
+ }
+]

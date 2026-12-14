@@ -1,0 +1,21 @@
+[
+ {
+  "orderId": "ord-016",
+  "masterLcNo": "MLC-DEMO-001",
+  "supplierId": "sup-001",
+  "item": "Yarn",
+  "currency": "USD",
+  "amount": 11490,
+  "openDate": "2026-12-05",
+  "expiryDate": "2027-02-05",
+  "lastShipDate": "2027-01-20",
+  "tenorDays": 60,
+  "status": "Applied",
+  "id": "btb-001",
+  "lcNo": "BTB-0001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ }
+]

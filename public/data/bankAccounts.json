@@ -1,0 +1,32 @@
+[
+ {
+  "accountHolder": "Farriz Design Ltd.",
+  "bankName": "Demo City Bank",
+  "accountNumber": "1234567001",
+  "branch": "Gulshan",
+  "routing": "111111111",
+  "currency": "USD",
+  "openingBalance": 25000,
+  "status": "Active",
+  "id": "ban-001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ },
+ {
+  "accountHolder": "Farriz Design Ltd.",
+  "bankName": "Demo Dutch Bank",
+  "accountNumber": "9876543002",
+  "branch": "Motijheel",
+  "routing": "222222222",
+  "currency": "USD",
+  "openingBalance": 10000,
+  "status": "Active",
+  "id": "ban-002",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ }
+]

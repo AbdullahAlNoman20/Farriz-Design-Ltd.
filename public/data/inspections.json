@@ -1,0 +1,35 @@
+[
+ {
+  "orderId": "ord-016",
+  "buyerId": "buy-002",
+  "styleNo": "2151X_2152X",
+  "factoryId": "fac-003",
+  "totalQty": 2400,
+  "type": "Inline",
+  "date": "2026-12-12",
+  "inspector": "QC (demo)",
+  "aqlLevel": "AQL 2.5",
+  "lotSize": 500,
+  "sampleSize": 50,
+  "majorAllowed": 3,
+  "minorAllowed": 5,
+  "result": "Pass",
+  "defects": [
+   {
+    "_id": "d1",
+    "defect": "Loose yarn",
+    "critical": 0,
+    "major": 1,
+    "minor": 2,
+    "notes": ""
+   }
+  ],
+  "id": "ins-001",
+  "inspNo": "INS-00001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "totalDefects": 3
+ }
+]

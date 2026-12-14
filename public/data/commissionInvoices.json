@@ -1,0 +1,17 @@
+[
+ {
+  "date": "2026-03-10",
+  "orderId": "ord-001",
+  "buyerId": "buy-001",
+  "fobValue": 14700,
+  "commissionPct": 5,
+  "status": "Paid",
+  "id": "com-001",
+  "invNo": "COM-00001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "amount": 735
+ }
+]

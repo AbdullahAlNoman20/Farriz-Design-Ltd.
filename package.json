@@ -1,0 +1,32 @@
+{
+  "name": "farriz-buying-erp",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Farriz Design Ltd. \u2014 Buying House ERP (US Office \u00b7 BD Office \u00b7 Factory). Technical partner: TechOf Solution.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "docs:db": "esbuild scripts/generate-db-docs.mjs --bundle --platform=node --format=esm --outfile=.docs-tmp.mjs --log-level=error && node .docs-tmp.mjs && rm -f .docs-tmp.mjs",
+    "check:seed": "esbuild scripts/check-seed.mjs --bundle --platform=node --format=esm --outfile=.chk-tmp.mjs --log-level=error && node .chk-tmp.mjs && rm -f .chk-tmp.mjs",
+    "seed": "esbuild scripts/generate-seed.mjs --bundle --platform=node --format=esm --outfile=.seed-tmp.mjs --log-level=error && node .seed-tmp.mjs && rm -f .seed-tmp.mjs",
+    "test:smoke": "esbuild scripts/smoke-test.mjs --bundle --platform=node --format=esm --outfile=.smoke-tmp.mjs --log-level=error --jsx=automatic --loader:.css=empty --define:import.meta.env={} --external:jsdom --external:react --external:react-dom --external:react-router-dom --external:react-icons --external:axios --external:xlsx --banner:js=\"import{createRequire}from'module';const require=createRequire(import.meta.url);\" && SEED_VERSION=$(node -e \"const s=require('fs').readFileSync('src/Components/services/dataStore.js','utf8');console.log(s.match(/SEED_VERSION = '([^']+)'/)[1])\") node .smoke-tmp.mjs; rc=$?; rm -f .smoke-tmp.mjs; exit $rc"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-icons": "^5.4.0",
+    "react-router-dom": "^6.28.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "jsdom": "^24.1.3",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "vite": "^5.4.11"
+  }
+}

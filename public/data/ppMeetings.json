@@ -1,0 +1,30 @@
+[
+ {
+  "orderId": "ord-016",
+  "buyerId": "buy-002",
+  "styleNo": "2151X_2152X",
+  "factoryId": "fac-003",
+  "totalQty": 2400,
+  "shipmentDate": "2027-03-15",
+  "date": "2026-12-10",
+  "venue": "Factory",
+  "attendees": "Merchandiser, QC, Factory manager",
+  "bulkApproved": false,
+  "points": [
+   {
+    "_id": "p1",
+    "topic": "Yarn lead time",
+    "decision": "Confirm by 20 Dec",
+    "responsible": "Sourcing",
+    "dueDate": "2026-12-20",
+    "status": "Open"
+   }
+  ],
+  "id": "ppM-001",
+  "ppmNo": "PPM-0001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ }
+]

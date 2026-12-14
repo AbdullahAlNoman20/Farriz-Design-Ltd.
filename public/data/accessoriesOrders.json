@@ -1,0 +1,47 @@
+[
+ {
+  "date": "2026-11-8",
+  "accessoryId": "acc-001",
+  "supplierId": "sup-002",
+  "orderId": "ord-016",
+  "qty": 5000,
+  "unitPrice": 0.04,
+  "id": "acc-001",
+  "invoiceNo": "AINV-00001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "ttlAmount": 200
+ },
+ {
+  "date": "2026-11-12",
+  "accessoryId": "acc-004",
+  "supplierId": "sup-003",
+  "orderId": "ord-016",
+  "qty": 3000,
+  "unitPrice": 0.03,
+  "id": "acc-002",
+  "invoiceNo": "AINV-00002",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "ttlAmount": 90
+ },
+ {
+  "date": "2026-11-16",
+  "accessoryId": "acc-003",
+  "supplierId": "sup-002",
+  "orderId": "ord-016",
+  "qty": 2500,
+  "unitPrice": 0.05,
+  "id": "acc-003",
+  "invoiceNo": "AINV-00003",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "ttlAmount": 125
+ }
+]

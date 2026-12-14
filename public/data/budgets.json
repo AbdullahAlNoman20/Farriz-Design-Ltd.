@@ -1,0 +1,83 @@
+[
+ {
+  "orderId": "ord-016",
+  "buyerId": "buy-002",
+  "styleNo": "2151X_2152X",
+  "colorWay": "Ecru / Navy stripe",
+  "paymentMode": "LC",
+  "shipmentDate": "2027-03-15",
+  "totalQty": 2400,
+  "preCostingDate": "2026-11-22",
+  "status": "Draft",
+  "financeCost": 180,
+  "deferredInterest": 60,
+  "otherCost": 40,
+  "factoryCM": 1500,
+  "lcValue": 20000,
+  "fabric": [
+   {
+    "_id": "f1",
+    "group": "Yarn",
+    "description": "Viscose/Nylon",
+    "supplierId": "sup-001",
+    "yarnCount": "2/28Nm",
+    "unitPrice": 9.6,
+    "consumption": 3.2,
+    "wastagePct": 6,
+    "totalKg": 678.4,
+    "totalCost": 6512.64,
+    "preCostPct": 32.56
+   },
+   {
+    "_id": "f2",
+    "group": "Knitting",
+    "description": "Knitting charge",
+    "supplierId": "",
+    "yarnCount": "",
+    "unitPrice": 1.6,
+    "consumption": 3.2,
+    "wastagePct": 0,
+    "totalKg": 640,
+    "totalCost": 1024,
+    "preCostPct": 5.12
+   }
+  ],
+  "accessories": [
+   {
+    "_id": "a1",
+    "description": "Button 15L",
+    "supplierId": "sup-002",
+    "unitPrice": 0.02,
+    "unit": "pcs",
+    "consPerPc": 6,
+    "wastagePct": 3,
+    "totalQty": 14832,
+    "totalCost": 296.64,
+    "preCostPct": 1.48
+   },
+   {
+    "_id": "a2",
+    "description": "Main label",
+    "supplierId": "sup-002",
+    "unitPrice": 0.04,
+    "unit": "pcs",
+    "consPerPc": 1,
+    "wastagePct": 3,
+    "totalQty": 2472,
+    "totalCost": 98.88,
+    "preCostPct": 0.49
+   }
+  ],
+  "id": "bud-001",
+  "budgetNo": "BDG-00001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "totalFabricCost": 7536.64,
+  "totalAccessoriesCost": 395.52,
+  "grandTotal": 8212.16,
+  "totalExpense": 9712.16,
+  "netEarning": 10287.84
+ }
+]

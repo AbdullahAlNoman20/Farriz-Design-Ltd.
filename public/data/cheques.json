@@ -1,0 +1,50 @@
+[
+ {
+  "chequeNumber": "100201",
+  "issueDate": "2026-11-5",
+  "direction": "Expense",
+  "partyName": "Demo Yarn Mills Ltd.",
+  "bankId": "ban-001",
+  "amount": 1800,
+  "chequeType": "Account Payee",
+  "status": "Passed",
+  "id": "che-001",
+  "chqNo": "CHQ-00001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ },
+ {
+  "chequeNumber": "100202",
+  "issueDate": "2026-11-11",
+  "direction": "Income",
+  "partyName": "CITI TRENDS",
+  "bankId": "ban-001",
+  "amount": 4200,
+  "chequeType": "Account Payee",
+  "status": "Issued",
+  "id": "che-002",
+  "chqNo": "CHQ-00002",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ },
+ {
+  "chequeNumber": "100203",
+  "issueDate": "2026-11-17",
+  "direction": "Expense",
+  "partyName": "Demo Packaging Ltd.",
+  "bankId": "ban-001",
+  "amount": 950,
+  "chequeType": "Account Payee",
+  "status": "Unused",
+  "id": "che-003",
+  "chqNo": "CHQ-00003",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ }
+]

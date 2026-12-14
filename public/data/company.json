@@ -1,0 +1,18 @@
+[
+ {
+  "id": "company",
+  "name": "Farriz Design Ltd.",
+  "shortName": "Farriz",
+  "tagline": "Design · Sourcing · Buying House",
+  "usOffice": "US Office — [Street, City, State, ZIP] (update in Company Settings)",
+  "bdOffice": "Bangladesh Office — [House/Road, Area], Dhaka, Bangladesh (update in Company Settings)",
+  "phone": "+880 0000 000000",
+  "usPhone": "+1 000 000 0000",
+  "email": "info@your-domain.com",
+  "website": "www.your-domain.com",
+  "bin": "",
+  "tin": "",
+  "letterheadNote": "Computer generated document — valid with authorised signature.",
+  "logo": "/brand/farriz-logo.png"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "name": "US Dollar",
+  "code": "USD",
+  "symbol": "$",
+  "rate": 1,
+  "isDefault": true,
+  "position": "Before amount",
+  "status": "Active",
+  "id": "cur-001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ },
+ {
+  "name": "Bangladeshi Taka",
+  "code": "BDT",
+  "symbol": "৳",
+  "rate": 120,
+  "isDefault": false,
+  "position": "Before amount",
+  "status": "Active",
+  "id": "cur-002",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ },
+ {
+  "name": "Euro",
+  "code": "EUR",
+  "symbol": "€",
+  "rate": 0.92,
+  "isDefault": false,
+  "position": "Before amount",
+  "status": "Active",
+  "id": "cur-003",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ },
+ {
+  "name": "British Pound",
+  "code": "GBP",
+  "symbol": "£",
+  "rate": 0.79,
+  "isDefault": false,
+  "position": "Before amount",
+  "status": "Active",
+  "id": "cur-004",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ }
+]

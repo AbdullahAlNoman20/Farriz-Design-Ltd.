@@ -1,0 +1,103 @@
+[
+ {
+  "orderId": "ord-016",
+  "buyerId": "buy-002",
+  "brand": "Demo Brand",
+  "season": "Spring",
+  "year": "2027",
+  "styleNo": "2151X_2152X",
+  "itemDescription": "S/L VERTICAL STRIPE BUTTON FRONT TOP + WIDE-LEG PANT",
+  "content": "VISCOSE / NYLON",
+  "gauge": "12GG",
+  "stitch": "Jersey with vertical stripe",
+  "fit": "Regular",
+  "colorWay": "Ecru / Navy stripe",
+  "sizeRange": "1X-3X",
+  "version": "V1",
+  "date": "2026-08-21",
+  "status": "Issued",
+  "td": "",
+  "refNo": "2151X_2152X",
+  "neckline": "Scoop neck with rib",
+  "shoulder": "Strap, 1.25\" neck strap width",
+  "armhole": "Armhole rib 1.25\"",
+  "bodyConstruction": "Vertical stripe, button front",
+  "hem": "Bottom trim 1\" self",
+  "closure": "Button front",
+  "seams": "Linked",
+  "washFinish": "Soft finish",
+  "polyBag": "Individual poly bag",
+  "cartonSpec": "5-ply export carton",
+  "countryOfOrigin": "Bangladesh",
+  "careInstructions": "Hand wash cold, dry flat",
+  "sketchFront": "/data/img/techpack-FitSpec-r1-c7.jpg",
+  "sketchBack": "/data/img/techpack-FitSpec-r1-c8.jpg",
+  "detailImage": "/data/img/techpack-FitSpec-r1-c9.jpg",
+  "colorways": [
+   {
+    "_id": "c1",
+    "color": "Ecru / Navy",
+    "pantone": "",
+    "yarnComposition": "Viscose / Nylon",
+    "yarnRef": "",
+    "stripeRepeat": "Vertical",
+    "qtyRatio": 100
+   }
+  ],
+  "construction": [
+   {
+    "_id": "k1",
+    "area": "Neck",
+    "detail": "Scoop neck",
+    "technique": "Rib attached",
+    "tolerance": "±0.25\"",
+    "notes": ""
+   },
+   {
+    "_id": "k2",
+    "area": "Front",
+    "detail": "Button placket",
+    "technique": "Linked",
+    "tolerance": "",
+    "notes": ""
+   }
+  ],
+  "trims": [
+   {
+    "_id": "t1",
+    "type": "Button",
+    "description": "15L matching button",
+    "supplierId": "sup-002",
+    "color": "Self",
+    "placement": "CF",
+    "qtyPerPc": 6,
+    "unit": "pcs"
+   },
+   {
+    "_id": "t2",
+    "type": "Label",
+    "description": "Main label",
+    "supplierId": "sup-002",
+    "color": "Buyer std",
+    "placement": "CB neck",
+    "qtyPerPc": 1,
+    "unit": "pcs"
+   }
+  ],
+  "revisions": [
+   {
+    "_id": "r1",
+    "date": "2026-08-21",
+    "rev": "V1",
+    "change": "Initial issue",
+    "by": "TD"
+   }
+  ],
+  "id": "tec-001",
+  "tpNo": "TP-00001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin"
+ }
+]

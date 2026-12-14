@@ -1,0 +1,42 @@
+[
+ {
+  "orderId": "ord-016",
+  "buyerId": "buy-002",
+  "styleNo": "2151X_2152X",
+  "itemDescription": "S/L VERTICAL STRIPE BUTTON FRONT TOP + WIDE-LEG PANT",
+  "shipmentDate": "2027-03-15",
+  "currency": "USD",
+  "paymentTerms": "LC at sight",
+  "portLoading": "Chattogram, Bangladesh",
+  "portDischarge": "New York, USA",
+  "factoryId": "fac-003",
+  "contractDate": "2026-12-02",
+  "status": "Draft",
+  "lcType": "LC at sight",
+  "items": [
+   {
+    "_id": "s1",
+    "style": "2151X",
+    "color": "Ecru / Navy",
+    "qty": 1200,
+    "unitPrice": 3,
+    "total": 3600
+   },
+   {
+    "_id": "s2",
+    "style": "2152X",
+    "color": "Ecru / Navy",
+    "qty": 1200,
+    "unitPrice": 6,
+    "total": 7200
+   }
+  ],
+  "id": "sal-001",
+  "contractNo": "SC-00001",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "createdBy": "usr-admin",
+  "createdByName": "Farriz Admin",
+  "contractValue": 10800
+ }
+]

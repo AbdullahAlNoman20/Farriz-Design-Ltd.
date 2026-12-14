@@ -1,0 +1,1300 @@
+[
+ {
+  "id": "admin",
+  "name": "admin",
+  "permissions": {
+   "accessories": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "buyers": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "factories": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "inquiries": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "negotiations": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "orders": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "suppliers": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "units": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "yarns": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "accessoriesOrders": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "blockPatterns": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "boms": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "bookings": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "btbLcs": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "budgets": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "commissionInvoices": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "compliance": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "costings": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "debitCreditNotes": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "documents": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "factoryQuotations": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "inspections": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "labTests": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "measurements": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "ppMeetings": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "purchaseOrders": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "salesContracts": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "samples": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "shipments": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "styles": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "techpacks": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "tna": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "attendance": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "bankAccounts": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "bankTransactions": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "cashAdjustments": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "cheques": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "creditVouchers": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "currencies": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "dailyProduction": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "debitVouchers": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "designations": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "employees": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "expenseCategories": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "incomeCategories": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "leaves": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "materialRequisitions": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "productionPlans": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "salaries": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "stockLedger": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "users": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ]
+  },
+  "locked": true
+ },
+ {
+  "id": "us_office",
+  "name": "us_office",
+  "permissions": {
+   "accessories": [
+    "view",
+    "print"
+   ],
+   "buyers": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "factories": [
+    "view",
+    "print"
+   ],
+   "inquiries": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "negotiations": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "orders": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "suppliers": [
+    "view",
+    "print"
+   ],
+   "units": [
+    "view",
+    "print"
+   ],
+   "yarns": [
+    "view",
+    "print"
+   ],
+   "accessoriesOrders": [],
+   "blockPatterns": [
+    "view",
+    "print"
+   ],
+   "boms": [
+    "view",
+    "print"
+   ],
+   "bookings": [],
+   "btbLcs": [],
+   "budgets": [],
+   "commissionInvoices": [
+    "view",
+    "create",
+    "edit",
+    "print"
+   ],
+   "compliance": [
+    "view",
+    "print"
+   ],
+   "costings": [
+    "view",
+    "print"
+   ],
+   "debitCreditNotes": [],
+   "documents": [
+    "view",
+    "create",
+    "edit",
+    "print"
+   ],
+   "factoryQuotations": [],
+   "inspections": [
+    "view",
+    "print"
+   ],
+   "labTests": [
+    "view",
+    "print"
+   ],
+   "measurements": [
+    "view",
+    "print"
+   ],
+   "ppMeetings": [],
+   "purchaseOrders": [],
+   "salesContracts": [],
+   "samples": [
+    "view",
+    "print"
+   ],
+   "shipments": [
+    "view",
+    "print"
+   ],
+   "styles": [
+    "view",
+    "print"
+   ],
+   "techpacks": [
+    "view",
+    "print"
+   ],
+   "tna": [
+    "view",
+    "print"
+   ],
+   "attendance": [],
+   "bankAccounts": [],
+   "bankTransactions": [],
+   "cashAdjustments": [],
+   "cheques": [],
+   "creditVouchers": [],
+   "currencies": [],
+   "dailyProduction": [
+    "view",
+    "print"
+   ],
+   "debitVouchers": [],
+   "designations": [],
+   "employees": [],
+   "expenseCategories": [],
+   "incomeCategories": [],
+   "leaves": [],
+   "materialRequisitions": [],
+   "productionPlans": [
+    "view",
+    "print"
+   ],
+   "salaries": [],
+   "stockLedger": [],
+   "users": []
+  },
+  "locked": false
+ },
+ {
+  "id": "bd_office",
+  "name": "bd_office",
+  "permissions": {
+   "accessories": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "buyers": [
+    "view",
+    "create",
+    "edit",
+    "print"
+   ],
+   "factories": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "inquiries": [
+    "view",
+    "print"
+   ],
+   "negotiations": [
+    "view",
+    "print"
+   ],
+   "orders": [
+    "view",
+    "create",
+    "edit",
+    "print"
+   ],
+   "suppliers": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "units": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "yarns": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "accessoriesOrders": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "blockPatterns": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "boms": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "bookings": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "btbLcs": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "budgets": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "commissionInvoices": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "compliance": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "costings": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "debitCreditNotes": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "documents": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "factoryQuotations": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "inspections": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "labTests": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "measurements": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "ppMeetings": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "purchaseOrders": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "salesContracts": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "samples": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "shipments": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "styles": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "techpacks": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "tna": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "attendance": [],
+   "bankAccounts": [
+    "view",
+    "print"
+   ],
+   "bankTransactions": [],
+   "cashAdjustments": [],
+   "cheques": [],
+   "creditVouchers": [],
+   "currencies": [],
+   "dailyProduction": [
+    "view",
+    "print"
+   ],
+   "debitVouchers": [],
+   "designations": [],
+   "employees": [],
+   "expenseCategories": [],
+   "incomeCategories": [],
+   "leaves": [],
+   "materialRequisitions": [],
+   "productionPlans": [
+    "view",
+    "print"
+   ],
+   "salaries": [],
+   "stockLedger": [
+    "view",
+    "print"
+   ],
+   "users": []
+  },
+  "locked": false
+ },
+ {
+  "id": "factory",
+  "name": "factory",
+  "permissions": {
+   "accessories": [
+    "view",
+    "print"
+   ],
+   "buyers": [
+    "view",
+    "print"
+   ],
+   "factories": [
+    "view",
+    "print"
+   ],
+   "inquiries": [],
+   "negotiations": [],
+   "orders": [
+    "view",
+    "print"
+   ],
+   "suppliers": [
+    "view",
+    "print"
+   ],
+   "units": [
+    "view",
+    "print"
+   ],
+   "yarns": [
+    "view",
+    "print"
+   ],
+   "accessoriesOrders": [
+    "view",
+    "print"
+   ],
+   "blockPatterns": [
+    "view",
+    "print"
+   ],
+   "boms": [
+    "view",
+    "print"
+   ],
+   "bookings": [],
+   "btbLcs": [],
+   "budgets": [],
+   "commissionInvoices": [],
+   "compliance": [
+    "view",
+    "print"
+   ],
+   "costings": [],
+   "debitCreditNotes": [],
+   "documents": [
+    "view",
+    "print"
+   ],
+   "factoryQuotations": [],
+   "inspections": [
+    "view",
+    "create",
+    "edit",
+    "print"
+   ],
+   "labTests": [],
+   "measurements": [
+    "view",
+    "print"
+   ],
+   "ppMeetings": [
+    "view",
+    "print"
+   ],
+   "purchaseOrders": [
+    "view",
+    "print"
+   ],
+   "salesContracts": [
+    "view",
+    "print"
+   ],
+   "samples": [
+    "view",
+    "print"
+   ],
+   "shipments": [
+    "view",
+    "create",
+    "edit",
+    "print"
+   ],
+   "styles": [
+    "view",
+    "print"
+   ],
+   "techpacks": [
+    "view",
+    "print"
+   ],
+   "tna": [
+    "view",
+    "print"
+   ],
+   "attendance": [],
+   "bankAccounts": [],
+   "bankTransactions": [],
+   "cashAdjustments": [],
+   "cheques": [],
+   "creditVouchers": [],
+   "currencies": [],
+   "dailyProduction": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "debitVouchers": [],
+   "designations": [],
+   "employees": [],
+   "expenseCategories": [],
+   "incomeCategories": [],
+   "leaves": [],
+   "materialRequisitions": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "productionPlans": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "salaries": [],
+   "stockLedger": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "users": []
+  },
+  "locked": false
+ },
+ {
+  "id": "accounts",
+  "name": "accounts",
+  "permissions": {
+   "accessories": [
+    "view",
+    "print"
+   ],
+   "buyers": [
+    "view",
+    "create",
+    "edit",
+    "print"
+   ],
+   "factories": [
+    "view",
+    "print"
+   ],
+   "inquiries": [],
+   "negotiations": [],
+   "orders": [
+    "view",
+    "print"
+   ],
+   "suppliers": [
+    "view",
+    "create",
+    "edit",
+    "print"
+   ],
+   "units": [
+    "view",
+    "print"
+   ],
+   "yarns": [
+    "view",
+    "print"
+   ],
+   "accessoriesOrders": [
+    "view",
+    "print"
+   ],
+   "blockPatterns": [],
+   "boms": [],
+   "bookings": [],
+   "btbLcs": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "budgets": [
+    "view",
+    "print"
+   ],
+   "commissionInvoices": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "compliance": [],
+   "costings": [
+    "view",
+    "print"
+   ],
+   "debitCreditNotes": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "documents": [],
+   "factoryQuotations": [],
+   "inspections": [],
+   "labTests": [],
+   "measurements": [],
+   "ppMeetings": [],
+   "purchaseOrders": [
+    "view",
+    "print"
+   ],
+   "salesContracts": [
+    "view",
+    "print"
+   ],
+   "samples": [],
+   "shipments": [
+    "view",
+    "print"
+   ],
+   "styles": [],
+   "techpacks": [],
+   "tna": [],
+   "attendance": [],
+   "bankAccounts": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "bankTransactions": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "cashAdjustments": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "cheques": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "creditVouchers": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "currencies": [
+    "view",
+    "print"
+   ],
+   "dailyProduction": [],
+   "debitVouchers": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "designations": [],
+   "employees": [],
+   "expenseCategories": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "incomeCategories": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "leaves": [],
+   "materialRequisitions": [],
+   "productionPlans": [],
+   "salaries": [],
+   "stockLedger": [],
+   "users": []
+  },
+  "locked": false
+ },
+ {
+  "id": "hr",
+  "name": "hr",
+  "permissions": {
+   "accessories": [
+    "view",
+    "print"
+   ],
+   "buyers": [
+    "view",
+    "print"
+   ],
+   "factories": [
+    "view",
+    "print"
+   ],
+   "inquiries": [],
+   "negotiations": [],
+   "orders": [],
+   "suppliers": [
+    "view",
+    "print"
+   ],
+   "units": [
+    "view",
+    "print"
+   ],
+   "yarns": [
+    "view",
+    "print"
+   ],
+   "accessoriesOrders": [],
+   "blockPatterns": [],
+   "boms": [],
+   "bookings": [],
+   "btbLcs": [],
+   "budgets": [],
+   "commissionInvoices": [],
+   "compliance": [],
+   "costings": [],
+   "debitCreditNotes": [],
+   "documents": [],
+   "factoryQuotations": [],
+   "inspections": [],
+   "labTests": [],
+   "measurements": [],
+   "ppMeetings": [],
+   "purchaseOrders": [],
+   "salesContracts": [],
+   "samples": [],
+   "shipments": [],
+   "styles": [],
+   "techpacks": [],
+   "tna": [],
+   "attendance": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "bankAccounts": [],
+   "bankTransactions": [],
+   "cashAdjustments": [],
+   "cheques": [],
+   "creditVouchers": [],
+   "currencies": [],
+   "dailyProduction": [],
+   "debitVouchers": [],
+   "designations": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "employees": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "expenseCategories": [],
+   "incomeCategories": [],
+   "leaves": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "materialRequisitions": [],
+   "productionPlans": [],
+   "salaries": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "print",
+    "approve"
+   ],
+   "stockLedger": [],
+   "users": []
+  },
+  "locked": false
+ }
+]
