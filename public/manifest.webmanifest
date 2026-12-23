@@ -1,1 +1,9 @@
-{ "name": "Farriz Design Ltd. — Buying House ERP", "short_name": "Farriz ERP", "start_url": "/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f8a3c", "icons": [{ "src": "/favicon.png", "sizes": "128x128", "type": "image/png" }] }
+{
+  "name": "Farriz Design Ltd.   Buying House ERP",
+  "short_name": "Farriz ERP",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f8a3c",
+  "icons": [{ "src": "/favicon.png", "sizes": "128x128", "type": "image/png" }]
+}

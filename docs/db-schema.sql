@@ -1,4 +1,4 @@
--- Farriz Buying House ERP — MySQL 8 / MariaDB schema (generated). Review types & indexes before production.
+-- Farriz Buying House ERP   MySQL 8 / MariaDB schema (generated). Review types & indexes before production.
 SET NAMES utf8mb4;
 
 CREATE TABLE accessories (
