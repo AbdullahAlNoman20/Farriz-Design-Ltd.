@@ -24,7 +24,7 @@ export default function Sidebar({ moduleSlug, role, collapsed, mobileOpen, onClo
           {!collapsed && <div className="min-w-0 flex-1"><p className="truncate font-display text-sm font-extrabold text-white">{company.shortName || 'Farriz'} ERP</p><p className="truncate text-[10px] uppercase tracking-widest text-accent-300">{mod.label}</p></div>}
           <button className="btn-icon text-ink-300 hover:bg-navy-800 lg:hidden" onClick={onClose} aria-label="Close menu"><FiX /></button>
         </div>
-        <nav className="flex-1 space-y-4 overflow-y-auto px-3 py-4">
+        <nav className="no-scrollbar flex-1 space-y-4 overflow-y-auto px-3 py-4">
           {mod.groups.map((g) => {
             const items = g.items.map((i) => resolveItem(i, moduleSlug)).filter((i) => i && (!i.entity || can(role, i.key, 'view')));
             if (!items.length) return null;

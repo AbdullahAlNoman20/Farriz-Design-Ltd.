@@ -167,9 +167,7 @@ export default function OrderDocuments() {
             </Link>
             {can(user.role, "orders", "print") && (
               <Link
-                to={`/print-order/${id}`}
-                target="_blank"
-                className="btn btn-navy"
+                 to={`/print-order/${id}`} className="btn btn-navy"
               >
                 <FiPrinter /> Print all documents
               </Link>
@@ -308,9 +306,7 @@ export default function OrderDocuments() {
                             {can(user.role, e.key, "print") && (
                               <Link
                                 className="btn-icon"
-                                to={`/print/${e.slug}/${rec.id}`}
-                                target="_blank"
-                                title="Print"
+                                 to={`/print/${e.slug}/${rec.id}`} title="Print"
                               >
                                 <FiPrinter size={15} />
                               </Link>

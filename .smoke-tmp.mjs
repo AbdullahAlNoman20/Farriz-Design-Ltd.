@@ -20184,6 +20184,7 @@ for (const e of ENTITIES2) {
 var ord = data("orders")[0];
 await visit(`/app/admin/orders/${ord.id}/hub`, "order hub");
 await visit("/app/admin/order-centre", "order centre");
+await visit(`/app/admin/order-tracker/${ord.id}`, "tracker detail");
 await visit(`/app/admin/order-centre/${ord.id}`, "order documents");
 await visit(`/print-order/${ord.id}`, "order print pack");
 for (const r of ["us_office", "bd_office", "factory", "accounts", "hr"]) {

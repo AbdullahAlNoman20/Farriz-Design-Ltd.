@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T15:52:53.564Z",
+ "generatedAt": "2026-12-24T15:33:28.652Z",
  "items": {
   "hero": {
    "id": "NPPlYOnhBuQ",
@@ -225,6 +225,24 @@
    "author": "Collab Media",
    "authorUrl": "https://unsplash.com/@collab_media?utm_source=farriz_erp&utm_medium=referral",
    "photoUrl": "https://unsplash.com/photos/a-woman-using-a-sewing-machine-to-sew-clothes-upKXvfgKABY?utm_source=farriz_erp&utm_medium=referral"
+  },
+  "dash-accounts": {
+   "id": "8wLZi9OhsWU",
+   "query": "accountant desk ledger calculator",
+   "url": "https://images.unsplash.com/photo-1709880945165-d2208c6ad2ec?ixid=M3wxMTY5Njg3fDB8MXxzZWFyY2h8MXx8YWNjb3VudGFudCUyMGRlc2slMjBsZWRnZXIlMjBjYWxjdWxhdG9yfGVufDF8MHx8fDE3OTgxMjYzODd8MA&ixlib=rb-4.1.0",
+   "alt": "a calculator sitting on top of a table next to a laptop",
+   "author": "Jakub Żerdzicki",
+   "authorUrl": "https://unsplash.com/@jakubzerdzicki?utm_source=farriz_erp&utm_medium=referral",
+   "photoUrl": "https://unsplash.com/photos/a-calculator-sitting-on-top-of-a-table-next-to-a-laptop-8wLZi9OhsWU?utm_source=farriz_erp&utm_medium=referral"
+  },
+  "dash-hr": {
+   "id": "qFSQFSmfZkA",
+   "query": "human resources interview office",
+   "url": "https://images.unsplash.com/photo-1686771416282-3888ddaf249b?ixid=M3wxMTY5Njg3fDB8MXxzZWFyY2h8MXx8aHVtYW4lMjByZXNvdXJjZXMlMjBpbnRlcnZpZXclMjBvZmZpY2V8ZW58MXwwfHx8MTc5ODEyNjM4OHww&ixlib=rb-4.1.0",
+   "alt": "a man and a woman shaking hands in front of a laptop",
+   "author": "Mina Rad",
+   "authorUrl": "https://unsplash.com/@miinrad?utm_source=farriz_erp&utm_medium=referral",
+   "photoUrl": "https://unsplash.com/photos/a-man-and-a-woman-shaking-hands-in-front-of-a-laptop-qFSQFSmfZkA?utm_source=farriz_erp&utm_medium=referral"
   }
  }
 }

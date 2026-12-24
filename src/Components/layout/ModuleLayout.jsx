@@ -16,7 +16,8 @@ import Sidebar from "./Sidebar";
 import Topbar from "./Topbar";
 import Letterhead, { LetterFooter } from "../Shared/Letterhead";
 import Loader from "../Shared/Loader";
-import GlobalErrorBoundary from "../Shared/GlobalErrorBoundary";
+import GlobalErrorBoundary from '../Shared/GlobalErrorBoundary';
+import { FiArrowLeft } from 'react-icons/fi';
 
 const PAGE_TITLES = {
   dashboard: "Dashboard",
@@ -36,6 +37,13 @@ const PAGE_TITLES = {
   roles: "Roles & Permissions",
   settings: "Settings",
 };
+
+// goes back to the page the user came from; if the page was opened directly, back to the workspace dashboard
+function BackButton({ module }) {
+  const navigate = useNavigate();
+  const go = () => (window.history.state && window.history.state.idx > 0 ? navigate(-1) : navigate(`/app/${module}/dashboard`));
+  return <button type="button" onClick={go} className="btn btn-outline btn-sm no-print mb-3"><FiArrowLeft /> Back</button>;
+}
 
 export default function ModuleLayout() {
   const { module } = useParams();
@@ -77,6 +85,7 @@ export default function ModuleLayout() {
           }
         />
         <main className="mx-auto w-full max-w-[1500px] p-4 sm:p-6">
+          {seg !== 'dashboard' && <BackButton module={module} />}
           <div className="print-only">
             <Letterhead compact />
             <p className="mb-2 mt-1 bg-navy-900 px-2 py-1 text-center text-xs font-extrabold uppercase tracking-widest text-white">

@@ -399,10 +399,7 @@ export default function EntityList({
                         <Link
                           className="btn-icon"
                           to={`/print/${entity.slug}/${r.id}`}
-                          title="Print"
-                          target="_blank"
-                        >
-                          <FiPrinter size={15} />
+                          title="Print"><FiPrinter size={15} />
                         </Link>
                       )}
                       {canD && (

@@ -38,7 +38,8 @@ const GROUP_TONE = [
 function usePrintLandscape() {
   useEffect(() => {
     const s = document.createElement("style");
-    s.textContent = "@media print{@page{size:A3 landscape;margin:8mm}}";
+    s.textContent =
+      "@media print{@page{size:A4 landscape;margin:10mm 8mm 12mm}}";
     document.head.appendChild(s);
     return () => s.remove();
   }, []);
@@ -62,6 +63,7 @@ const Stage = ({ s }) => (
 export default function OrderTracker() {
   usePrintLandscape();
   const { module } = useParams();
+  const navigate = useNavigate();
   const { data, loading } = useCollections(KEYS);
   const [q, setQ] = useState("");
   const [buyer, setBuyer] = useState("");
@@ -263,7 +265,12 @@ export default function OrderTracker() {
           </span>
         </div>
       </div>
-      <div className="card overflow-hidden">
+      <TrackerPrintTable
+        rows={view}
+        totals={totals}
+        filters={`Printed ${fmtDate(new Date().toISOString())} · ${view.length} order line(s)${buyer ? ` · Buyer: ${(data.buyers || []).find((b) => b.id === buyer)?.name || ""}` : ""}${season ? ` · Season: ${season}` : ""}${status ? ` · Status: ${status}` : ""}${q ? ` · Search: “${q}”` : ""}`}
+      />
+      <div className="card no-print overflow-hidden">
         <div className="table-scroll max-h-[70vh]">
           <table className="w-max min-w-full border-separate border-spacing-0">
             <thead className="sticky top-0 z-10">
@@ -401,7 +408,14 @@ export default function OrderTracker() {
                 </tr>
               )}
               {view.map((r, i) => (
-                <tr key={r.key} className="row-hover animate-fade-in">
+                <tr
+                  key={r.key}
+                  className="row-hover animate-fade-in cursor-pointer"
+                  title="Open this order"
+                  onClick={() =>
+                    navigate(`/app/${module}/order-tracker/${r.order.id}`)
+                  }
+                >
                   <td
                     className={`${cell} sticky left-0 z-[5] w-[42px] bg-white text-center`}
                   >
@@ -411,12 +425,9 @@ export default function OrderTracker() {
                     className={`${cell} sticky z-[5] w-[88px] bg-white font-semibold`}
                     style={{ left: 42 }}
                   >
-                    <Link
-                      className="text-brand-700 hover:underline"
-                      to={`/go/orders/${r.order.id}`}
-                    >
+                    <span className="text-brand-700 hover:underline">
                       {r.order.poNo || r.order.orderNo}
-                    </Link>
+                    </span>
                   </td>
                   <td
                     className={`${cell} sticky z-[5] w-[88px] bg-white font-semibold`}
@@ -523,8 +534,7 @@ export default function OrderTracker() {
           </table>
         </div>
       </div>
-      <p className="mt-3 flex flex-wrap gap-3 text-xs text-ink-500">
-        <span className="pill bg-brand-100 text-brand-800">Apvd</span>
+      <p className="no-print mt-3 flex flex-wrap items-center gap-3 text-xs text-ink-500"><b>Click any row to open that order.</b><span className="pill bg-brand-100 text-brand-800">Apvd</span>
         <span className="pill bg-accent-100 text-accent-800">
           AWC / Resubmit
         </span>

@@ -180,19 +180,13 @@ export default function EntityDetail({ entityKey, basePath }) {
                       className="absolute right-0 z-20 mt-1 w-52 animate-scale-in rounded-xl border border-ink-100 bg-white p-1"
                       onMouseLeave={() => setMenu(false)}
                     >
-                      <Link
-                        to={`/print/${entity.slug}/${id}`}
-                        target="_blank"
-                        className="block rounded-lg px-3 py-2 text-sm hover:bg-ink-50"
-                      >
+                      <Link to={`/print/${entity.slug}/${id}`} className="block rounded-lg px-3 py-2 text-sm hover:bg-ink-50">
                         {entity.label} (standard)
                       </Link>
                       {entity.printVariants.map((v) => (
                         <Link
                           key={v.key}
-                          to={`/print/${entity.slug}/${id}?variant=${v.key}`}
-                          target="_blank"
-                          className="block rounded-lg px-3 py-2 text-sm hover:bg-ink-50"
+                          to={`/print/${entity.slug}/${id}?variant=${v.key}`} className="block rounded-lg px-3 py-2 text-sm hover:bg-ink-50"
                         >
                           {v.label}
                         </Link>
@@ -203,11 +197,7 @@ export default function EntityDetail({ entityKey, basePath }) {
               ) : (
                 <Link
                   to={`/print/${entity.slug}/${id}`}
-                  target="_blank"
-                  className="btn btn-navy"
-                >
-                  <FiPrinter /> Print
-                </Link>
+                  className="btn btn-navy"><FiPrinter /> Print</Link>
               ))}
             {canC && (
               <button className="btn btn-outline" onClick={duplicate}>

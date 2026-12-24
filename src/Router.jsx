@@ -18,6 +18,7 @@ import Loader from "./Components/Shared/Loader";
 import ModuleDashboard from "./Pages/modules/Dashboards";
 import OrderTracker from "./Pages/modules/OrderTracker";
 import OrderCentre from "./Pages/modules/OrderCentre";
+import OrderTrackerDetail from "./Pages/modules/OrderTrackerDetail";
 import OrderDocuments from "./Pages/modules/OrderDocuments";
 import PrintOrderPack from "./Pages/modules/PrintOrderPack";
 import TnaBoard from "./Pages/modules/TnaBoard";
@@ -90,6 +91,7 @@ const Router = createBrowserRouter([
       { index: true, element: <Navigate to="dashboard" replace /> },
       { path: "dashboard", element: <ModuleDashboard /> },
       { path: "order-tracker", element: <OrderTracker /> },
+      { path: "order-tracker/:id", element: <OrderTrackerDetail /> },
       { path: "tna-board", element: <TnaBoard /> },
       { path: "quotation-compare", element: <QuotationCompare /> },
       { path: "documents-center", element: <DocumentsCenter /> },
