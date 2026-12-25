@@ -18,13 +18,14 @@ import Loader from "./Components/Shared/Loader";
 import ModuleDashboard from "./Pages/modules/Dashboards";
 import OrderTracker from "./Pages/modules/OrderTracker";
 import OrderCentre from "./Pages/modules/OrderCentre";
-import OrderTrackerDetail from "./Pages/modules/OrderTrackerDetail";
+import OrderTrackerDetail from './Pages/modules/OrderTrackerDetail';
 import OrderDocuments from "./Pages/modules/OrderDocuments";
 import PrintOrderPack from "./Pages/modules/PrintOrderPack";
 import TnaBoard from "./Pages/modules/TnaBoard";
 import QuotationCompare from "./Pages/modules/QuotationCompare";
 import DocumentsCenter from "./Pages/modules/DocumentsCenter";
 import Reports from "./Pages/modules/Reports";
+import ProductDetail from './Pages/Home/ProductDetail';
 import {
   MonthlyTransactions,
   PartyLedger,
@@ -61,7 +62,8 @@ const Router = createBrowserRouter([
     element: <Root />,
     children: [{ index: true, element: <Home /> }],
   },
-  { path: "/login", element: <Login /> },
+  { path: '/login', element: <Login /> },
+  { path: '/products/:slug', element: <ProductDetail /> },
   { path: "/unauthorized", element: <Unauthorized /> },
   { path: "/go/:slug/:id", element: <GoRedirect /> },
   {

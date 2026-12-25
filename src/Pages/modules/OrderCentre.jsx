@@ -5,7 +5,6 @@ import { FiFolder, FiPlus } from "react-icons/fi";
 import { ENTITIES, ORDER_LINKED } from "../../Components/constants/schema";
 import { can } from "../../Components/constants/permissions";
 import { useAuth } from "../../Components/hooks/useAuth";
-import { useCollections } from "../../Components/hooks/useCollection";
 import { missingFields } from "../../Components/utils/completeness";
 import { fmtDate, fmtMoney, fmtNum } from "../../Components/utils/format";
 import { OrderThumb } from "../../Components/Shared/Photo";
@@ -14,6 +13,9 @@ import Loader from "../../Components/Shared/Loader";
 import PageHeader from "../../Components/Shared/PageHeader";
 import SearchInput from "../../Components/Shared/SearchInput";
 import EmptyState from "../../Components/Shared/EmptyState";
+import { useCollections } from '../../Components/hooks/useCollection';
+import { readLogs } from '../../Components/services/activityLog';
+import { evaluateOrder, fmtSpan, indexLogs, WORKFLOW_KEYS } from './lib/workflow';
 
 const ORDER_ENTITY = ENTITIES.find((e) => e.key === "orders");
 
@@ -21,16 +23,7 @@ export default function OrderCentre() {
   const { module } = useParams();
   const { user } = useAuth();
   const navigate = useNavigate();
-  const keys = useMemo(
-    () => [
-      "orders",
-      "buyers",
-      ...ORDER_LINKED.filter((e) => can(user.role, e.key, "view")).map(
-        (e) => e.key,
-      ),
-    ],
-    [user.role],
-  );
+  const keys = useMemo(() => Array.from(new Set(['orders', 'buyers', ...WORKFLOW_KEYS, ...ORDER_LINKED.filter((e) => can(user.role, e.key, 'view')).map((e) => e.key)])), [user.role]);
   const { data, loading } = useCollections(keys);
   const [q, setQ] = useState("");
   const [buyer, setBuyer] = useState("");
@@ -39,9 +32,7 @@ export default function OrderCentre() {
 
   const rows = useMemo(() => {
     if (loading) return [];
-    const buyers = Object.fromEntries(
-      (data.buyers || []).map((b) => [b.id, b]),
-    );
+        const buyers = Object.fromEntries((data.buyers || []).map((b) => [b.id, b])); const idx = indexLogs(readLogs());
     return (data.orders || [])
       .map((o) => {
         let docs = 0;
@@ -54,7 +45,7 @@ export default function OrderCentre() {
             }
           }),
         );
-        return { o, buyerName: buyers[o.buyerId]?.name || "", docs, gaps };
+        return { o, buyerName: buyers[o.buyerId]?.name || '', docs, gaps, now: evaluateOrder(o, data, idx) };
       })
       .sort((a, b) => (b.o.createdAt || "").localeCompare(a.o.createdAt || ""));
   }, [data, loading]);
@@ -194,13 +185,13 @@ export default function OrderCentre() {
                   <th className={`${th} text-right`}>Value</th>
                   <th className={th}>Ship date</th>
                   <th className={th}>Status</th>
-                  <th className={`${th} text-right`}>Documents</th>
+                  <th className={th}>Now at</th><th className={`${th} text-right`}>Documents</th>
                   <th className={`${th} text-right`}>Empty fields</th>
                   <th className={th} />
                 </tr>
               </thead>
               <tbody>
-                {view.map(({ o, buyerName, docs, gaps }) => (
+                {view.map(({ o, buyerName, docs, gaps, now }) => (
                   <tr
                     key={o.id}
                     className="row-hover cursor-pointer"
@@ -227,6 +218,7 @@ export default function OrderCentre() {
                     <td className="td">
                       <Badge value={o.status} />
                     </td>
+                    <td className="td"><span className="block max-w-[16rem] text-xs font-semibold text-navy-900">{now.cancelled ? 'Cancelled' : now.finished ? 'All steps finished' : now.ready.map((s) => s.label).join(' · ')}</span><span className="mt-0.5 block text-[11px] text-ink-500">{now.done} of {now.total} steps{!now.finished && !now.cancelled && now.ready[0]?.waitMs != null ? ` · waiting ${fmtSpan(now.ready[0].waitMs)}` : ''}</span><span className="mt-1 block h-1 w-28 overflow-hidden rounded-full bg-ink-100"><span className="block h-full rounded-full bg-brand-600" style={{ width: `${(now.done / now.total) * 100}%` }} /></span></td>
                     <td className="td text-right font-semibold">{docs}</td>
                     <td className="td text-right">
                       {gaps ? (

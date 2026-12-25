@@ -3,10 +3,11 @@
 // and saves the result in public/data/images.json. To change a photo: edit its phrase (or add `pick: 2` to take the
 // third result instead of the first) and run `npm run images -- --only=<key>`.
 export const IMAGE_QUERIES = {
-  hero: { q: 'knitwear sweaters folded stack', orientation: 'landscape' },
-  about: { q: 'knitting machine garment factory', orientation: 'landscape' },
-  compliance: { q: 'garment quality inspection table', orientation: 'landscape' },
-  login: { q: 'wool yarn knitted fabric texture', orientation: 'landscape' },
+  hero: { q: 'knitted fabric macro texture', orientation: 'landscape' },
+  about: { q: 'flat knitting machine close up', orientation: 'landscape' },
+  compliance: { q: 'fabric inspection quality control textile', orientation: 'landscape' },
+  login: { q: 'wool knit fabric texture close up', orientation: 'landscape' },
+  'fabric-yarn': { q: 'yarn cones textile spools', orientation: 'landscape' },
 
   'product-tank': { q: 'knit tank top', orientation: 'squarish' },
   'product-tube': { q: 'knitted tube top', orientation: 'squarish' },

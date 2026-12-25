@@ -148,6 +148,8 @@ async function visit(url, label, role = "admin") {
 const U = (role) => users.find((u) => u.role === role);
 // public
 await visit("/", "home");
+for (const slug of ["tank-tops", "sweaters-and-cardigans", "no-such-product"])
+  await visit(`/products/${slug}`, `product ${slug}`);
 await visit("/login", "login");
 // admin full sweep
 login(U("admin"));

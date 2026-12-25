@@ -19,7 +19,8 @@ import Loader from "../../Components/Shared/Loader";
 import Badge from "../../Components/Shared/Badge";
 import Icon from "../../Components/Shared/Icon";
 import EmptyState from "../../Components/Shared/EmptyState";
-import Photo from "../../Components/Shared/Photo";
+import Photo from '../../Components/Shared/Photo';
+import MyWork from './lib/MyWork';
 import {
   BarChart,
   DonutChart,
@@ -179,15 +180,13 @@ export default function ModuleDashboard() {
     badge: o.status,
     to: `${base}/orders/${o.id}`,
   });
-  const header = (
-    <Photo name={`dash-${module}`} className="mb-5 h-36 rounded-2xl">
+  const banner = (
+    <Photo name={`dash-${module}`} blur="left" className="mb-5 h-36 rounded-2xl">
       <div className="absolute inset-0 bg-navy-950/60" />
       <div className="absolute inset-x-0 bottom-0 p-5 text-white">
         <h1 className="font-display text-xl font-extrabold">{`${mod.label}   ${module === "admin" ? "Executive overview" : "Dashboard"}`}</h1>
-        <p className="text-sm text-white/85">{`Signed in as ${user.name}. ${mod.sub}.`}</p>
-      </div>
-    </Photo>
-  );
+        <p className="text-sm text-white/85">{`Signed in as ${user.name}. ${mod.sub}.`}</p></div></Photo>);
+  const header = (<>{banner}<MyWork module={module} /></>);
 
   if (module === "us-office")
     return (

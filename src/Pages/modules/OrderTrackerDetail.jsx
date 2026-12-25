@@ -8,11 +8,13 @@ import { OrderThumb } from '../../Components/Shared/Photo';
 import Badge from '../../Components/Shared/Badge';
 import Loader from '../../Components/Shared/Loader';
 import PageHeader from '../../Components/Shared/PageHeader';
-import { buildTrackerRows, SAMPLE_GROUPS, COMPLIANCE_COLS, stageClass } from './lib/tracker';
 import TrackerPrintTable from './lib/TrackerPrintTable';
 import { MILESTONES } from './lib/TrackerPrintTable';
+import { buildTrackerRows, COMPLIANCE_COLS, SAMPLE_GROUPS, stageClass } from './lib/tracker';
+import OrderRoadmap from './lib/OrderRoadmap';
+import { WORKFLOW_KEYS } from './lib/workflow';
 
-const KEYS = ['orders', 'buyers', 'samples', 'compliance', 'productionPlans', 'shipments'];
+const KEYS = Array.from(new Set(['orders', 'buyers', 'samples', 'compliance', 'productionPlans', 'shipments', ...WORKFLOW_KEYS]));
 const show = (v) => (v === '' || v === null || v === undefined ? '—' : v);
 const th = 'border border-ink-300 bg-brand-50 px-2 py-1.5 text-left text-[11px] font-bold text-ink-800';
 const td = 'border border-ink-200 px-2 py-1.5 text-[12px]';
@@ -48,6 +50,8 @@ export default function OrderTrackerDetail() {
         </div>
         <p className="mt-3 text-sm"><b>Special instruction: </b>{show(o.specialInstruction)}</p>
       </Section>
+
+      <OrderRoadmap order={o} data={data} base={`/app/${module}`} />
 
       <Section title="Order lines">
         <div className="table-scroll"><table className="w-full border-collapse"><thead><tr>{['Style', 'Colour', 'Item', 'Qty', 'Unit price', 'Value', 'Ship date', 'Shipped', 'Short', 'Excess'].map((h) => <th key={h} className={th}>{h}</th>)}</tr></thead>

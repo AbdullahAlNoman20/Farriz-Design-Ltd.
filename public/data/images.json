@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T15:33:28.652Z",
+ "generatedAt": "2026-12-25T09:51:48.185Z",
  "items": {
   "hero": {
    "id": "NPPlYOnhBuQ",
@@ -243,6 +243,15 @@
    "author": "Mina Rad",
    "authorUrl": "https://unsplash.com/@miinrad?utm_source=farriz_erp&utm_medium=referral",
    "photoUrl": "https://unsplash.com/photos/a-man-and-a-woman-shaking-hands-in-front-of-a-laptop-qFSQFSmfZkA?utm_source=farriz_erp&utm_medium=referral"
+  },
+  "fabric-yarn": {
+   "id": "q6YXAwhAH14",
+   "query": "yarn cones textile spools",
+   "url": "https://images.unsplash.com/photo-1660733101149-6181cc8ab9d6?ixid=M3wxMTY5Njg3fDB8MXxzZWFyY2h8MXx8eWFybiUyMGNvbmVzJTIwdGV4dGlsZSUyMHNwb29sc3xlbnwxfDB8fHwxNzk4MTkyMzA3fDA&ixlib=rb-4.1.0",
+   "alt": "a pile of different colored tires",
+   "author": "Bozhin Karaivanov",
+   "authorUrl": "https://unsplash.com/@bkaraivanov?utm_source=farriz_erp&utm_medium=referral",
+   "photoUrl": "https://unsplash.com/photos/a-pile-of-different-colored-tires-q6YXAwhAH14?utm_source=farriz_erp&utm_medium=referral"
   }
  }
 }

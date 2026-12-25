@@ -66,6 +66,28 @@ var init_portfolio = __esm({
         cta1: "Contact us",
         cta2: "Staff sign in",
       },
+      highlights: [
+        {
+          icon: "FiGlobe",
+          title: "Two offices",
+          text: "US buyer desk and Bangladesh merchandising",
+        },
+        {
+          icon: "FiLayers",
+          title: "Style to shipment",
+          text: "Tech pack, BOM, samples, TNA, shipping",
+        },
+        {
+          icon: "FiCheckSquare",
+          title: "Approval tracking",
+          text: "Fit, lab dip, PP, TOP and trims",
+        },
+        {
+          icon: "FiShield",
+          title: "Recorded changes",
+          text: "Old and new value saved for every correction",
+        },
+      ],
       about: {
         title: "Who we are",
         paras: [
@@ -80,76 +102,164 @@ var init_portfolio = __esm({
         ],
       },
       products: [
-        ["product-tank", "Tank tops"],
-        ["product-tube", "Tube tops"],
-        ["product-pants", "Wide-leg pants"],
-        ["product-skirt", "Skirts"],
-        ["product-dress", "Maxi dresses"],
-        ["product-bralette", "Crochet and knit crop tops"],
-        ["product-pointelle", "Pointelle knits"],
-        ["product-boucle", "Boucl\xE9 and textured knits"],
-        ["product-stripes", "Stripes and jacquards"],
-        ["product-rib", "Rib knits"],
-        ["product-coord", "Co-ord sets"],
-        ["product-sweater", "Sweaters and cardigans"],
+        ["GiTShirt", "Tank tops", "product-tank"],
+        ["FiLayers", "Tube tops", "product-tube"],
+        ["GiTrousers", "Wide-leg pants", "product-pants"],
+        ["FiTriangle", "Skirts", "product-skirt"],
+        ["FiMoon", "Maxi dresses", "product-dress"],
+        ["FiHeart", "Crochet and knit crop tops", "product-bralette"],
+        ["FiGrid", "Pointelle knits", "product-pointelle"],
+        ["GiYarn", "Boucl\xE9 and textured knits", "product-boucle"],
+        ["FiMenu", "Stripes and jacquards", "product-stripes"],
+        ["FiColumns", "Rib knits", "product-rib"],
+        ["FiLink", "Co-ord sets", "product-coord"],
+        ["FiSun", "Sweaters and cardigans", "product-sweater"],
       ],
       services: [
         {
+          icon: "FiPenTool",
           photo: "service-design",
           title: "Product development",
           text: "We turn sketches and reference garments into tech packs, knit-downs, yarn proposals and first samples.",
         },
         {
+          icon: "FiCheckCircle",
           photo: "service-quality",
           title: "Production follow-up and quality",
           text: "Pre-production meetings, inline and final inspections, and daily output follow-up at the factory.",
         },
         {
+          icon: "FiDollarSign",
           photo: "service-cost",
           title: "Costing",
           text: "Yarn, knitting, trims and making cost worked out per piece, with factory quotations compared side by side.",
         },
         {
+          icon: "FiClipboard",
           photo: "service-compliance",
           title: "Approvals and compliance",
           text: "Care label, shipping mark, poly bag, price ticket and trim card approvals followed until the buyer signs them off.",
         },
         {
+          icon: "FiBox",
           photo: "service-samples",
           title: "Sample management",
           text: "Fit, lab dip, pre-production, top-of-production and salesman samples, each with its sending date and buyer comment.",
         },
         {
+          icon: "FiTruck",
           photo: "service-logistics",
           title: "Shipment and documents",
           text: "Booking, commercial invoice, packing list and bill of lading prepared and followed until delivery.",
         },
       ],
+      advantages: [
+        {
+          icon: "FiLink2",
+          title: "One record per order",
+          text: "The order is entered once. Tech pack, BOM, samples and shipment sheets pick their details from it.",
+          tone: "brand",
+        },
+        {
+          icon: "FiSliders",
+          title: "Factory choice per style",
+          text: "Each style goes to the factory that fits it best, compared on price, lead time and capability.",
+          tone: "accent",
+        },
+        {
+          icon: "FiEye",
+          title: "Clear status",
+          text: "Approvals, dates and corrections are recorded on the order, so its status can be shared whenever the buyer asks.",
+          tone: "teal",
+        },
+        {
+          icon: "FiTrendingDown",
+          title: "Costing before commitment",
+          text: "Yarn, trims and making cost are worked out before the price is agreed.",
+          tone: "navy",
+        },
+      ],
       steps: [
         {
+          icon: "FiInbox",
           title: "Inquiry and design brief",
           text: "The buyer sends a brief, reference or tech pack with a target price and quantity.",
+          photo: "service-design",
         },
         {
+          icon: "FiDollarSign",
           title: "Costing and negotiation",
           text: "We cost the style and agree the price with the buyer.",
+          photo: "service-cost",
         },
         {
+          icon: "FiBox",
           title: "Sampling and approval",
           text: "Fit, lab dip and pre-production samples go to the buyer until each is approved.",
+          photo: "service-samples",
         },
         {
-          title: "Purchase order and factory contract",
+          icon: "FiFileText",
+          title: "PO and factory contract",
           text: "The buyer\u2019s PO is placed with the chosen factory under a sales contract.",
+          photo: "service-compliance",
         },
         {
-          title: "Production and inspection",
+          icon: "GiSewingMachine",
+          title: "Production and QC",
           text: "We follow yarn, knitting, linking and finishing, and inspect before shipment.",
+          photo: "service-quality",
         },
         {
+          icon: "FiTruck",
           title: "Shipment and documents",
-          text: "Goods are booked, shipped and the export documents are sent to the buyer.",
+          text: "Goods are booked and shipped, and the export documents are sent to the buyer.",
+          photo: "service-logistics",
         },
+      ],
+      why: [
+        {
+          icon: "FiSearch",
+          title: "Own quality control",
+          text: "QC follow-up from yarn in-house to final inspection.",
+        },
+        {
+          icon: "FiPackage",
+          title: "Supply chain support",
+          text: "Yarn, trims, labels and packing sourced and approved in time.",
+        },
+        {
+          icon: "FiBarChart2",
+          title: "Costs you can check",
+          text: "A cost breakdown for every style, so price talks rest on facts.",
+        },
+        {
+          icon: "FiUsers",
+          title: "One team, two offices",
+          text: "The US and Bangladesh teams work from the same order record.",
+        },
+      ],
+      faq: [
+        [
+          "What should we send to get a quotation?",
+          "A tech pack or a design brief with a reference photo or sample, the quantity per colour, the target price and the delivery month. If you only have a reference garment, we can prepare the tech pack.",
+        ],
+        [
+          "Which samples do you handle?",
+          "Fit, lab dip, pre-production, top-of-production and salesman samples. Each one is recorded with the date it was sent, the date the buyer received it, and the buyer\u2019s comment.",
+        ],
+        [
+          "How do you choose the factory?",
+          "We ask suitable factories for written quotations, compare price, lead time and capability for the style, and place the order with the one that fits best.",
+        ],
+        [
+          "How do we follow an order?",
+          "Every order has a tracker showing sample status, production milestones, compliance approvals and shipments. We can share its status whenever you ask.",
+        ],
+        [
+          "Where are you located?",
+          "We have an office in the United States for buyer communication and an office in Bangladesh for technical work and factory follow-up. Addresses are in the contact section.",
+        ],
       ],
       buyers: ["CITI TRENDS", "RAINBOW", "GABES"],
       markets: [
@@ -196,9 +306,9 @@ var init_appConfig = __esm({
       shortName: "Farriz",
       tagline: "Design \xB7 Sourcing \xB7 Buying House",
       usOffice:
-        "US Office \u2014 [Street, City, State, ZIP] (update in Company Settings)",
+        "US Office   [Street, City, State, ZIP] (update in Company Settings)",
       bdOffice:
-        "Bangladesh Office \u2014 [House/Road, Area], Dhaka, Bangladesh (update in Company Settings)",
+        "Bangladesh Office   [House/Road, Area], Dhaka, Bangladesh (update in Company Settings)",
       phone: "+880 0000 000000",
       usPhone: "+1 000 000 0000",
       email: "info@your-domain.com",
@@ -207,7 +317,7 @@ var init_appConfig = __esm({
       tin: "",
       currencyDefault: "USD",
       letterheadNote:
-        "Computer generated document \u2014 valid with authorised signature.",
+        "Computer generated document   valid with authorised signature.",
       logo: "/brand/farriz-logo.png",
     });
     TECH_PARTNER = Object.freeze({
@@ -215,7 +325,10 @@ var init_appConfig = __esm({
       line: "Technical Partner",
       logo: "/brand/techof-logo.png",
     });
-    SINGLETONS = Object.freeze({ company: "company", settings: "settings" });
+    SINGLETONS = Object.freeze({
+      company: "company",
+      settings: "settings",
+    });
   },
 });
 
@@ -313,7 +426,7 @@ async function seedIfMissing(collection, jsonFile) {
     records = dedupe(Array.isArray(data2) ? data2 : []);
   } catch (err) {
     console.warn(
-      `[dataStore] /data/${jsonFile} not found \u2014 "${collection}" starts empty.`,
+      `[dataStore] /data/${jsonFile} not found   "${collection}" starts empty.`,
       err?.message,
     );
     return existing !== null ? read(collection) : [];
@@ -483,6 +596,46 @@ var init_useCompany = __esm({
   },
 });
 
+// src/Components/constants/icons.js
+import * as Fi from "react-icons/fi";
+import {
+  GiSewingMachine,
+  GiYarn,
+  GiRolledCloth,
+  GiSewingNeedle,
+  GiTShirt,
+  GiTrousers,
+} from "react-icons/gi";
+var ICONS, resolveIcon;
+var init_icons = __esm({
+  "src/Components/constants/icons.js"() {
+    init_define_import_meta_env();
+    ICONS = {
+      ...Fi,
+      GiSewingMachine,
+      GiYarn,
+      GiRolledCloth,
+      GiSewingNeedle,
+      GiTShirt,
+      GiTrousers,
+    };
+    resolveIcon = (name) => ICONS[name] || Fi.FiCircle;
+  },
+});
+
+// src/Components/Shared/Icon.jsx
+import { jsx as jsx2 } from "react/jsx-runtime";
+function Icon({ name, size = 18, className = "" }) {
+  const C2 = resolveIcon(name);
+  return /* @__PURE__ */ jsx2(C2, { size, className, "aria-hidden": "true" });
+}
+var init_Icon = __esm({
+  "src/Components/Shared/Icon.jsx"() {
+    init_define_import_meta_env();
+    init_icons();
+  },
+});
+
 // src/Components/hooks/useImages.js
 import { useEffect as useEffect3, useState as useState2 } from "react";
 function useImage(key) {
@@ -546,21 +699,14 @@ var init_imageQueries = __esm({
 });
 
 // src/Components/Shared/Photo.jsx
-import { jsx as jsx2, jsxs as jsxs2 } from "react/jsx-runtime";
-function Photo({
-  name,
-  className = "",
-  w: w2 = 1200,
-  credit = true,
-  alt,
-  children,
-}) {
+import { jsx as jsx3, jsxs as jsxs2 } from "react/jsx-runtime";
+function Photo({ name, className = "", w: w2 = 1200, alt, children }) {
   const img = useImage(name);
   if (!img)
-    return /* @__PURE__ */ jsx2("div", {
+    return /* @__PURE__ */ jsx3("div", {
       className: `relative flex items-center justify-center bg-ink-100 text-xs text-ink-400 ${className}`,
       children: children
-        ? /* @__PURE__ */ jsx2("div", {
+        ? /* @__PURE__ */ jsx3("div", {
             className: "absolute inset-0",
             children,
           })
@@ -569,54 +715,30 @@ function Photo({
   return /* @__PURE__ */ jsxs2("figure", {
     className: `relative m-0 overflow-hidden bg-ink-100 ${className}`,
     children: [
-      /* @__PURE__ */ jsx2("img", {
+      /* @__PURE__ */ jsx3("img", {
         src: sizedUrl(img.url, w2),
         alt: alt || img.alt || "",
         loading: "lazy",
         className: "h-full w-full object-cover",
       }),
       children &&
-        /* @__PURE__ */ jsx2("div", {
+        /* @__PURE__ */ jsx3("div", {
           className: "absolute inset-0",
           children,
-        }),
-      credit &&
-        /* @__PURE__ */ jsxs2("figcaption", {
-          className:
-            "absolute bottom-0 right-0 z-10 max-w-full truncate bg-black/55 px-1.5 py-0.5 text-[9px] leading-none text-white",
-          children: [
-            "Photo: ",
-            /* @__PURE__ */ jsx2("a", {
-              href: img.authorUrl,
-              target: "_blank",
-              rel: "noreferrer",
-              className: "underline",
-              children: img.author,
-            }),
-            " / ",
-            /* @__PURE__ */ jsx2("a", {
-              href: "https://unsplash.com/?utm_source=farriz_erp&utm_medium=referral",
-              target: "_blank",
-              rel: "noreferrer",
-              className: "underline",
-              children: "Unsplash",
-            }),
-          ],
         }),
     ],
   });
 }
 function OrderThumb({ order, className = "h-12 w-12 rounded-lg" }) {
   if (order?.itemImage)
-    return /* @__PURE__ */ jsx2("img", {
+    return /* @__PURE__ */ jsx3("img", {
       src: order.itemImage,
       alt: order.styleNo || "",
       className: `${className} border border-ink-100 object-cover`,
     });
-  return /* @__PURE__ */ jsx2(Photo, {
+  return /* @__PURE__ */ jsx3(Photo, {
     name: referencePhotoKey(order),
     w: 200,
-    credit: false,
     alt: "Reference photo \u2014 no item image uploaded for this order",
     className,
   });
@@ -630,46 +752,326 @@ var init_Photo = __esm({
 });
 
 // src/Pages/Home/Home.jsx
-import { useEffect as useEffect4, useState as useState3 } from "react";
+import { useEffect as useEffect4, useRef, useState as useState3 } from "react";
 import { Link } from "react-router-dom";
 import {
+  FiArrowRight,
+  FiArrowUp,
   FiMail,
   FiPhone,
   FiMapPin,
   FiGlobe,
   FiMenu,
   FiX,
+  FiChevronLeft,
+  FiChevronRight,
+  FiChevronDown,
   FiCheck,
   FiLogIn,
+  FiSend,
 } from "react-icons/fi";
-import { jsx as jsx3, jsxs as jsxs3 } from "react/jsx-runtime";
+import { jsx as jsx4, jsxs as jsxs3 } from "react/jsx-runtime";
+function useReveal() {
+  const ref = useRef(null);
+  const [on, setOn] = useState3(false);
+  useEffect4(() => {
+    const el = ref.current;
+    if (!el) return void 0;
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting) {
+          setOn(true);
+          io.disconnect();
+        }
+      },
+      { threshold: 0.12 },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+  return [ref, on];
+}
+function Reveal({ children, delay = 0, className = "", from = "up" }) {
+  const [ref, on] = useReveal();
+  const t = {
+    up: "translate-y-8",
+    left: "-translate-x-8",
+    right: "translate-x-8",
+    zoom: "scale-95",
+  }[from];
+  return /* @__PURE__ */ jsx4("div", {
+    ref,
+    style: { transitionDelay: `${delay}ms` },
+    className: `transition-all duration-700 ease-out ${on ? "translate-x-0 translate-y-0 scale-100 opacity-100" : `${t} opacity-0`} ${className}`,
+    children,
+  });
+}
+function CountUp({ to, suffix = "" }) {
+  const [ref, on] = useReveal();
+  const [n2, setN] = useState3(0);
+  useEffect4(() => {
+    if (!on) return void 0;
+    let raf;
+    const t0 = performance.now();
+    const tick = (t) => {
+      const p = Math.min(1, (t - t0) / 1400);
+      setN(Math.round(to * (1 - (1 - p) ** 3)));
+      if (p < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [on, to]);
+  return /* @__PURE__ */ jsxs3("span", { ref, children: [n2, suffix] });
+}
+function KnitPattern({ id = "knit", stroke = "#ffffff", opacity = 0.07 }) {
+  return /* @__PURE__ */ jsxs3("svg", {
+    className: "absolute inset-0 h-full w-full",
+    "aria-hidden": "true",
+    children: [
+      /* @__PURE__ */ jsx4("defs", {
+        children: /* @__PURE__ */ jsxs3("pattern", {
+          id,
+          width: "22",
+          height: "26",
+          patternUnits: "userSpaceOnUse",
+          children: [
+            /* @__PURE__ */ jsx4("path", {
+              d: "M3 2 L11 14 L19 2",
+              fill: "none",
+              stroke,
+              strokeWidth: "2",
+              strokeLinecap: "round",
+              strokeLinejoin: "round",
+            }),
+            /* @__PURE__ */ jsx4("path", {
+              d: "M3 15 L11 27 L19 15",
+              fill: "none",
+              stroke,
+              strokeWidth: "2",
+              strokeLinecap: "round",
+              strokeLinejoin: "round",
+            }),
+          ],
+        }),
+      }),
+      /* @__PURE__ */ jsx4("rect", {
+        width: "100%",
+        height: "100%",
+        fill: `url(#${id})`,
+        opacity,
+      }),
+    ],
+  });
+}
+function SweaterArt() {
+  return /* @__PURE__ */ jsxs3("svg", {
+    viewBox: "0 0 320 300",
+    className: "mx-auto h-auto w-full animate-float",
+    role: "img",
+    "aria-label": "Knitted sweater illustration",
+    children: [
+      /* @__PURE__ */ jsx4("path", {
+        d: "M95 40 L70 55 L18 120 L55 150 L82 118 L82 262 Q82 276 96 276 L224 276 Q238 276 238 262 L238 118 L265 150 L302 120 L250 55 L225 40 Q160 78 95 40Z",
+        fill: "#0f8a3c",
+        stroke: "#062915",
+        strokeWidth: "3",
+        strokeLinejoin: "round",
+      }),
+      /* @__PURE__ */ jsx4("path", {
+        d: "M95 40 Q160 78 225 40 Q160 100 95 40Z",
+        fill: "#fff8eb",
+        stroke: "#062915",
+        strokeWidth: "3",
+      }),
+      /* @__PURE__ */ jsx4("rect", {
+        x: "82",
+        y: "248",
+        width: "156",
+        height: "28",
+        rx: "4",
+        fill: "#e08f17",
+        stroke: "#062915",
+        strokeWidth: "3",
+      }),
+      [0, 1, 2, 3].map((i) =>
+        /* @__PURE__ */ jsx4(
+          "path",
+          {
+            d: `M${82 + 4} ${150 + i * 24} H${238 - 4}`,
+            stroke: "#fcc062",
+            strokeWidth: "6",
+            strokeLinecap: "round",
+            opacity: "0.9",
+          },
+          i,
+        ),
+      ),
+      Array.from({ length: 14 }, (_, i) =>
+        /* @__PURE__ */ jsx4(
+          "path",
+          {
+            d: `M${90 + i * 10.5} 252 v20`,
+            stroke: "#824413",
+            strokeWidth: "1.6",
+            opacity: "0.7",
+          },
+          i,
+        ),
+      ),
+      /* @__PURE__ */ jsx4("path", {
+        d: "M160 100 V240",
+        stroke: "#fff8eb",
+        strokeWidth: "2.5",
+        strokeDasharray: "6 6",
+        className: "stitch-line",
+        fill: "none",
+      }),
+      /* @__PURE__ */ jsx4("path", {
+        d: "M30 120 L55 150 M290 120 L265 150",
+        stroke: "#fff8eb",
+        strokeWidth: "2.5",
+        strokeDasharray: "6 6",
+        className: "stitch-line",
+        fill: "none",
+      }),
+    ],
+  });
+}
 function Home() {
   const c = useCompany();
   const [nav, setNav] = useState3(false);
   const [scrolled, setScrolled] = useState3(false);
+  const [progress, setProgress] = useState3(0);
+  const [active, setActive] = useState3("");
+  const [svc, setSvc] = useState3(0);
+  const [hoverSvc, setHoverSvc] = useState3(false);
+  const [perView, setPerView] = useState3(3);
+  const [wheel, setWheel] = useState3(0);
+  const [faq, setFaq] = useState3(0);
+  const [msg, setMsg] = useState3({
+    name: "",
+    company: "",
+    email: "",
+    text: "",
+  });
+  const [msgErr, setMsgErr] = useState3({});
+  const heroPhoto = useRef(null);
   useEffect4(() => {
-    const f = () => setScrolled(window.scrollY > 24);
+    const f = () => {
+      const y = window.scrollY;
+      setScrolled(y > 24);
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      setProgress(h > 0 ? (y / h) * 100 : 0);
+      if (heroPhoto.current && y < 900)
+        heroPhoto.current.style.transform = `translateY(${y * 0.07}px)`;
+    };
     f();
     window.addEventListener("scroll", f, { passive: true });
     return () => window.removeEventListener("scroll", f);
   }, []);
+  useEffect4(() => {
+    const r = () =>
+      setPerView(
+        window.innerWidth < 768 ? 1 : window.innerWidth < 1100 ? 2 : 3,
+      );
+    r();
+    window.addEventListener("resize", r);
+    return () => window.removeEventListener("resize", r);
+  }, []);
+  useEffect4(() => {
+    const t = setInterval(
+      () => setWheel((w2) => (w2 + 1) % PORTFOLIO.steps.length),
+      3200,
+    );
+    return () => clearInterval(t);
+  }, []);
+  const maxSvc = Math.max(0, PORTFOLIO.services.length - perView);
+  useEffect4(() => {
+    if (hoverSvc) return void 0;
+    const t = setInterval(() => setSvc((s) => (s >= maxSvc ? 0 : s + 1)), 4500);
+    return () => clearInterval(t);
+  }, [hoverSvc, maxSvc]);
+  useEffect4(() => {
+    setSvc((s) => Math.min(s, maxSvc));
+  }, [maxSvc]);
+  useEffect4(() => {
+    const ids = [
+      "about",
+      "products",
+      "services",
+      "process",
+      "why",
+      "faq",
+      "contact",
+    ];
+    const io = new IntersectionObserver(
+      (es) =>
+        es.forEach((e) => {
+          if (e.isIntersecting) setActive(e.target.id);
+        }),
+      { rootMargin: "-40% 0px -50% 0px" },
+    );
+    ids.forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) io.observe(el);
+    });
+    return () => io.disconnect();
+  }, []);
   const links = [
-    ["About", "#about"],
-    ["Products", "#products"],
-    ["Services", "#services"],
-    ["Process", "#process"],
-    ["Contact", "#contact"],
+    ["About", "about"],
+    ["Products", "products"],
+    ["Services", "services"],
+    ["How we work", "process"],
+    ["Why us", "why"],
+    ["FAQ", "faq"],
+    ["Contact", "contact"],
   ];
   const contacts = [
-    ["US office", c.usOffice, c.usPhone],
-    ["Bangladesh office", c.bdOffice, c.phone],
-    ["Online", c.website, c.email],
-  ].filter(([, a, p]) => a || p);
+    [FiMapPin, "US office", c.usOffice, c.usPhone],
+    [FiMapPin, "Bangladesh office", c.bdOffice, c.phone],
+    [FiGlobe, "Online", c.website, c.email],
+  ].filter(([, , a, p]) => a || p);
+  const stats = [
+    [2, "Offices", "United States and Bangladesh"],
+    [
+      PORTFOLIO.products.length,
+      "Product ranges",
+      "Tops, bottoms, dresses, knitwear",
+    ],
+    [PORTFOLIO.services.length, "Services", "Design to shipment documents"],
+    [PORTFOLIO.steps.length, "Steps", "From brief to shipment"],
+  ];
+  const sendMessage = (e) => {
+    e.preventDefault();
+    const err = {};
+    if (!msg.name.trim()) err.name = "Enter your name.";
+    if (!msg.company.trim()) err.company = "Enter your company.";
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(msg.email.trim()))
+      err.email = "Enter a valid email address.";
+    if (!msg.text.trim()) err.text = "Write a short message.";
+    setMsgErr(err);
+    if (Object.keys(err).length) return;
+    const body = `Name: ${msg.name}
+Company: ${msg.company}
+Email: ${msg.email}
+
+${msg.text}`;
+    window.location.href = `mailto:${c.email}?subject=${encodeURIComponent(`Inquiry from ${msg.company}`)}&body=${encodeURIComponent(body)}`;
+  };
+  const input =
+    "w-full rounded-xl border border-navy-700 bg-navy-900 px-4 py-3 text-sm text-white placeholder:text-ink-400 outline-none transition focus:border-accent-400";
   return /* @__PURE__ */ jsxs3("div", {
     className: "min-h-screen bg-white text-ink-800",
     children: [
+      /* @__PURE__ */ jsx4("div", {
+        className: "fixed inset-x-0 top-0 z-[60] h-1",
+        children: /* @__PURE__ */ jsx4("div", {
+          className: "h-full bg-accent-400 transition-[width] duration-100",
+          style: { width: `${progress}%` },
+        }),
+      }),
       /* @__PURE__ */ jsxs3("header", {
-        className: `fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${scrolled ? "border-b border-ink-100 bg-white" : "bg-transparent"}`,
+        className: `fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled ? "border-b border-ink-100 bg-white shadow-sm" : "bg-transparent"}`,
         children: [
           /* @__PURE__ */ jsxs3("div", {
             className:
@@ -679,29 +1081,29 @@ function Home() {
                 href: "#top",
                 className: "flex items-center gap-3",
                 children: [
-                  /* @__PURE__ */ jsx3("span", {
+                  /* @__PURE__ */ jsx4("span", {
                     className:
                       "flex h-12 items-center rounded-xl bg-white px-2",
-                    children: /* @__PURE__ */ jsx3("img", {
+                    children: /* @__PURE__ */ jsx4("img", {
                       src: c.logo || "/brand/farriz-logo.png",
                       alt: c.name,
                       className: "h-10 w-auto",
                     }),
                   }),
-                  /* @__PURE__ */ jsx3("span", {
+                  /* @__PURE__ */ jsx4("span", {
                     className: `hidden font-display text-lg font-extrabold sm:block ${scrolled ? "text-brand-800" : "text-white"}`,
                     children: c.name,
                   }),
                 ],
               }),
-              /* @__PURE__ */ jsx3("nav", {
+              /* @__PURE__ */ jsx4("nav", {
                 className: "hidden items-center gap-1 lg:flex",
-                children: links.map(([l, h]) =>
-                  /* @__PURE__ */ jsx3(
+                children: links.map(([l, id]) =>
+                  /* @__PURE__ */ jsx4(
                     "a",
                     {
-                      href: h,
-                      className: `rounded-lg px-3 py-2 text-sm font-semibold ${scrolled ? "text-ink-700 hover:bg-brand-50" : "text-white/90 hover:bg-white/10"}`,
+                      href: `#${id}`,
+                      className: `rounded-lg px-3 py-2 text-sm font-semibold transition-colors duration-200 ${active === id ? (scrolled ? "bg-brand-50 text-brand-700" : "bg-white/20 text-white") : scrolled ? "text-ink-700 hover:bg-brand-50 hover:text-brand-700" : "text-white/90 hover:bg-white/10"}`,
                       children: l,
                     },
                     l,
@@ -714,28 +1116,29 @@ function Home() {
                   /* @__PURE__ */ jsxs3(Link, {
                     to: "/login",
                     className: "btn btn-accent",
-                    children: [/* @__PURE__ */ jsx3(FiLogIn, {}), " Sign in"],
+                    children: [/* @__PURE__ */ jsx4(FiLogIn, {}), " Sign in"],
                   }),
-                  /* @__PURE__ */ jsx3("button", {
+                  /* @__PURE__ */ jsx4("button", {
                     className: `btn-icon lg:hidden ${scrolled ? "" : "text-white hover:bg-white/10"}`,
                     onClick: () => setNav((n2) => !n2),
                     "aria-label": "Menu",
                     children: nav
-                      ? /* @__PURE__ */ jsx3(FiX, { size: 22 })
-                      : /* @__PURE__ */ jsx3(FiMenu, { size: 22 }),
+                      ? /* @__PURE__ */ jsx4(FiX, { size: 22 })
+                      : /* @__PURE__ */ jsx4(FiMenu, { size: 22 }),
                   }),
                 ],
               }),
             ],
           }),
           nav &&
-            /* @__PURE__ */ jsx3("nav", {
-              className: "border-t border-ink-100 bg-white px-5 py-3 lg:hidden",
-              children: links.map(([l, h]) =>
-                /* @__PURE__ */ jsx3(
+            /* @__PURE__ */ jsx4("nav", {
+              className:
+                "animate-fade-in border-t border-ink-100 bg-white px-5 py-3 lg:hidden",
+              children: links.map(([l, id]) =>
+                /* @__PURE__ */ jsx4(
                   "a",
                   {
-                    href: h,
+                    href: `#${id}`,
                     onClick: () => setNav(false),
                     className:
                       "block rounded-lg px-3 py-2.5 text-sm font-semibold text-ink-700 hover:bg-brand-50",
@@ -747,88 +1150,231 @@ function Home() {
             }),
         ],
       }),
-      /* @__PURE__ */ jsx3("section", {
+      /* @__PURE__ */ jsxs3("section", {
         id: "top",
-        className: "relative h-[34rem] sm:h-[38rem]",
-        children: /* @__PURE__ */ jsxs3(Photo, {
-          name: "hero",
-          w: 1800,
-          className: "absolute inset-0 h-full w-full",
-          children: [
-            /* @__PURE__ */ jsx3("div", {
-              className: "absolute inset-0 bg-navy-950/65",
-            }),
-            /* @__PURE__ */ jsxs3("div", {
-              className:
-                "relative mx-auto flex h-full max-w-7xl flex-col justify-center px-5 pt-16 text-white",
-              children: [
-                /* @__PURE__ */ jsx3("p", {
-                  className:
-                    "mb-3 text-xs font-bold uppercase tracking-[0.2em] text-accent-300",
-                  children: PORTFOLIO.hero.eyebrow,
-                }),
-                /* @__PURE__ */ jsx3("h1", {
-                  className:
-                    "max-w-3xl font-display text-4xl font-extrabold leading-[1.1] sm:text-5xl",
-                  children: PORTFOLIO.hero.title,
-                }),
-                /* @__PURE__ */ jsx3("p", {
-                  className:
-                    "mt-5 max-w-2xl text-base leading-relaxed text-white/90 sm:text-lg",
-                  children: PORTFOLIO.hero.text,
-                }),
-                /* @__PURE__ */ jsxs3("div", {
-                  className: "mt-8 flex flex-wrap gap-3",
+        className:
+          "relative overflow-hidden bg-brand-900 pb-24 pt-32 text-white",
+        children: [
+          /* @__PURE__ */ jsx4(KnitPattern, { id: "hero-knit" }),
+          /* @__PURE__ */ jsx4("div", {
+            className:
+              "absolute -right-24 -top-24 h-96 w-96 animate-spin-slow rounded-full border-[28px] border-accent-500/20",
+          }),
+          /* @__PURE__ */ jsx4("div", {
+            className:
+              "absolute -bottom-32 -left-20 h-80 w-80 rounded-full border-[24px] border-brand-500/30",
+          }),
+          /* @__PURE__ */ jsxs3("div", {
+            className:
+              "relative mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-2",
+            children: [
+              /* @__PURE__ */ jsxs3("div", {
+                className: "animate-fade-up",
+                children: [
+                  /* @__PURE__ */ jsx4(Eyebrow, {
+                    light: true,
+                    children: PORTFOLIO.hero.eyebrow,
+                  }),
+                  /* @__PURE__ */ jsx4("h1", {
+                    className:
+                      "font-display text-4xl font-extrabold leading-[1.1] sm:text-5xl lg:text-6xl",
+                    children: PORTFOLIO.hero.title,
+                  }),
+                  /* @__PURE__ */ jsx4("p", {
+                    className:
+                      "mt-5 max-w-xl text-base leading-relaxed text-brand-100 sm:text-lg",
+                    children: PORTFOLIO.hero.text,
+                  }),
+                  /* @__PURE__ */ jsxs3("div", {
+                    className: "mt-8 flex flex-wrap gap-3",
+                    children: [
+                      /* @__PURE__ */ jsxs3("a", {
+                        href: "#contact",
+                        className: "btn btn-accent px-6 py-3 text-base",
+                        children: [
+                          PORTFOLIO.hero.cta1,
+                          " ",
+                          /* @__PURE__ */ jsx4(FiArrowRight, {}),
+                        ],
+                      }),
+                      /* @__PURE__ */ jsxs3(Link, {
+                        to: "/login",
+                        className:
+                          "btn border border-white/40 px-6 py-3 text-base text-white hover:bg-white hover:text-brand-800",
+                        children: [
+                          /* @__PURE__ */ jsx4(FiLogIn, {}),
+                          " ",
+                          PORTFOLIO.hero.cta2,
+                        ],
+                      }),
+                    ],
+                  }),
+                ],
+              }),
+              /* @__PURE__ */ jsx4("div", {
+                className: "animate-scale-in",
+                children: /* @__PURE__ */ jsxs3("div", {
+                  ref: heroPhoto,
+                  className: "relative will-change-transform",
                   children: [
-                    /* @__PURE__ */ jsx3("a", {
-                      href: "#contact",
-                      className: "btn btn-accent px-6 py-3 text-base",
-                      children: PORTFOLIO.hero.cta1,
-                    }),
-                    /* @__PURE__ */ jsxs3(Link, {
-                      to: "/login",
+                    /* @__PURE__ */ jsx4(Photo, {
+                      name: "hero",
+                      w: 1100,
                       className:
-                        "btn border border-white/50 px-6 py-3 text-base text-white hover:bg-white hover:text-brand-800",
+                        "h-80 rounded-3xl border-4 border-white/25 shadow-2xl sm:h-[27rem]",
+                    }),
+                    /* @__PURE__ */ jsx4("div", {
+                      className:
+                        "absolute -bottom-8 -left-4 w-36 rounded-2xl bg-white p-3 shadow-xl sm:-left-8 sm:w-44",
+                      children: /* @__PURE__ */ jsx4(SweaterArt, {}),
+                    }),
+                    /* @__PURE__ */ jsxs3("div", {
+                      className:
+                        "absolute -right-2 top-6 animate-float rounded-xl bg-white px-4 py-2.5 text-navy-900 shadow-lg sm:-right-5",
                       children: [
-                        /* @__PURE__ */ jsx3(FiLogIn, {}),
-                        " ",
-                        PORTFOLIO.hero.cta2,
+                        /* @__PURE__ */ jsx4("b", {
+                          className: "block font-display text-sm",
+                          children: "Style to shipment",
+                        }),
+                        /* @__PURE__ */ jsx4("span", {
+                          className: "text-[11px] text-ink-500",
+                          children: "in one connected record",
+                        }),
                       ],
                     }),
                   ],
                 }),
-              ],
-            }),
-          ],
+              }),
+            ],
+          }),
+        ],
+      }),
+      /* @__PURE__ */ jsx4("section", {
+        className: "relative z-10 mx-auto -mt-10 max-w-7xl px-5",
+        children: /* @__PURE__ */ jsx4("div", {
+          className: "grid gap-4 sm:grid-cols-2 lg:grid-cols-4",
+          children: PORTFOLIO.highlights.map((h, i) =>
+            /* @__PURE__ */ jsx4(
+              Reveal,
+              {
+                delay: i * 90,
+                children: /* @__PURE__ */ jsxs3("div", {
+                  className:
+                    "card card-hover flex items-center gap-3 border-brand-100 p-4",
+                  children: [
+                    /* @__PURE__ */ jsx4("span", {
+                      className:
+                        "flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brand-600 text-white",
+                      children: /* @__PURE__ */ jsx4(Icon, {
+                        name: h.icon,
+                        size: 22,
+                      }),
+                    }),
+                    /* @__PURE__ */ jsxs3("span", {
+                      children: [
+                        /* @__PURE__ */ jsx4("b", {
+                          className: "block font-display text-sm text-navy-900",
+                          children: h.title,
+                        }),
+                        /* @__PURE__ */ jsx4("span", {
+                          className: "text-xs text-ink-500",
+                          children: h.text,
+                        }),
+                      ],
+                    }),
+                  ],
+                }),
+              },
+              h.title,
+            ),
+          ),
         }),
       }),
       /* @__PURE__ */ jsxs3("section", {
         id: "about",
         className:
-          "mx-auto grid max-w-7xl items-center gap-12 px-5 py-20 lg:grid-cols-2",
+          "mx-auto grid max-w-7xl items-center gap-12 px-5 py-24 lg:grid-cols-2",
         children: [
-          /* @__PURE__ */ jsx3(Photo, {
-            name: "about",
-            className: "h-80 rounded-2xl sm:h-[26rem]",
+          /* @__PURE__ */ jsx4(Reveal, {
+            from: "left",
+            children: /* @__PURE__ */ jsxs3("div", {
+              className: "relative",
+              children: [
+                /* @__PURE__ */ jsx4(Photo, {
+                  name: "about",
+                  w: 1e3,
+                  className: "h-80 rounded-3xl sm:h-[28rem]",
+                }),
+                /* @__PURE__ */ jsxs3("div", {
+                  className:
+                    "absolute -bottom-10 -right-2 flex h-40 w-40 items-center justify-center sm:-right-6 sm:h-48 sm:w-48",
+                  children: [
+                    /* @__PURE__ */ jsx4("div", {
+                      className: "absolute inset-0 animate-spin-slow",
+                      children: [
+                        "GiTShirt",
+                        "GiTrousers",
+                        "GiYarn",
+                        "GiSewingMachine",
+                        "GiRolledCloth",
+                        "GiSewingNeedle",
+                        "FiTriangle",
+                        "FiMoon",
+                      ].map((n2, i, a) => {
+                        const ang = (i / a.length) * 2 * Math.PI;
+                        return /* @__PURE__ */ jsx4(
+                          "span",
+                          {
+                            className:
+                              "absolute flex h-9 w-9 items-center justify-center rounded-full border border-accent-200 bg-accent-50 text-accent-700 shadow",
+                            style: {
+                              left: `calc(50% + ${Math.cos(ang) * 44}% - 1.125rem)`,
+                              top: `calc(50% + ${Math.sin(ang) * 44}% - 1.125rem)`,
+                            },
+                            children: /* @__PURE__ */ jsx4("span", {
+                              className: "animate-spin-slow",
+                              style: { animationDirection: "reverse" },
+                              children: /* @__PURE__ */ jsx4(Icon, {
+                                name: n2,
+                                size: 17,
+                              }),
+                            }),
+                          },
+                          n2,
+                        );
+                      }),
+                    }),
+                    /* @__PURE__ */ jsx4("div", {
+                      className:
+                        "flex h-24 w-24 items-center justify-center rounded-full bg-white shadow-xl sm:h-28 sm:w-28",
+                      children: /* @__PURE__ */ jsx4("img", {
+                        src: c.logo || "/brand/farriz-logo.png",
+                        alt: "",
+                        className: "h-14 w-auto sm:h-16",
+                      }),
+                    }),
+                  ],
+                }),
+              ],
+            }),
           }),
-          /* @__PURE__ */ jsxs3("div", {
+          /* @__PURE__ */ jsxs3(Reveal, {
+            from: "right",
             children: [
-              /* @__PURE__ */ jsx3(Heading, {
-                eyebrow: "About us",
-                children: PORTFOLIO.about.title,
-              }),
+              /* @__PURE__ */ jsx4(Eyebrow, { children: "About us" }),
+              /* @__PURE__ */ jsx4(Title, { children: PORTFOLIO.about.title }),
               PORTFOLIO.about.paras.map((t) =>
-                /* @__PURE__ */ jsx3(
+                /* @__PURE__ */ jsx4(
                   "p",
                   {
-                    className: "mb-4 text-[15px] leading-relaxed text-ink-600",
+                    className: "mt-4 text-[15px] leading-relaxed text-ink-600",
                     children: t,
                   },
                   t,
                 ),
               ),
-              /* @__PURE__ */ jsx3("ul", {
-                className: "mt-5 space-y-2",
+              /* @__PURE__ */ jsx4("ul", {
+                className: "mt-5 grid gap-2 sm:grid-cols-2",
                 children: PORTFOLIO.about.points.map((x) =>
                   /* @__PURE__ */ jsxs3(
                     "li",
@@ -836,10 +1382,10 @@ function Home() {
                       className:
                         "flex items-start gap-2 text-sm font-medium text-ink-700",
                       children: [
-                        /* @__PURE__ */ jsx3("span", {
+                        /* @__PURE__ */ jsx4("span", {
                           className:
                             "mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-600 text-white",
-                          children: /* @__PURE__ */ jsx3(FiCheck, { size: 12 }),
+                          children: /* @__PURE__ */ jsx4(FiCheck, { size: 12 }),
                         }),
                         x,
                       ],
@@ -852,38 +1398,107 @@ function Home() {
           }),
         ],
       }),
-      /* @__PURE__ */ jsx3("section", {
+      /* @__PURE__ */ jsxs3("section", {
+        className: "relative overflow-hidden bg-navy-950 py-14 text-white",
+        children: [
+          /* @__PURE__ */ jsx4(KnitPattern, { id: "stats", opacity: 0.04 }),
+          /* @__PURE__ */ jsx4("div", {
+            className:
+              "relative mx-auto grid max-w-7xl gap-6 px-5 sm:grid-cols-2 lg:grid-cols-4",
+            children: stats.map(([n2, t, s], i) =>
+              /* @__PURE__ */ jsx4(
+                Reveal,
+                {
+                  delay: i * 100,
+                  from: "zoom",
+                  children: /* @__PURE__ */ jsxs3("div", {
+                    className:
+                      "rounded-2xl border border-navy-700 bg-navy-900 p-6 text-center",
+                    children: [
+                      /* @__PURE__ */ jsx4("p", {
+                        className:
+                          "font-display text-5xl font-extrabold text-accent-300",
+                        children: /* @__PURE__ */ jsx4(CountUp, { to: n2 }),
+                      }),
+                      /* @__PURE__ */ jsx4("p", {
+                        className: "mt-1 font-display text-sm font-bold",
+                        children: t,
+                      }),
+                      /* @__PURE__ */ jsx4("p", {
+                        className: "mt-0.5 text-xs text-ink-300",
+                        children: s,
+                      }),
+                    ],
+                  }),
+                },
+                t,
+              ),
+            ),
+          }),
+        ],
+      }),
+      /* @__PURE__ */ jsx4("section", {
         id: "products",
-        className: "bg-ink-50 py-20",
+        className: "bg-brand-50 py-24",
         children: /* @__PURE__ */ jsxs3("div", {
           className: "mx-auto max-w-7xl px-5",
           children: [
-            /* @__PURE__ */ jsx3(Heading, {
-              eyebrow: "Products",
-              children: "What we source",
+            /* @__PURE__ */ jsxs3(Reveal, {
+              children: [
+                /* @__PURE__ */ jsx4(Eyebrow, { children: "What we make" }),
+                /* @__PURE__ */ jsx4(Title, {
+                  center: true,
+                  children: "Our products",
+                }),
+              ],
             }),
-            /* @__PURE__ */ jsx3("div", {
-              className: "grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4",
-              children: PORTFOLIO.products.map(([key, name]) =>
-                /* @__PURE__ */ jsxs3(
-                  "figure",
+            /* @__PURE__ */ jsx4("div", {
+              className:
+                "mt-12 grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4",
+              children: PORTFOLIO.products.map(([ic, name, ph], i) =>
+                /* @__PURE__ */ jsx4(
+                  Reveal,
                   {
-                    className:
-                      "m-0 overflow-hidden rounded-xl border border-ink-100 bg-white",
-                    children: [
-                      /* @__PURE__ */ jsx3(Photo, {
-                        name: key,
-                        w: 600,
-                        className: "aspect-square w-full",
-                      }),
-                      /* @__PURE__ */ jsx3("figcaption", {
-                        className:
-                          "px-3 py-2.5 font-display text-sm font-bold text-navy-900",
-                        children: name,
-                      }),
-                    ],
+                    delay: (i % 4) * 80,
+                    children: /* @__PURE__ */ jsxs3("div", {
+                      className:
+                        "group relative cursor-default overflow-hidden rounded-2xl border border-brand-100 bg-white transition-all duration-300 hover:-translate-y-1.5 hover:border-brand-500 hover:shadow-xl",
+                      children: [
+                        /* @__PURE__ */ jsxs3("div", {
+                          className: "relative aspect-square overflow-hidden",
+                          children: [
+                            /* @__PURE__ */ jsx4("div", {
+                              className:
+                                "h-full w-full transition-transform duration-700 group-hover:scale-110",
+                              children: /* @__PURE__ */ jsx4(Photo, {
+                                name: ph,
+                                w: 600,
+                                className: "h-full w-full",
+                              }),
+                            }),
+                            /* @__PURE__ */ jsx4("div", {
+                              className:
+                                "absolute inset-0 bg-gradient-to-t from-navy-950/70 via-transparent to-transparent opacity-70 transition-opacity duration-300 group-hover:opacity-100",
+                            }),
+                            /* @__PURE__ */ jsx4("span", {
+                              className:
+                                "absolute left-3 top-3 flex h-10 w-10 items-center justify-center rounded-xl bg-white/95 text-brand-700 shadow transition-all duration-300 group-hover:rotate-6 group-hover:scale-110 group-hover:bg-accent-400 group-hover:text-navy-950",
+                              children: /* @__PURE__ */ jsx4(Icon, {
+                                name: ic,
+                                size: 20,
+                              }),
+                            }),
+                          ],
+                        }),
+                        /* @__PURE__ */ jsx4("p", {
+                          className:
+                            "px-3 py-3 font-display text-sm font-bold text-navy-900 transition-colors group-hover:text-brand-700",
+                          children: name,
+                        }),
+                      ],
+                    }),
                   },
-                  key,
+                  name,
                 ),
               ),
             }),
@@ -892,89 +1507,160 @@ function Home() {
       }),
       /* @__PURE__ */ jsxs3("section", {
         id: "services",
-        className: "mx-auto max-w-7xl px-5 py-20",
+        className: "mx-auto max-w-7xl px-5 py-24",
+        onMouseEnter: () => setHoverSvc(true),
+        onMouseLeave: () => setHoverSvc(false),
         children: [
-          /* @__PURE__ */ jsx3(Heading, {
-            eyebrow: "Services",
-            children: "What we do for buyers",
+          /* @__PURE__ */ jsxs3("div", {
+            className: "mb-10 flex flex-wrap items-end justify-between gap-4",
+            children: [
+              /* @__PURE__ */ jsxs3(Reveal, {
+                children: [
+                  /* @__PURE__ */ jsx4(Eyebrow, { children: "What we do" }),
+                  /* @__PURE__ */ jsx4(Title, { children: "Our services" }),
+                ],
+              }),
+              /* @__PURE__ */ jsxs3("div", {
+                className: "flex gap-2",
+                children: [
+                  /* @__PURE__ */ jsx4("button", {
+                    className: "btn btn-outline h-11 w-11 rounded-full p-0",
+                    onClick: () => setSvc((s) => (s <= 0 ? maxSvc : s - 1)),
+                    "aria-label": "Previous",
+                    children: /* @__PURE__ */ jsx4(FiChevronLeft, {}),
+                  }),
+                  /* @__PURE__ */ jsx4("button", {
+                    className: "btn btn-primary h-11 w-11 rounded-full p-0",
+                    onClick: () => setSvc((s) => (s >= maxSvc ? 0 : s + 1)),
+                    "aria-label": "Next",
+                    children: /* @__PURE__ */ jsx4(FiChevronRight, {}),
+                  }),
+                ],
+              }),
+            ],
           }),
-          /* @__PURE__ */ jsx3("div", {
-            className: "grid gap-5 md:grid-cols-2 lg:grid-cols-3",
-            children: PORTFOLIO.services.map((s) =>
-              /* @__PURE__ */ jsxs3(
-                "article",
-                {
-                  className:
-                    "overflow-hidden rounded-xl border border-ink-100 bg-white",
-                  children: [
-                    /* @__PURE__ */ jsx3(Photo, {
-                      name: s.photo,
-                      w: 800,
-                      className: "h-44 w-full",
-                    }),
-                    /* @__PURE__ */ jsxs3("div", {
-                      className: "p-5",
+          /* @__PURE__ */ jsx4("div", {
+            className: "overflow-hidden",
+            children: /* @__PURE__ */ jsx4("div", {
+              className: "flex transition-transform duration-500 ease-out",
+              style: { transform: `translateX(-${svc * (100 / perView)}%)` },
+              children: PORTFOLIO.services.map((s, i) =>
+                /* @__PURE__ */ jsx4(
+                  "div",
+                  {
+                    className: "shrink-0 px-2",
+                    style: { width: `${100 / perView}%` },
+                    children: /* @__PURE__ */ jsxs3("div", {
+                      className: "card card-hover group h-full overflow-hidden",
                       children: [
-                        /* @__PURE__ */ jsx3("h3", {
-                          className:
-                            "font-display text-lg font-bold text-navy-900",
-                          children: s.title,
+                        /* @__PURE__ */ jsxs3("div", {
+                          className: "relative h-44 overflow-hidden",
+                          children: [
+                            /* @__PURE__ */ jsx4("div", {
+                              className:
+                                "h-full w-full transition-transform duration-700 group-hover:scale-110",
+                              children: /* @__PURE__ */ jsx4(Photo, {
+                                name: s.photo,
+                                w: 800,
+                                className: "h-full w-full",
+                              }),
+                            }),
+                            /* @__PURE__ */ jsx4("span", {
+                              className: `absolute -bottom-6 left-5 flex h-14 w-14 items-center justify-center rounded-2xl border-4 border-white ${["bg-brand-600", "bg-accent-500", "bg-teal-600", "bg-navy-800"][i % 4]} text-white`,
+                              children: /* @__PURE__ */ jsx4(Icon, {
+                                name: s.icon,
+                                size: 24,
+                              }),
+                            }),
+                          ],
                         }),
-                        /* @__PURE__ */ jsx3("p", {
-                          className:
-                            "mt-2 text-sm leading-relaxed text-ink-600",
-                          children: s.text,
+                        /* @__PURE__ */ jsxs3("div", {
+                          className: "p-6 pt-9",
+                          children: [
+                            /* @__PURE__ */ jsx4("h3", {
+                              className:
+                                "font-display text-lg font-bold text-navy-900",
+                              children: s.title,
+                            }),
+                            /* @__PURE__ */ jsx4("p", {
+                              className:
+                                "mt-2 text-sm leading-relaxed text-ink-600",
+                              children: s.text,
+                            }),
+                          ],
                         }),
                       ],
                     }),
-                  ],
+                  },
+                  s.title,
+                ),
+              ),
+            }),
+          }),
+          /* @__PURE__ */ jsx4("div", {
+            className: "mt-6 flex justify-center gap-2",
+            children: Array.from({ length: maxSvc + 1 }, (_, i) =>
+              /* @__PURE__ */ jsx4(
+                "button",
+                {
+                  onClick: () => setSvc(i),
+                  "aria-label": `Show services from ${i + 1}`,
+                  className: `h-2 rounded-full transition-all duration-300 ${svc === i ? "w-8 bg-brand-600" : "w-2 bg-ink-200"}`,
                 },
-                s.title,
+                i,
               ),
             ),
           }),
         ],
       }),
-      /* @__PURE__ */ jsx3("section", {
-        id: "process",
-        className: "bg-ink-50 py-20",
+      /* @__PURE__ */ jsx4("section", {
+        className: "bg-navy-950 py-24 text-white",
         children: /* @__PURE__ */ jsxs3("div", {
-          className: "mx-auto max-w-7xl px-5",
+          className: "relative mx-auto max-w-7xl px-5",
           children: [
-            /* @__PURE__ */ jsx3(Heading, {
-              eyebrow: "Process",
-              children: "From brief to shipment",
+            /* @__PURE__ */ jsxs3(Reveal, {
+              children: [
+                /* @__PURE__ */ jsx4(Eyebrow, {
+                  light: true,
+                  children: "How we work with buyers",
+                }),
+                /* @__PURE__ */ jsx4(Title, {
+                  light: true,
+                  children: "What makes the difference",
+                }),
+              ],
             }),
-            /* @__PURE__ */ jsx3("ol", {
-              className: "grid gap-4 md:grid-cols-2 lg:grid-cols-3",
-              children: PORTFOLIO.steps.map((s, i) =>
-                /* @__PURE__ */ jsxs3(
-                  "li",
+            /* @__PURE__ */ jsx4("div", {
+              className: "mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4",
+              children: PORTFOLIO.advantages.map((a, i) =>
+                /* @__PURE__ */ jsx4(
+                  Reveal,
                   {
-                    className:
-                      "flex gap-4 rounded-xl border border-ink-100 bg-white p-5",
-                    children: [
-                      /* @__PURE__ */ jsx3("span", {
-                        className:
-                          "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-600 font-display text-sm font-extrabold text-white",
-                        children: i + 1,
-                      }),
-                      /* @__PURE__ */ jsxs3("span", {
-                        children: [
-                          /* @__PURE__ */ jsx3("b", {
-                            className:
-                              "block font-display text-sm text-navy-900",
-                            children: s.title,
+                    delay: i * 100,
+                    children: /* @__PURE__ */ jsxs3("div", {
+                      className: `h-full rounded-2xl border p-6 transition-all duration-300 hover:-translate-y-1.5 ${TONE[a.tone]}`,
+                      children: [
+                        /* @__PURE__ */ jsx4("span", {
+                          className:
+                            "mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-white",
+                          children: /* @__PURE__ */ jsx4(Icon, {
+                            name: a.icon,
+                            size: 24,
                           }),
-                          /* @__PURE__ */ jsx3("span", {
-                            className: "mt-1 block text-sm text-ink-600",
-                            children: s.text,
-                          }),
-                        ],
-                      }),
-                    ],
+                        }),
+                        /* @__PURE__ */ jsx4("h3", {
+                          className:
+                            "font-display text-base font-extrabold text-navy-900",
+                          children: a.title,
+                        }),
+                        /* @__PURE__ */ jsx4("p", {
+                          className: "mt-1.5 text-sm text-ink-700",
+                          children: a.text,
+                        }),
+                      ],
+                    }),
                   },
-                  s.title,
+                  a.title,
                 ),
               ),
             }),
@@ -982,160 +1668,596 @@ function Home() {
         }),
       }),
       /* @__PURE__ */ jsxs3("section", {
+        id: "process",
         className:
-          "mx-auto grid max-w-7xl items-center gap-12 px-5 py-20 lg:grid-cols-2",
+          "mx-auto grid max-w-7xl items-center gap-12 px-5 py-24 lg:grid-cols-2",
         children: [
-          /* @__PURE__ */ jsxs3("div", {
+          /* @__PURE__ */ jsx4(Reveal, {
+            from: "left",
+            children: /* @__PURE__ */ jsxs3("svg", {
+              viewBox: "0 0 300 300",
+              className: "mx-auto w-full max-w-sm",
+              role: "img",
+              "aria-label": "Our process wheel",
+              children: [
+                PORTFOLIO.steps.map((s, i) => {
+                  const a0 =
+                    (i / PORTFOLIO.steps.length) * 2 * Math.PI - Math.PI / 2;
+                  const a1 =
+                    ((i + 1) / PORTFOLIO.steps.length) * 2 * Math.PI -
+                    Math.PI / 2;
+                  const R2 = 140;
+                  const r = 62;
+                  const p = (R22, a) =>
+                    `${150 + R22 * Math.cos(a)},${150 + R22 * Math.sin(a)}`;
+                  const mid = (a0 + a1) / 2;
+                  const on = i === wheel;
+                  return /* @__PURE__ */ jsxs3(
+                    "g",
+                    {
+                      onMouseEnter: () => setWheel(i),
+                      className: "cursor-pointer",
+                      children: [
+                        /* @__PURE__ */ jsx4("path", {
+                          d: `M${p(R2, a0)} A${R2} ${R2} 0 0 1 ${p(R2, a1)} L${p(r, a1)} A${r} ${r} 0 0 0 ${p(r, a0)}Z`,
+                          fill: on
+                            ? "#e08f17"
+                            : [
+                                "#0f8a3c",
+                                "#0d6f33",
+                                "#0c849c",
+                                "#1f4179",
+                                "#163060",
+                                "#0e5a2c",
+                              ][i],
+                          stroke: "#fff",
+                          strokeWidth: "3",
+                          style: {
+                            transition: "fill .4s, transform .4s",
+                            transformOrigin: "150px 150px",
+                            transform: on ? "scale(1.04)" : "scale(1)",
+                          },
+                        }),
+                        /* @__PURE__ */ jsx4("text", {
+                          x: 150 + 101 * Math.cos(mid),
+                          y: 150 + 101 * Math.sin(mid) + 5,
+                          textAnchor: "middle",
+                          fontSize: "15",
+                          fontWeight: "800",
+                          fill: "#fff",
+                          fontFamily: "Plus Jakarta Sans",
+                          children: i + 1,
+                        }),
+                      ],
+                    },
+                    s.title,
+                  );
+                }),
+                /* @__PURE__ */ jsx4("circle", {
+                  cx: "150",
+                  cy: "150",
+                  r: "52",
+                  fill: "#fff",
+                  stroke: "#eceef2",
+                  strokeWidth: "2",
+                }),
+                /* @__PURE__ */ jsx4("foreignObject", {
+                  x: "104",
+                  y: "104",
+                  width: "92",
+                  height: "92",
+                  children: /* @__PURE__ */ jsxs3("div", {
+                    className:
+                      "flex h-full w-full flex-col items-center justify-center text-center",
+                    children: [
+                      /* @__PURE__ */ jsx4("span", {
+                        className: "text-brand-700",
+                        children: /* @__PURE__ */ jsx4(Icon, {
+                          name: PORTFOLIO.steps[wheel].icon,
+                          size: 28,
+                        }),
+                      }),
+                      /* @__PURE__ */ jsx4("span", {
+                        className:
+                          "mt-1 px-1 text-[9px] font-extrabold uppercase leading-tight text-navy-900",
+                        children: PORTFOLIO.steps[wheel].title,
+                      }),
+                    ],
+                  }),
+                }),
+              ],
+            }),
+          }),
+          /* @__PURE__ */ jsxs3(Reveal, {
+            from: "right",
             children: [
-              /* @__PURE__ */ jsx3(Heading, {
-                eyebrow: "Compliance and quality",
-                children: "What we check before goods ship",
+              /* @__PURE__ */ jsx4(Eyebrow, { children: "How we work" }),
+              /* @__PURE__ */ jsx4(Title, {
+                children: "From brief to shipment, one connected flow",
               }),
-              /* @__PURE__ */ jsx3("ul", {
-                className: "space-y-3",
-                children: PORTFOLIO.compliance.map((x) =>
+              /* @__PURE__ */ jsx4("ol", {
+                className: "mt-6 space-y-2.5",
+                children: PORTFOLIO.steps.map((s, i) =>
                   /* @__PURE__ */ jsxs3(
                     "li",
                     {
-                      className:
-                        "flex items-center gap-3 rounded-lg border border-ink-100 px-4 py-3 text-sm font-medium",
+                      onMouseEnter: () => setWheel(i),
+                      className: `flex cursor-default items-center gap-3 rounded-xl border px-4 py-3 transition-all duration-300 ${wheel === i ? "translate-x-2 border-accent-400 bg-accent-50" : "border-ink-100 bg-white"}`,
                       children: [
-                        /* @__PURE__ */ jsx3("span", {
-                          className:
-                            "flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-600 text-white",
-                          children: /* @__PURE__ */ jsx3(FiCheck, { size: 13 }),
+                        /* @__PURE__ */ jsx4("span", {
+                          className: `flex h-9 w-9 shrink-0 items-center justify-center rounded-full font-display text-sm font-extrabold text-white ${wheel === i ? "bg-accent-500" : "bg-brand-600"}`,
+                          children: i + 1,
                         }),
-                        x,
+                        /* @__PURE__ */ jsx4("b", {
+                          className: "font-display text-sm text-navy-900",
+                          children: s.title,
+                        }),
                       ],
                     },
-                    x,
+                    s.title,
+                  ),
+                ),
+              }),
+              /* @__PURE__ */ jsx4("div", {
+                className:
+                  "relative mt-5 h-44 overflow-hidden rounded-2xl border border-ink-100",
+                children: PORTFOLIO.steps.map((s, i) =>
+                  /* @__PURE__ */ jsx4(
+                    "div",
+                    {
+                      className: `absolute inset-0 transition-opacity duration-700 ${wheel === i ? "opacity-100" : "opacity-0"}`,
+                      children: /* @__PURE__ */ jsxs3(Photo, {
+                        name: s.photo,
+                        w: 900,
+                        className: "h-full w-full",
+                        children: [
+                          /* @__PURE__ */ jsx4("div", {
+                            className:
+                              "absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent",
+                          }),
+                          /* @__PURE__ */ jsxs3("p", {
+                            className:
+                              "absolute inset-x-0 bottom-0 p-4 text-sm text-white",
+                            children: [
+                              /* @__PURE__ */ jsxs3("b", {
+                                className: "mb-0.5 block font-display",
+                                children: ["Step ", i + 1, ": ", s.title],
+                              }),
+                              s.text,
+                            ],
+                          }),
+                        ],
+                      }),
+                    },
+                    s.title,
                   ),
                 ),
               }),
             ],
           }),
-          /* @__PURE__ */ jsx3(Photo, {
-            name: "compliance",
-            className: "h-80 rounded-2xl sm:h-[24rem]",
-          }),
         ],
       }),
-      /* @__PURE__ */ jsx3("section", {
-        className: "border-y border-ink-100 bg-white py-14",
-        children: /* @__PURE__ */ jsxs3("div", {
-          className: "mx-auto max-w-7xl px-5 text-center",
-          children: [
-            /* @__PURE__ */ jsx3("p", {
-              className:
-                "mb-4 text-xs font-bold uppercase tracking-[0.2em] text-accent-600",
-              children: "Buyers we have worked with",
-            }),
-            /* @__PURE__ */ jsx3("div", {
-              className: "flex flex-wrap justify-center gap-3",
-              children: PORTFOLIO.buyers.map((b) =>
-                /* @__PURE__ */ jsx3(
-                  "span",
-                  {
-                    className:
-                      "rounded-lg border border-ink-100 px-6 py-3 font-display font-extrabold tracking-wide text-ink-600",
-                    children: b,
-                  },
-                  b,
-                ),
-              ),
-            }),
-            /* @__PURE__ */ jsx3("p", {
-              className:
-                "mb-3 mt-8 text-xs font-bold uppercase tracking-[0.2em] text-accent-600",
-              children: "Markets",
-            }),
-            /* @__PURE__ */ jsx3("div", {
-              className: "flex flex-wrap justify-center gap-2",
-              children: PORTFOLIO.markets.map((m) =>
-                /* @__PURE__ */ jsxs3(
-                  "span",
-                  {
-                    className: "pill pill-info px-3 py-1.5 text-xs",
-                    children: [/* @__PURE__ */ jsx3(FiGlobe, {}), " ", m],
-                  },
-                  m,
-                ),
-              ),
-            }),
-          ],
-        }),
-      }),
-      /* @__PURE__ */ jsx3("section", {
-        id: "contact",
-        className: "bg-navy-950 py-20 text-white",
+      /* @__PURE__ */ jsx4("section", {
+        id: "why",
+        className: "bg-ink-50 py-24",
         children: /* @__PURE__ */ jsxs3("div", {
           className: "mx-auto max-w-7xl px-5",
           children: [
-            /* @__PURE__ */ jsxs3("div", {
-              className: "mx-auto max-w-2xl text-center",
+            /* @__PURE__ */ jsxs3(Reveal, {
               children: [
-                /* @__PURE__ */ jsx3("h2", {
-                  className: "font-display text-3xl font-extrabold",
-                  children: PORTFOLIO.cta.title,
+                /* @__PURE__ */ jsx4(Eyebrow, { children: "Our approach" }),
+                /* @__PURE__ */ jsx4(Title, {
+                  center: true,
+                  children: "Why choose us",
                 }),
-                /* @__PURE__ */ jsx3("p", {
-                  className: "mt-4 text-white/80",
-                  children: PORTFOLIO.cta.text,
-                }),
-                c.email &&
-                  /* @__PURE__ */ jsxs3("a", {
-                    href: `mailto:${c.email}`,
-                    className: "btn btn-accent mt-6 px-7 py-3 text-base",
-                    children: [/* @__PURE__ */ jsx3(FiMail, {}), " ", c.email],
-                  }),
               ],
             }),
-            contacts.length > 0 &&
-              /* @__PURE__ */ jsx3("div", {
-                className: "mt-12 grid gap-5 md:grid-cols-3",
-                children: contacts.map(([t, a, p]) =>
-                  /* @__PURE__ */ jsxs3(
-                    "div",
-                    {
-                      className:
-                        "rounded-xl border border-navy-700 bg-navy-900 p-5",
+            /* @__PURE__ */ jsx4("div", {
+              className: "mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4",
+              children: PORTFOLIO.why.map((w2, i) =>
+                /* @__PURE__ */ jsx4(
+                  Reveal,
+                  {
+                    delay: i * 90,
+                    children: /* @__PURE__ */ jsxs3("div", {
+                      className: "card card-hover h-full p-6 text-center",
                       children: [
-                        /* @__PURE__ */ jsx3("span", {
+                        /* @__PURE__ */ jsx4("span", {
                           className:
-                            "mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-accent-400 text-navy-950",
-                          children: /* @__PURE__ */ jsx3(FiMapPin, {
-                            size: 18,
+                            "mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-accent-100 text-accent-700",
+                          children: /* @__PURE__ */ jsx4(Icon, {
+                            name: w2.icon,
+                            size: 26,
                           }),
                         }),
-                        /* @__PURE__ */ jsx3("h3", {
-                          className: "font-display font-bold",
-                          children: t,
+                        /* @__PURE__ */ jsx4("h3", {
+                          className:
+                            "font-display text-base font-bold text-navy-900",
+                          children: w2.title,
                         }),
-                        a &&
-                          /* @__PURE__ */ jsx3("p", {
-                            className: "mt-1 text-sm text-ink-300",
-                            children: a,
-                          }),
-                        p &&
-                          /* @__PURE__ */ jsxs3("p", {
-                            className:
-                              "mt-2 flex items-center gap-2 text-sm font-semibold text-accent-300",
-                            children: [
-                              /* @__PURE__ */ jsx3(FiPhone, { size: 14 }),
-                              " ",
-                              p,
-                            ],
-                          }),
+                        /* @__PURE__ */ jsx4("p", {
+                          className: "mt-2 text-sm text-ink-600",
+                          children: w2.text,
+                        }),
                       ],
-                    },
-                    t,
-                  ),
+                    }),
+                  },
+                  w2.title,
                 ),
-              }),
+              ),
+            }),
           ],
         }),
       }),
-      /* @__PURE__ */ jsx3("footer", {
+      /* @__PURE__ */ jsxs3("section", {
+        className: "mx-auto max-w-7xl px-5 py-20",
+        children: [
+          /* @__PURE__ */ jsx4(Reveal, {
+            children: /* @__PURE__ */ jsx4(Title, {
+              center: true,
+              children: "Buyers we serve",
+            }),
+          }),
+          /* @__PURE__ */ jsx4("div", {
+            className: "mt-8 flex flex-wrap items-center justify-center gap-4",
+            children: PORTFOLIO.buyers.map((b) =>
+              /* @__PURE__ */ jsx4(
+                "span",
+                {
+                  className:
+                    "rounded-xl border border-ink-100 px-8 py-4 font-display text-lg font-extrabold tracking-wide text-ink-500 transition-colors duration-300 hover:border-brand-500 hover:text-brand-700",
+                  children: b,
+                },
+                b,
+              ),
+            ),
+          }),
+          /* @__PURE__ */ jsx4("div", {
+            className: "relative mt-10 overflow-hidden",
+            children: /* @__PURE__ */ jsx4("div", {
+              className: "flex w-max animate-marquee gap-3",
+              children: [
+                ...PORTFOLIO.markets,
+                ...PORTFOLIO.markets,
+                ...PORTFOLIO.markets,
+                ...PORTFOLIO.markets,
+              ].map((m, i) =>
+                /* @__PURE__ */ jsxs3(
+                  "span",
+                  {
+                    className: "pill pill-info px-4 py-2 text-xs",
+                    children: [/* @__PURE__ */ jsx4(FiGlobe, {}), " ", m],
+                  },
+                  i,
+                ),
+              ),
+            }),
+          }),
+        ],
+      }),
+      /* @__PURE__ */ jsxs3("section", {
+        className: "relative overflow-hidden bg-brand-800 py-20 text-white",
+        children: [
+          /* @__PURE__ */ jsx4(Photo, {
+            name: "compliance",
+            w: 1600,
+            className: "!absolute inset-0 h-full w-full",
+            children: /* @__PURE__ */ jsx4("div", {
+              className: "absolute inset-0 bg-brand-900/85",
+            }),
+          }),
+          /* @__PURE__ */ jsx4(KnitPattern, { id: "cmp", opacity: 0.05 }),
+          /* @__PURE__ */ jsxs3("div", {
+            className:
+              "relative mx-auto grid max-w-7xl items-center gap-8 px-5 lg:grid-cols-2",
+            children: [
+              /* @__PURE__ */ jsxs3(Reveal, {
+                children: [
+                  /* @__PURE__ */ jsx4(Eyebrow, {
+                    light: true,
+                    children: "Compliance-ready sourcing",
+                  }),
+                  /* @__PURE__ */ jsx4(Title, {
+                    light: true,
+                    children: "Quality and compliance, documented",
+                  }),
+                ],
+              }),
+              /* @__PURE__ */ jsx4(Reveal, {
+                delay: 120,
+                children: /* @__PURE__ */ jsx4("ul", {
+                  className: "space-y-3",
+                  children: PORTFOLIO.compliance.map((x) =>
+                    /* @__PURE__ */ jsxs3(
+                      "li",
+                      {
+                        className:
+                          "flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3 text-sm font-medium backdrop-blur transition-transform duration-300 hover:translate-x-1",
+                        children: [
+                          /* @__PURE__ */ jsx4("span", {
+                            className:
+                              "flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent-400 text-navy-950",
+                            children: /* @__PURE__ */ jsx4(FiCheck, {}),
+                          }),
+                          x,
+                        ],
+                      },
+                      x,
+                    ),
+                  ),
+                }),
+              }),
+            ],
+          }),
+        ],
+      }),
+      /* @__PURE__ */ jsxs3("section", {
+        id: "faq",
+        className: "mx-auto max-w-4xl px-5 py-24",
+        children: [
+          /* @__PURE__ */ jsxs3(Reveal, {
+            children: [
+              /* @__PURE__ */ jsx4(Eyebrow, { children: "Questions" }),
+              /* @__PURE__ */ jsx4(Title, {
+                center: true,
+                children: "Before you contact us",
+              }),
+            ],
+          }),
+          /* @__PURE__ */ jsx4("div", {
+            className: "mt-10 space-y-3",
+            children: PORTFOLIO.faq.map(([q, a], i) =>
+              /* @__PURE__ */ jsx4(
+                Reveal,
+                {
+                  delay: i * 60,
+                  children: /* @__PURE__ */ jsxs3("div", {
+                    className: `overflow-hidden rounded-2xl border transition-colors duration-300 ${faq === i ? "border-brand-400 bg-brand-50/50" : "border-ink-100 bg-white"}`,
+                    children: [
+                      /* @__PURE__ */ jsxs3("button", {
+                        type: "button",
+                        onClick: () => setFaq(faq === i ? -1 : i),
+                        className:
+                          "flex w-full items-center justify-between gap-4 px-5 py-4 text-left",
+                        "aria-expanded": faq === i,
+                        children: [
+                          /* @__PURE__ */ jsx4("span", {
+                            className:
+                              "font-display text-sm font-bold text-navy-900 sm:text-base",
+                            children: q,
+                          }),
+                          /* @__PURE__ */ jsx4(FiChevronDown, {
+                            className: `shrink-0 text-brand-700 transition-transform duration-300 ${faq === i ? "rotate-180" : ""}`,
+                          }),
+                        ],
+                      }),
+                      /* @__PURE__ */ jsx4("div", {
+                        className: `grid transition-all duration-300 ${faq === i ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`,
+                        children: /* @__PURE__ */ jsx4("div", {
+                          className: "overflow-hidden",
+                          children: /* @__PURE__ */ jsx4("p", {
+                            className:
+                              "px-5 pb-5 text-sm leading-relaxed text-ink-600",
+                            children: a,
+                          }),
+                        }),
+                      }),
+                    ],
+                  }),
+                },
+                q,
+              ),
+            ),
+          }),
+        ],
+      }),
+      /* @__PURE__ */ jsxs3("section", {
+        id: "contact",
+        className: "relative overflow-hidden bg-navy-950 py-24 text-white",
+        children: [
+          /* @__PURE__ */ jsx4(KnitPattern, { id: "ct", opacity: 0.04 }),
+          /* @__PURE__ */ jsxs3("div", {
+            className: "relative mx-auto max-w-7xl px-5",
+            children: [
+              /* @__PURE__ */ jsx4(Reveal, {
+                children: /* @__PURE__ */ jsxs3("div", {
+                  className: "mx-auto max-w-2xl text-center",
+                  children: [
+                    /* @__PURE__ */ jsx4(Title, {
+                      light: true,
+                      center: true,
+                      children: PORTFOLIO.cta.title,
+                    }),
+                    /* @__PURE__ */ jsx4("p", {
+                      className: "mt-4 text-brand-100",
+                      children: PORTFOLIO.cta.text,
+                    }),
+                  ],
+                }),
+              }),
+              /* @__PURE__ */ jsxs3("div", {
+                className: "mt-12 grid gap-8 lg:grid-cols-2",
+                children: [
+                  /* @__PURE__ */ jsxs3("div", {
+                    className: "grid content-start gap-5",
+                    children: [
+                      contacts.map(([I2, t, a, p], i) =>
+                        /* @__PURE__ */ jsx4(
+                          Reveal,
+                          {
+                            delay: i * 90,
+                            from: "left",
+                            children: /* @__PURE__ */ jsx4("div", {
+                              className:
+                                "rounded-2xl border border-navy-700 bg-navy-900 p-5 transition-colors duration-300 hover:border-accent-400",
+                              children: /* @__PURE__ */ jsxs3("div", {
+                                className: "flex items-start gap-4",
+                                children: [
+                                  /* @__PURE__ */ jsx4("span", {
+                                    className:
+                                      "flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-accent-400 text-navy-950",
+                                    children: /* @__PURE__ */ jsx4(I2, {
+                                      size: 18,
+                                    }),
+                                  }),
+                                  /* @__PURE__ */ jsxs3("div", {
+                                    className: "min-w-0",
+                                    children: [
+                                      /* @__PURE__ */ jsx4("h3", {
+                                        className: "font-display font-bold",
+                                        children: t,
+                                      }),
+                                      a &&
+                                        /* @__PURE__ */ jsx4("p", {
+                                          className:
+                                            "mt-1 text-sm text-ink-300",
+                                          children: a,
+                                        }),
+                                      p &&
+                                        /* @__PURE__ */ jsxs3("p", {
+                                          className:
+                                            "mt-2 flex items-center gap-2 text-sm font-semibold text-accent-300",
+                                          children: [
+                                            /* @__PURE__ */ jsx4(FiPhone, {
+                                              size: 14,
+                                            }),
+                                            " ",
+                                            p,
+                                          ],
+                                        }),
+                                    ],
+                                  }),
+                                ],
+                              }),
+                            }),
+                          },
+                          t,
+                        ),
+                      ),
+                      contacts.length === 0 &&
+                        /* @__PURE__ */ jsx4("p", {
+                          className:
+                            "rounded-2xl border border-navy-700 bg-navy-900 p-5 text-sm text-ink-300",
+                          children:
+                            "Contact details will appear here once they are entered in the company settings.",
+                        }),
+                    ],
+                  }),
+                  c.email &&
+                    /* @__PURE__ */ jsx4(Reveal, {
+                      from: "right",
+                      children: /* @__PURE__ */ jsxs3("form", {
+                        onSubmit: sendMessage,
+                        noValidate: true,
+                        className:
+                          "space-y-4 rounded-2xl border border-navy-700 bg-navy-900 p-6",
+                        children: [
+                          /* @__PURE__ */ jsx4("h3", {
+                            className: "font-display text-lg font-bold",
+                            children: "Send an inquiry",
+                          }),
+                          /* @__PURE__ */ jsxs3("div", {
+                            className: "grid gap-4 sm:grid-cols-2",
+                            children: [
+                              /* @__PURE__ */ jsxs3("div", {
+                                children: [
+                                  /* @__PURE__ */ jsx4("input", {
+                                    className: input,
+                                    placeholder: "Your name",
+                                    value: msg.name,
+                                    onChange: (e) =>
+                                      setMsg({ ...msg, name: e.target.value }),
+                                  }),
+                                  msgErr.name &&
+                                    /* @__PURE__ */ jsx4("p", {
+                                      className: "mt-1 text-xs text-rose-300",
+                                      children: msgErr.name,
+                                    }),
+                                ],
+                              }),
+                              /* @__PURE__ */ jsxs3("div", {
+                                children: [
+                                  /* @__PURE__ */ jsx4("input", {
+                                    className: input,
+                                    placeholder: "Company",
+                                    value: msg.company,
+                                    onChange: (e) =>
+                                      setMsg({
+                                        ...msg,
+                                        company: e.target.value,
+                                      }),
+                                  }),
+                                  msgErr.company &&
+                                    /* @__PURE__ */ jsx4("p", {
+                                      className: "mt-1 text-xs text-rose-300",
+                                      children: msgErr.company,
+                                    }),
+                                ],
+                              }),
+                            ],
+                          }),
+                          /* @__PURE__ */ jsxs3("div", {
+                            children: [
+                              /* @__PURE__ */ jsx4("input", {
+                                type: "email",
+                                className: input,
+                                placeholder: "Email address",
+                                value: msg.email,
+                                onChange: (e) =>
+                                  setMsg({ ...msg, email: e.target.value }),
+                              }),
+                              msgErr.email &&
+                                /* @__PURE__ */ jsx4("p", {
+                                  className: "mt-1 text-xs text-rose-300",
+                                  children: msgErr.email,
+                                }),
+                            ],
+                          }),
+                          /* @__PURE__ */ jsxs3("div", {
+                            children: [
+                              /* @__PURE__ */ jsx4("textarea", {
+                                rows: 5,
+                                className: input,
+                                placeholder:
+                                  "Style, quantity, target price, delivery month\u2026",
+                                value: msg.text,
+                                onChange: (e) =>
+                                  setMsg({ ...msg, text: e.target.value }),
+                              }),
+                              msgErr.text &&
+                                /* @__PURE__ */ jsx4("p", {
+                                  className: "mt-1 text-xs text-rose-300",
+                                  children: msgErr.text,
+                                }),
+                            ],
+                          }),
+                          /* @__PURE__ */ jsxs3("button", {
+                            type: "submit",
+                            className:
+                              "btn btn-accent w-full justify-center py-3 text-base",
+                            children: [
+                              /* @__PURE__ */ jsx4(FiSend, {}),
+                              " Send by email",
+                            ],
+                          }),
+                          /* @__PURE__ */ jsxs3("p", {
+                            className: "text-center text-[11px] text-ink-400",
+                            children: [
+                              "This opens your email program with the message filled in, addressed to ",
+                              c.email,
+                              ".",
+                            ],
+                          }),
+                        ],
+                      }),
+                    }),
+                ],
+              }),
+            ],
+          }),
+        ],
+      }),
+      /* @__PURE__ */ jsx4("footer", {
         className: "border-t border-navy-800 bg-navy-950 py-8 text-ink-300",
         children: /* @__PURE__ */ jsxs3("div", {
           className:
@@ -1144,9 +2266,9 @@ function Home() {
             /* @__PURE__ */ jsxs3("div", {
               className: "flex items-center gap-3",
               children: [
-                /* @__PURE__ */ jsx3("span", {
+                /* @__PURE__ */ jsx4("span", {
                   className: "flex h-11 items-center rounded-xl bg-white px-2",
-                  children: /* @__PURE__ */ jsx3("img", {
+                  children: /* @__PURE__ */ jsx4("img", {
                     src: c.logo || "/brand/farriz-logo.png",
                     alt: "",
                     className: "h-9 w-auto",
@@ -1154,7 +2276,7 @@ function Home() {
                 }),
                 /* @__PURE__ */ jsxs3("div", {
                   children: [
-                    /* @__PURE__ */ jsx3("p", {
+                    /* @__PURE__ */ jsx4("p", {
                       className: "font-display text-sm font-bold text-white",
                       children: c.name,
                     }),
@@ -1173,7 +2295,7 @@ function Home() {
             /* @__PURE__ */ jsxs3("div", {
               className: "flex items-center gap-3",
               children: [
-                /* @__PURE__ */ jsx3("span", {
+                /* @__PURE__ */ jsx4("span", {
                   className: "text-[10px] uppercase tracking-widest",
                   children: TECH_PARTNER.line,
                 }),
@@ -1181,12 +2303,12 @@ function Home() {
                   className:
                     "flex h-11 items-center gap-2 rounded-xl bg-white px-3",
                   children: [
-                    /* @__PURE__ */ jsx3("img", {
+                    /* @__PURE__ */ jsx4("img", {
                       src: TECH_PARTNER.logo,
                       alt: "",
                       className: "h-8 w-auto",
                     }),
-                    /* @__PURE__ */ jsx3("b", {
+                    /* @__PURE__ */ jsx4("b", {
                       className: "font-display text-sm text-navy-800",
                       children: TECH_PARTNER.name,
                     }),
@@ -1197,31 +2319,40 @@ function Home() {
           ],
         }),
       }),
+      /* @__PURE__ */ jsx4("a", {
+        href: "#top",
+        "aria-label": "Back to top",
+        className: `fixed bottom-6 right-6 z-50 flex h-12 w-12 items-center justify-center rounded-full bg-accent-500 text-white shadow-xl transition-all duration-300 hover:-translate-y-1 hover:bg-accent-600 ${scrolled ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-4 opacity-0"}`,
+        children: /* @__PURE__ */ jsx4(FiArrowUp, { size: 20 }),
+      }),
     ],
   });
 }
-var Heading;
+var Eyebrow, Title, TONE;
 var init_Home = __esm({
   "src/Pages/Home/Home.jsx"() {
     init_define_import_meta_env();
     init_portfolio();
     init_appConfig();
     init_useCompany();
+    init_Icon();
     init_Photo();
-    Heading = ({ eyebrow, children, light }) =>
-      /* @__PURE__ */ jsxs3("div", {
-        className: "mb-8",
-        children: [
-          /* @__PURE__ */ jsx3("p", {
-            className: `mb-1 text-xs font-bold uppercase tracking-[0.2em] ${light ? "text-accent-300" : "text-accent-600"}`,
-            children: eyebrow,
-          }),
-          /* @__PURE__ */ jsx3("h2", {
-            className: `font-display text-3xl font-extrabold leading-tight ${light ? "text-white" : "text-navy-900"}`,
-            children,
-          }),
-        ],
+    Eyebrow = ({ children, light }) =>
+      /* @__PURE__ */ jsx4("p", {
+        className: `mb-2 text-xs font-bold uppercase tracking-[0.22em] ${light ? "text-accent-300" : "text-accent-600"}`,
+        children,
       });
+    Title = ({ children, light, center }) =>
+      /* @__PURE__ */ jsx4("h2", {
+        className: `font-display text-3xl font-extrabold leading-tight sm:text-4xl ${light ? "text-white" : "text-navy-900"} ${center ? "text-center" : ""}`,
+        children,
+      });
+    TONE = {
+      brand: "bg-brand-50 text-brand-700 border-brand-200",
+      accent: "bg-accent-50 text-accent-700 border-accent-200",
+      teal: "bg-teal-50 text-teal-700 border-teal-200",
+      navy: "bg-navy-50 text-navy-700 border-navy-200",
+    };
   },
 });
 
@@ -2048,7 +3179,7 @@ var init_entities_bd = __esm({
       quick: true,
       autoNo: { field: "code", prefix: "STY-", pad: 4 },
       display: (r) =>
-        `${r.styleNo}${r.description ? " \u2014 " + r.description : ""}`,
+        `${r.styleNo}${r.description ? "   " + r.description : ""}`,
       statusField: "status",
       searchFields: ["styleNo", "description", "brand", "content"],
       listColumns: [
@@ -3907,10 +5038,12 @@ var init_entities_ops = __esm({
           "Order info (auto-filled)",
           inh(
             ["buyerId", "styleNo", "factoryId", "totalQty", "factoryExDate"],
-            { totalQty: { label: "Order Qty" } },
+            {
+              totalQty: { label: "Order Qty" },
+            },
           ),
         ),
-        sec("Milestones \u2014 planned", [
+        sec("Milestones   planned", [
           D("yarnInhousePlan", "Bulk Yarn In-house (plan)"),
           D("knittingStartPlan", "Knitting Start (plan)"),
           D("linkingStartPlan", "Linking Start (plan)"),
@@ -3918,7 +5051,7 @@ var init_entities_ops = __esm({
           D("finalInspectionPlan", "Final Inspection (plan)"),
           D("exFactoryPlan", "Ex-factory (plan)"),
         ]),
-        sec("Milestones \u2014 actual", [
+        sec("Milestones   actual", [
           D("yarnInhouseDate", "Bulk Yarn Inhoused Date"),
           D("knittingStart", "Knitting Start"),
           D("linkingStart", "Linking Start"),
@@ -4106,7 +5239,7 @@ var init_entities_ops = __esm({
       plural: "Bank Accounts",
       icon: "FiCreditCard",
       quick: true,
-      display: (r) => `${r.bankName} \u2014 ${r.accountNumber}`,
+      display: (r) => `${r.bankName}   ${r.accountNumber}`,
       statusField: "status",
       searchFields: ["accountHolder", "bankName", "accountNumber"],
       listColumns: [
@@ -5044,7 +6177,7 @@ import {
   useMemo,
   useState as useState4,
 } from "react";
-import { jsx as jsx4 } from "react/jsx-runtime";
+import { jsx as jsx5 } from "react/jsx-runtime";
 function readSession() {
   const p = safeJsonParse(localStorage.getItem(SESSION_KEY), null);
   if (!p || !p.user || !p.issuedAt || !VALID_ROLES.includes(p.user.role))
@@ -5104,7 +6237,7 @@ function AuthProvider({ children }) {
     () => ({ user, loading, login: login2, logout }),
     [user, loading, login2, logout],
   );
-  return /* @__PURE__ */ jsx4(AuthContext.Provider, { value, children });
+  return /* @__PURE__ */ jsx5(AuthContext.Provider, { value, children });
 }
 var AuthContext, SESSION_KEY, TIMEOUT;
 var init_AuthContext = __esm({
@@ -5142,18 +6275,18 @@ import {
   FiX as FiX2,
 } from "react-icons/fi";
 import { Link as Link2 } from "react-router-dom";
-import { jsx as jsx5, jsxs as jsxs4 } from "react/jsx-runtime";
+import { jsx as jsx6, jsxs as jsxs4 } from "react/jsx-runtime";
 function Toast({ toast, onClose }) {
   const [cls, Ico, ico] = STYLE[toast.type] || STYLE.info;
   const body = /* @__PURE__ */ jsxs4("div", {
     className: "min-w-0 flex-1",
     children: [
       toast.title &&
-        /* @__PURE__ */ jsx5("p", {
+        /* @__PURE__ */ jsx6("p", {
           className: "truncate text-sm font-bold",
           children: toast.title,
         }),
-      /* @__PURE__ */ jsx5("p", {
+      /* @__PURE__ */ jsx6("p", {
         className: "line-clamp-3 text-[13px] leading-snug",
         children: toast.message,
       }),
@@ -5163,24 +6296,24 @@ function Toast({ toast, onClose }) {
     className: `pointer-events-auto flex animate-slide-right items-start gap-3 rounded-xl border p-3 ${cls}`,
     role: "status",
     children: [
-      /* @__PURE__ */ jsx5(Ico, {
+      /* @__PURE__ */ jsx6(Ico, {
         size: 18,
         className: `mt-0.5 shrink-0 ${ico}`,
       }),
       toast.link
-        ? /* @__PURE__ */ jsx5(Link2, {
+        ? /* @__PURE__ */ jsx6(Link2, {
             to: toast.link,
             onClick: onClose,
             className: "min-w-0 flex-1 hover:underline",
             children: body,
           })
         : body,
-      /* @__PURE__ */ jsx5("button", {
+      /* @__PURE__ */ jsx6("button", {
         type: "button",
         onClick: onClose,
         className: "btn-icon h-6 w-6 shrink-0",
         "aria-label": "Dismiss",
-        children: /* @__PURE__ */ jsx5(FiX2, { size: 14 }),
+        children: /* @__PURE__ */ jsx6(FiX2, { size: 14 }),
       }),
     ],
   });
@@ -5231,7 +6364,7 @@ import {
   useMemo as useMemo2,
   useState as useState5,
 } from "react";
-import { jsx as jsx6, jsxs as jsxs5 } from "react/jsx-runtime";
+import { jsx as jsx7, jsxs as jsxs5 } from "react/jsx-runtime";
 function ToastProvider({ children }) {
   const [toasts, setToasts] = useState5([]);
   const remove = useCallback2(
@@ -5254,11 +6387,11 @@ function ToastProvider({ children }) {
     value,
     children: [
       children,
-      /* @__PURE__ */ jsx6("div", {
+      /* @__PURE__ */ jsx7("div", {
         className:
           "no-print pointer-events-none fixed right-4 top-4 z-[100] flex w-[22rem] max-w-[calc(100vw-2rem)] flex-col gap-2",
         children: toasts.map((t) =>
-          /* @__PURE__ */ jsx6(
+          /* @__PURE__ */ jsx7(
             Toast,
             { toast: t, onClose: () => remove(t.id) },
             t.id,
@@ -5486,58 +6619,10 @@ var init_validators = __esm({
   },
 });
 
-// src/Components/Shared/FormField.jsx
-import { jsx as jsx7, jsxs as jsxs6 } from "react/jsx-runtime";
-function FormField({
-  label: label2,
-  error,
-  children,
-  htmlFor,
-  required,
-  hint,
-}) {
-  return /* @__PURE__ */ jsxs6("div", {
-    className: "flex flex-col gap-1",
-    children: [
-      label2 &&
-        /* @__PURE__ */ jsxs6("label", {
-          htmlFor,
-          className: "label",
-          children: [
-            label2,
-            " ",
-            required &&
-              /* @__PURE__ */ jsx7("span", {
-                className: "text-rose-500",
-                children: "*",
-              }),
-          ],
-        }),
-      children,
-      hint &&
-        !error &&
-        /* @__PURE__ */ jsx7("span", {
-          className: "text-[11px] text-ink-400",
-          children: hint,
-        }),
-      error &&
-        /* @__PURE__ */ jsx7("span", {
-          className: "animate-fade-in text-xs font-medium text-rose-600",
-          children: error,
-        }),
-    ],
-  });
-}
-var init_FormField = __esm({
-  "src/Components/Shared/FormField.jsx"() {
-    init_define_import_meta_env();
-  },
-});
-
 // src/Pages/Login/Login.jsx
 import { useEffect as useEffect6, useState as useState6 } from "react";
 import {
-  useNavigate,
+  useNavigate as useNavigate2,
   useLocation as useLocation2,
   Navigate,
   Link as Link3,
@@ -5546,19 +6631,19 @@ import {
   FiEye,
   FiEyeOff,
   FiLogIn as FiLogIn2,
-  FiFlag,
   FiArrowLeft,
+  FiChevronDown as FiChevronDown2,
 } from "react-icons/fi";
-import { jsx as jsx8, jsxs as jsxs7 } from "react/jsx-runtime";
+import { jsx as jsx8, jsxs as jsxs6 } from "react/jsx-runtime";
 function Login() {
   const { user, login: login2 } = useAuth();
   const { push } = useToast();
-  const navigate = useNavigate();
+  const navigate = useNavigate2();
   const location = useLocation2();
   const c = useCompany();
   const [form, setForm] = useState6({ email: "", password: "" });
   const [errors2, setErrors] = useState6({});
-  const [show, setShow] = useState6(false);
+  const [show2, setShow] = useState6(false);
   const [busy, setBusy] = useState6(false);
   const [demo, setDemo] = useState6([]);
   useEffect6(() => {
@@ -5594,86 +6679,101 @@ function Login() {
       { replace: true },
     );
   }
-  return /* @__PURE__ */ jsxs7("div", {
-    className:
-      "relative flex min-h-screen items-center justify-center overflow-hidden bg-brand-900 px-4 py-10",
+  return /* @__PURE__ */ jsxs6("div", {
+    className: "relative min-h-screen bg-navy-950",
     children: [
-      /* @__PURE__ */ jsx8(Photo, {
-        name: "login",
-        w: 1800,
-        className: "absolute inset-0 h-full w-full",
-        children: /* @__PURE__ */ jsx8("div", {
-          className: "absolute inset-0 bg-brand-900/80",
+      /* @__PURE__ */ jsx8("div", {
+        className: "fixed inset-0",
+        children: /* @__PURE__ */ jsx8(Photo, {
+          name: "login",
+          w: 2e3,
+          className: "h-full w-full !bg-navy-900",
+          children: /* @__PURE__ */ jsx8("div", {
+            className: "absolute inset-0 bg-navy-950/55",
+          }),
         }),
       }),
-      /* @__PURE__ */ jsxs7(Link3, {
+      /* @__PURE__ */ jsxs6(Link3, {
         to: "/",
         className:
           "absolute left-5 top-5 z-10 inline-flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-semibold text-white/90 transition-colors hover:bg-white/10",
-        children: [/* @__PURE__ */ jsx8(FiArrowLeft, {}), " Portfolio"],
+        children: [/* @__PURE__ */ jsx8(FiArrowLeft, {}), " Home"],
       }),
-      /* @__PURE__ */ jsxs7("div", {
-        className: "relative z-10 grid w-full max-w-5xl gap-6 lg:grid-cols-2",
-        children: [
-          /* @__PURE__ */ jsxs7("div", {
-            className: "animate-fade-up rounded-2xl bg-white p-8",
-            children: [
-              /* @__PURE__ */ jsxs7("div", {
-                className: "mb-6 flex flex-col items-center gap-2 text-center",
-                children: [
-                  /* @__PURE__ */ jsx8("img", {
+      /* @__PURE__ */ jsx8("div", {
+        className:
+          "relative z-10 flex min-h-screen items-center justify-center px-4 py-10",
+        children: /* @__PURE__ */ jsxs6("div", {
+          className:
+            "w-full max-w-md animate-fade-up rounded-3xl border border-white/30 bg-white/15 p-8 text-white shadow-2xl backdrop-blur-xl",
+          children: [
+            /* @__PURE__ */ jsxs6("div", {
+              className: "mb-6 flex flex-col items-center gap-2 text-center",
+              children: [
+                /* @__PURE__ */ jsx8("span", {
+                  className:
+                    "flex h-20 items-center rounded-2xl bg-white/90 px-3",
+                  children: /* @__PURE__ */ jsx8("img", {
                     src: c.logo || "/brand/farriz-logo.png",
                     alt: c.name,
-                    className: "h-20 w-auto",
+                    className: "h-14 w-auto",
                   }),
-                  /* @__PURE__ */ jsx8("h1", {
-                    className:
-                      "font-display text-xl font-extrabold text-brand-800",
-                    children: c.name,
-                  }),
-                  /* @__PURE__ */ jsx8("p", {
-                    className: "text-sm text-ink-500",
-                    children:
-                      "Buying House ERP \u2014 sign in to your workspace",
-                  }),
-                ],
-              }),
-              /* @__PURE__ */ jsxs7("form", {
-                onSubmit: submit,
-                noValidate: true,
-                className: "space-y-4",
-                children: [
-                  /* @__PURE__ */ jsx8(FormField, {
-                    label: "Email Address",
-                    htmlFor: "email",
-                    error: errors2.email,
-                    required: true,
-                    children: /* @__PURE__ */ jsx8("input", {
+                }),
+                /* @__PURE__ */ jsx8("h1", {
+                  className: "font-display text-xl font-extrabold",
+                  children: c.name,
+                }),
+                /* @__PURE__ */ jsx8("p", {
+                  className: "text-sm text-white/80",
+                  children: "Sign in to your workspace",
+                }),
+              ],
+            }),
+            /* @__PURE__ */ jsxs6("form", {
+              onSubmit: submit,
+              noValidate: true,
+              className: "space-y-4",
+              children: [
+                /* @__PURE__ */ jsxs6("div", {
+                  children: [
+                    /* @__PURE__ */ jsx8("label", {
+                      htmlFor: "email",
+                      className: "mb-1 block text-sm font-semibold",
+                      children: "Email address",
+                    }),
+                    /* @__PURE__ */ jsx8("input", {
                       id: "email",
                       type: "email",
                       autoComplete: "username",
                       maxLength: 254,
-                      className: `input py-2.5 ${errors2.email ? "input-error" : ""}`,
+                      className: `${field} ${errors2.email ? "!border-rose-300" : ""}`,
                       value: form.email,
                       onChange: (e) =>
                         setForm((f) => ({ ...f, email: e.target.value })),
                       placeholder: "you@company.com",
                     }),
-                  }),
-                  /* @__PURE__ */ jsx8(FormField, {
-                    label: "Password",
-                    htmlFor: "password",
-                    error: errors2.password,
-                    required: true,
-                    children: /* @__PURE__ */ jsxs7("div", {
+                    errors2.email &&
+                      /* @__PURE__ */ jsx8("p", {
+                        className: "mt-1 text-xs font-medium text-rose-200",
+                        children: errors2.email,
+                      }),
+                  ],
+                }),
+                /* @__PURE__ */ jsxs6("div", {
+                  children: [
+                    /* @__PURE__ */ jsx8("label", {
+                      htmlFor: "password",
+                      className: "mb-1 block text-sm font-semibold",
+                      children: "Password",
+                    }),
+                    /* @__PURE__ */ jsxs6("div", {
                       className: "relative",
                       children: [
                         /* @__PURE__ */ jsx8("input", {
                           id: "password",
-                          type: show ? "text" : "password",
+                          type: show2 ? "text" : "password",
                           autoComplete: "current-password",
                           maxLength: 128,
-                          className: `input py-2.5 pr-10 ${errors2.password ? "input-error" : ""}`,
+                          className: `${field} pr-11 ${errors2.password ? "!border-rose-300" : ""}`,
                           value: form.password,
                           onChange: (e) =>
                             setForm((f) => ({
@@ -5687,138 +6787,141 @@ function Login() {
                           type: "button",
                           onClick: () => setShow((s) => !s),
                           className:
-                            "absolute right-3 top-1/2 -translate-y-1/2 text-ink-400 hover:text-ink-700",
-                          "aria-label": show
+                            "absolute right-3 top-1/2 -translate-y-1/2 text-white/70 hover:text-white",
+                          "aria-label": show2
                             ? "Hide password"
                             : "Show password",
-                          children: show
+                          children: show2
                             ? /* @__PURE__ */ jsx8(FiEyeOff, { size: 18 })
                             : /* @__PURE__ */ jsx8(FiEye, { size: 18 }),
                         }),
                       ],
                     }),
-                  }),
-                  /* @__PURE__ */ jsxs7("button", {
-                    type: "submit",
-                    disabled: busy,
-                    className: "btn btn-primary w-full py-2.5",
-                    children: [
-                      /* @__PURE__ */ jsx8(FiLogIn2, {}),
-                      " ",
-                      busy ? "Signing in\u2026" : "Sign In",
-                    ],
-                  }),
-                ],
-              }),
-              /* @__PURE__ */ jsxs7("p", {
-                className:
-                  "mt-6 flex items-center justify-center gap-2 text-[11px] text-ink-400",
-                children: [
-                  TECH_PARTNER.line,
-                  ": ",
-                  /* @__PURE__ */ jsx8("img", {
-                    src: TECH_PARTNER.logo,
-                    alt: "",
-                    className: "h-5 w-auto",
-                  }),
-                  " ",
-                  /* @__PURE__ */ jsx8("b", {
-                    className: "text-navy-700",
-                    children: TECH_PARTNER.name,
-                  }),
-                ],
-              }),
-            ],
-          }),
-          /* @__PURE__ */ jsxs7("div", {
-            className:
-              "animate-fade-up rounded-2xl border-2 border-dashed border-accent-400/70 bg-white/95 p-6",
-            style: { animationDelay: ".1s" },
-            children: [
-              /* @__PURE__ */ jsxs7("div", {
-                className: "mb-3 flex items-center gap-2 text-accent-700",
-                children: [
-                  /* @__PURE__ */ jsx8(FiFlag, { size: 18 }),
-                  /* @__PURE__ */ jsx8("p", {
-                    className: "text-sm font-extrabold uppercase tracking-wide",
-                    children: "Testing accounts",
-                  }),
-                ],
-              }),
-              /* @__PURE__ */ jsxs7("p", {
-                className: "mb-4 text-xs text-ink-500",
-                children: [
-                  "Click an account to fill the login. All demo passwords: ",
-                  /* @__PURE__ */ jsx8("b", {
-                    className: "font-mono text-brand-700",
-                    children: APP.demoPassword,
-                  }),
-                ],
-              }),
-              /* @__PURE__ */ jsxs7("div", {
-                className: "space-y-2",
-                children: [
-                  demo.map((u) =>
-                    /* @__PURE__ */ jsxs7(
-                      "button",
-                      {
-                        type: "button",
-                        onClick: () => {
-                          setForm({
-                            email: u.email,
-                            password: APP.demoPassword,
-                          });
-                          setErrors({});
-                        },
-                        className:
-                          "flex w-full items-center justify-between gap-3 rounded-xl border border-ink-100 px-3 py-2.5 text-left transition-all duration-200 hover:translate-x-1 hover:border-brand-400 hover:bg-brand-50",
-                        children: [
-                          /* @__PURE__ */ jsxs7("span", {
-                            className: "flex items-center gap-2.5",
-                            children: [
-                              /* @__PURE__ */ jsx8("span", {
-                                className:
-                                  "flex h-9 w-9 items-center justify-center rounded-full text-xs font-bold text-white",
-                                style: { background: u.avatarColor },
-                                children: u.name.charAt(0),
-                              }),
-                              /* @__PURE__ */ jsxs7("span", {
-                                children: [
-                                  /* @__PURE__ */ jsx8("b", {
-                                    className: "block text-sm text-ink-900",
-                                    children: u.name,
-                                  }),
-                                  /* @__PURE__ */ jsx8("span", {
-                                    className: "block text-xs text-ink-400",
-                                    children: ROLE_LABELS[u.role],
-                                  }),
-                                ],
-                              }),
-                            ],
-                          }),
-                          /* @__PURE__ */ jsx8("span", {
-                            className: "text-right text-xs text-ink-500",
-                            children: u.email,
-                          }),
-                        ],
-                      },
-                      u.id,
-                    ),
-                  ),
-                  demo.length === 0 &&
-                    /* @__PURE__ */ jsx8("p", {
-                      className: "text-xs text-ink-400",
-                      children: "Loading testing accounts\u2026",
+                    errors2.password &&
+                      /* @__PURE__ */ jsx8("p", {
+                        className: "mt-1 text-xs font-medium text-rose-200",
+                        children: errors2.password,
+                      }),
+                  ],
+                }),
+                /* @__PURE__ */ jsxs6("button", {
+                  type: "submit",
+                  disabled: busy,
+                  className:
+                    "btn w-full justify-center bg-white py-2.5 font-bold text-brand-800 hover:bg-white/90 disabled:opacity-60",
+                  children: [
+                    /* @__PURE__ */ jsx8(FiLogIn2, {}),
+                    " ",
+                    busy ? "Signing in\u2026" : "Sign in",
+                  ],
+                }),
+              ],
+            }),
+            /* @__PURE__ */ jsxs6("details", {
+              className:
+                "group mt-5 rounded-xl border border-white/25 bg-white/10",
+              children: [
+                /* @__PURE__ */ jsxs6("summary", {
+                  className:
+                    "flex cursor-pointer list-none items-center justify-between px-4 py-2.5 text-sm font-semibold",
+                  children: [
+                    "Testing accounts",
+                    /* @__PURE__ */ jsx8(FiChevronDown2, {
+                      className: "transition-transform group-open:rotate-180",
                     }),
-                ],
-              }),
-            ],
-          }),
-        ],
+                  ],
+                }),
+                /* @__PURE__ */ jsxs6("div", {
+                  className: "space-y-1.5 border-t border-white/20 p-3",
+                  children: [
+                    /* @__PURE__ */ jsxs6("p", {
+                      className: "mb-2 text-xs text-white/75",
+                      children: [
+                        "Click an account to fill the form. Password for all: ",
+                        /* @__PURE__ */ jsx8("b", {
+                          className: "font-mono",
+                          children: APP.demoPassword,
+                        }),
+                      ],
+                    }),
+                    demo.map((u) =>
+                      /* @__PURE__ */ jsxs6(
+                        "button",
+                        {
+                          type: "button",
+                          onClick: () => {
+                            setForm({
+                              email: u.email,
+                              password: APP.demoPassword,
+                            });
+                            setErrors({});
+                          },
+                          className:
+                            "flex w-full items-center gap-2.5 rounded-lg border border-white/15 bg-white/10 px-2.5 py-2 text-left transition hover:bg-white/25",
+                          children: [
+                            /* @__PURE__ */ jsx8("span", {
+                              className:
+                                "flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-xs font-bold text-white",
+                              style: { background: u.avatarColor },
+                              children: u.name.charAt(0),
+                            }),
+                            /* @__PURE__ */ jsxs6("span", {
+                              className: "min-w-0",
+                              children: [
+                                /* @__PURE__ */ jsx8("b", {
+                                  className: "block truncate text-sm",
+                                  children: u.name,
+                                }),
+                                /* @__PURE__ */ jsxs6("span", {
+                                  className:
+                                    "block truncate text-[11px] text-white/70",
+                                  children: [
+                                    ROLE_LABELS[u.role],
+                                    " \xB7 ",
+                                    u.email,
+                                  ],
+                                }),
+                              ],
+                            }),
+                          ],
+                        },
+                        u.id,
+                      ),
+                    ),
+                    demo.length === 0 &&
+                      /* @__PURE__ */ jsx8("p", {
+                        className: "text-xs text-white/70",
+                        children: "Loading testing accounts\u2026",
+                      }),
+                  ],
+                }),
+              ],
+            }),
+            /* @__PURE__ */ jsxs6("p", {
+              className:
+                "mt-5 flex items-center justify-center gap-2 text-[11px] text-white/70",
+              children: [
+                TECH_PARTNER.line,
+                ": ",
+                /* @__PURE__ */ jsx8("img", {
+                  src: TECH_PARTNER.logo,
+                  alt: "",
+                  className: "h-5 w-auto rounded bg-white/90 p-0.5",
+                }),
+                " ",
+                /* @__PURE__ */ jsx8("b", {
+                  className: "text-white",
+                  children: TECH_PARTNER.name,
+                }),
+              ],
+            }),
+          ],
+        }),
       }),
     ],
   });
 }
+var field;
 var init_Login = __esm({
   "src/Pages/Login/Login.jsx"() {
     init_define_import_meta_env();
@@ -5826,21 +6929,22 @@ var init_Login = __esm({
     init_useToast();
     init_validators();
     init_sanitize();
-    init_FormField();
     init_roles();
     init_appConfig();
     init_dataStore();
     init_useCompany();
     init_Photo();
+    field =
+      "w-full rounded-xl border border-white/35 bg-white/15 px-3.5 py-2.5 text-sm text-white placeholder:text-white/60 outline-none transition focus:border-white/70 focus:bg-white/25";
   },
 });
 
 // src/Pages/NotFoundPage.jsx
 import { Link as Link4 } from "react-router-dom";
 import { FiCompass } from "react-icons/fi";
-import { jsx as jsx9, jsxs as jsxs8 } from "react/jsx-runtime";
+import { jsx as jsx9, jsxs as jsxs7 } from "react/jsx-runtime";
 function NotFoundPage() {
-  return /* @__PURE__ */ jsxs8("div", {
+  return /* @__PURE__ */ jsxs7("div", {
     className:
       "flex min-h-screen flex-col items-center justify-center gap-3 bg-ink-50 px-4 text-center",
     children: [
@@ -5874,9 +6978,9 @@ var init_NotFoundPage = __esm({
 // src/Pages/ServerErrorPage.jsx
 import { Link as Link5 } from "react-router-dom";
 import { FiServer } from "react-icons/fi";
-import { jsx as jsx10, jsxs as jsxs9 } from "react/jsx-runtime";
+import { jsx as jsx10, jsxs as jsxs8 } from "react/jsx-runtime";
 function ServerErrorPage() {
-  return /* @__PURE__ */ jsxs9("div", {
+  return /* @__PURE__ */ jsxs8("div", {
     className:
       "flex min-h-screen flex-col items-center justify-center gap-3 bg-ink-50 px-4 text-center",
     children: [
@@ -5910,10 +7014,10 @@ var init_ServerErrorPage = __esm({
 // src/Components/Shared/Unauthorized.jsx
 import { Link as Link6 } from "react-router-dom";
 import { FiLock } from "react-icons/fi";
-import { jsx as jsx11, jsxs as jsxs10 } from "react/jsx-runtime";
+import { jsx as jsx11, jsxs as jsxs9 } from "react/jsx-runtime";
 function Unauthorized() {
   const { user } = useAuth();
-  return /* @__PURE__ */ jsxs10("div", {
+  return /* @__PURE__ */ jsxs9("div", {
     className:
       "flex min-h-screen flex-col items-center justify-center gap-3 bg-ink-50 px-4 text-center",
     children: [
@@ -6368,9 +7472,9 @@ var init_modules = __esm({
 });
 
 // src/Components/Shared/Loader.jsx
-import { jsx as jsx12, jsxs as jsxs11 } from "react/jsx-runtime";
+import { jsx as jsx12, jsxs as jsxs10 } from "react/jsx-runtime";
 function Loader({ label: label2 = "Loading\u2026" }) {
-  return /* @__PURE__ */ jsxs11("div", {
+  return /* @__PURE__ */ jsxs10("div", {
     className: "flex items-center justify-center gap-3 py-16 text-ink-400",
     children: [
       /* @__PURE__ */ jsx12("span", {
@@ -6430,53 +7534,13 @@ var init_RoleRoute = __esm({
   },
 });
 
-// src/Components/constants/icons.js
-import * as Fi from "react-icons/fi";
-import {
-  GiSewingMachine,
-  GiYarn,
-  GiRolledCloth,
-  GiSewingNeedle,
-  GiTShirt,
-  GiTrousers,
-} from "react-icons/gi";
-var ICONS, resolveIcon;
-var init_icons = __esm({
-  "src/Components/constants/icons.js"() {
-    init_define_import_meta_env();
-    ICONS = {
-      ...Fi,
-      GiSewingMachine,
-      GiYarn,
-      GiRolledCloth,
-      GiSewingNeedle,
-      GiTShirt,
-      GiTrousers,
-    };
-    resolveIcon = (name) => ICONS[name] || Fi.FiCircle;
-  },
-});
-
-// src/Components/Shared/Icon.jsx
-import { jsx as jsx14 } from "react/jsx-runtime";
-function Icon({ name, size = 18, className = "" }) {
-  const C2 = resolveIcon(name);
-  return /* @__PURE__ */ jsx14(C2, { size, className, "aria-hidden": "true" });
-}
-var init_Icon = __esm({
-  "src/Components/Shared/Icon.jsx"() {
-    init_define_import_meta_env();
-    init_icons();
-  },
-});
-
 // src/Components/layout/Sidebar.jsx
 import { NavLink } from "react-router-dom";
 import { FiX as FiX3 } from "react-icons/fi";
 import {
   Fragment as Fragment2,
-  jsx as jsx15,
-  jsxs as jsxs12,
+  jsx as jsx14,
+  jsxs as jsxs11,
 } from "react/jsx-runtime";
 function resolveItem(item, moduleSlug) {
   if (item.entity) {
@@ -6501,78 +7565,79 @@ function resolveItem(item, moduleSlug) {
 function Sidebar({ moduleSlug, role, collapsed, mobileOpen, onClose }) {
   const mod = MODULES[moduleSlug];
   const company = useCompany();
-  return /* @__PURE__ */ jsxs12(Fragment2, {
+  return /* @__PURE__ */ jsxs11(Fragment2, {
     children: [
       mobileOpen &&
-        /* @__PURE__ */ jsx15("div", {
+        /* @__PURE__ */ jsx14("div", {
           className:
             "no-print fixed inset-0 z-30 animate-fade-in bg-navy-950/60 lg:hidden",
           onClick: onClose,
         }),
-      /* @__PURE__ */ jsxs12("aside", {
+      /* @__PURE__ */ jsxs11("aside", {
         className: `no-print fixed inset-y-0 left-0 z-40 flex flex-col bg-navy-950 text-ink-300 transition-all duration-300 ${collapsed ? "lg:w-[4.5rem]" : "lg:w-64"} w-72 ${mobileOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0"}`,
         children: [
-          /* @__PURE__ */ jsxs12("div", {
+          /* @__PURE__ */ jsxs11("div", {
             className:
               "flex h-16 shrink-0 items-center gap-3 border-b border-navy-800 px-4",
             children: [
-              /* @__PURE__ */ jsx15("div", {
+              /* @__PURE__ */ jsx14("div", {
                 className:
                   "flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white",
-                children: /* @__PURE__ */ jsx15("img", {
+                children: /* @__PURE__ */ jsx14("img", {
                   src: company.logo || "/brand/farriz-logo.png",
                   alt: "",
                   className: "h-8 w-8 object-contain",
                 }),
               }),
               !collapsed &&
-                /* @__PURE__ */ jsxs12("div", {
+                /* @__PURE__ */ jsxs11("div", {
                   className: "min-w-0 flex-1",
                   children: [
-                    /* @__PURE__ */ jsxs12("p", {
+                    /* @__PURE__ */ jsxs11("p", {
                       className:
                         "truncate font-display text-sm font-extrabold text-white",
                       children: [company.shortName || "Farriz", " ERP"],
                     }),
-                    /* @__PURE__ */ jsx15("p", {
+                    /* @__PURE__ */ jsx14("p", {
                       className:
                         "truncate text-[10px] uppercase tracking-widest text-accent-300",
                       children: mod.label,
                     }),
                   ],
                 }),
-              /* @__PURE__ */ jsx15("button", {
+              /* @__PURE__ */ jsx14("button", {
                 className: "btn-icon text-ink-300 hover:bg-navy-800 lg:hidden",
                 onClick: onClose,
                 "aria-label": "Close menu",
-                children: /* @__PURE__ */ jsx15(FiX3, {}),
+                children: /* @__PURE__ */ jsx14(FiX3, {}),
               }),
             ],
           }),
-          /* @__PURE__ */ jsx15("nav", {
-            className: "flex-1 space-y-4 overflow-y-auto px-3 py-4",
+          /* @__PURE__ */ jsx14("nav", {
+            className:
+              "no-scrollbar flex-1 space-y-4 overflow-y-auto px-3 py-4",
             children: mod.groups.map((g) => {
               const items = g.items
                 .map((i) => resolveItem(i, moduleSlug))
                 .filter((i) => i && (!i.entity || can(role, i.key, "view")));
               if (!items.length) return null;
-              return /* @__PURE__ */ jsxs12(
+              return /* @__PURE__ */ jsxs11(
                 "div",
                 {
                   children: [
                     !collapsed &&
-                      /* @__PURE__ */ jsx15("p", {
+                      /* @__PURE__ */ jsx14("p", {
                         className:
                           "mb-1.5 px-2 text-[10px] font-bold uppercase tracking-[0.18em] text-accent-300/80",
                         children: g.title,
                       }),
-                    /* @__PURE__ */ jsx15("ul", {
+                    /* @__PURE__ */ jsx14("ul", {
                       className: "space-y-0.5",
                       children: items.map((it) =>
-                        /* @__PURE__ */ jsx15(
+                        /* @__PURE__ */ jsx14(
                           "li",
                           {
-                            children: /* @__PURE__ */ jsx15(NavLink, {
+                            children: /* @__PURE__ */ jsx14(NavLink, {
                               to: it.to,
                               end: !it.entity,
                               onClick: onClose,
@@ -6580,18 +7645,18 @@ function Sidebar({ moduleSlug, role, collapsed, mobileOpen, onClose }) {
                               className: ({ isActive }) =>
                                 `group relative flex items-center gap-3 rounded-lg px-2.5 py-2 text-[13px] font-medium transition-all duration-200 ${isActive ? "bg-brand-600 text-white" : "hover:translate-x-0.5 hover:bg-navy-800 hover:text-white"}`,
                               children: ({ isActive }) =>
-                                /* @__PURE__ */ jsxs12(Fragment2, {
+                                /* @__PURE__ */ jsxs11(Fragment2, {
                                   children: [
-                                    /* @__PURE__ */ jsx15("span", {
+                                    /* @__PURE__ */ jsx14("span", {
                                       className: `absolute -left-3 top-1/2 h-5 w-1 -translate-y-1/2 rounded-r bg-accent-400 transition-transform duration-300 ${isActive ? "scale-y-100" : "scale-y-0"}`,
                                     }),
-                                    /* @__PURE__ */ jsx15(Icon, {
+                                    /* @__PURE__ */ jsx14(Icon, {
                                       name: it.icon,
                                       size: 17,
                                       className: "shrink-0",
                                     }),
                                     !collapsed &&
-                                      /* @__PURE__ */ jsx15("span", {
+                                      /* @__PURE__ */ jsx14("span", {
                                         className: "truncate",
                                         children: it.label,
                                       }),
@@ -6609,26 +7674,26 @@ function Sidebar({ moduleSlug, role, collapsed, mobileOpen, onClose }) {
               );
             }),
           }),
-          /* @__PURE__ */ jsx15("div", {
+          /* @__PURE__ */ jsx14("div", {
             className: "shrink-0 border-t border-navy-800 p-3",
-            children: /* @__PURE__ */ jsxs12("div", {
+            children: /* @__PURE__ */ jsxs11("div", {
               className: `flex items-center gap-2.5 rounded-xl bg-navy-900 p-2.5 ${collapsed ? "justify-center" : ""}`,
               children: [
-                /* @__PURE__ */ jsx15("img", {
+                /* @__PURE__ */ jsx14("img", {
                   src: TECH_PARTNER.logo,
                   alt: "",
                   className: "h-8 w-8 shrink-0 object-contain",
                 }),
                 !collapsed &&
-                  /* @__PURE__ */ jsxs12("div", {
+                  /* @__PURE__ */ jsxs11("div", {
                     className: "min-w-0",
                     children: [
-                      /* @__PURE__ */ jsx15("p", {
+                      /* @__PURE__ */ jsx14("p", {
                         className:
                           "text-[9px] uppercase tracking-widest text-ink-400",
                         children: TECH_PARTNER.line,
                       }),
-                      /* @__PURE__ */ jsx15("p", {
+                      /* @__PURE__ */ jsx14("p", {
                         className: "truncate text-xs font-bold text-white",
                         children: TECH_PARTNER.name,
                       }),
@@ -6655,12 +7720,12 @@ var init_Sidebar = __esm({
 });
 
 // src/Components/utils/idGenerator.js
-function nextNumber(records, field, prefix, pad = 5) {
+function nextNumber(records, field2, prefix, pad = 5) {
   const re = new RegExp(
     `^${prefix.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(\\d+)$`,
   );
   const max = (records || []).reduce((m, r) => {
-    const mt = String(r?.[field] ?? "").match(re);
+    const mt = String(r?.[field2] ?? "").match(re);
     return mt ? Math.max(m, parseInt(mt[1], 10)) : m;
   }, 0);
   return `${prefix}${String(max + 1).padStart(pad, "0")}`;
@@ -6774,13 +7839,13 @@ var init_notify = __esm({
 });
 
 // src/Components/utils/diff.js
-function displayValue(field, value, peek2, rec = {}) {
-  if (isEmpty(value)) return "\u2014";
-  if (field.type === "ref") {
+function displayValue(field2, value, peek2, rec = {}) {
+  if (isEmpty(value)) return " ";
+  if (field2.type === "ref") {
     const key =
-      typeof field.refDynamic === "function"
-        ? field.refDynamic(rec)
-        : field.ref;
+      typeof field2.refDynamic === "function"
+        ? field2.refDynamic(rec)
+        : field2.ref;
     const found = (peek2 ? peek2(key) : []).find((r) => r.id === value);
     return found
       ? found.name ||
@@ -6791,8 +7856,8 @@ function displayValue(field, value, peek2, rec = {}) {
           value
       : String(value);
   }
-  if (field.type === "toggle") return value ? "Yes" : "No";
-  if (field.type === "image" || field.type === "file") return "[file]";
+  if (field2.type === "toggle") return value ? "Yes" : "No";
+  if (field2.type === "image" || field2.type === "file") return "[file]";
   return String(value);
 }
 function diffRecords(entity2, oldRec, newRec, peek2) {
@@ -6803,8 +7868,8 @@ function diffRecords(entity2, oldRec, newRec, peek2) {
         out.push({
           key: f.key,
           label: f.label,
-          from: oldRec?.[f.key] ? "[file]" : "\u2014",
-          to: newRec?.[f.key] ? "[file]" : "\u2014",
+          from: oldRec?.[f.key] ? "[file]" : " ",
+          to: newRec?.[f.key] ? "[file]" : " ",
         });
       return;
     }
@@ -6827,7 +7892,7 @@ function diffRecords(entity2, oldRec, newRec, peek2) {
         key: g.key,
         label: g.title,
         from: `${(oldRec?.[g.key] || []).length} row(s)`,
-        to: `${(newRec?.[g.key] || []).length} row(s) \u2014 edited`,
+        to: `${(newRec?.[g.key] || []).length} row(s)   edited`,
       });
   });
   return out.filter(
@@ -6922,7 +7987,7 @@ async function propagateOrderChange(oldOrder, newOrder, changes, user) {
       .map((c) => `${c.label}: "${c.from}" \u2192 "${c.to}"`)
       .join(" \xB7 ");
     const msg = [
-      `Order ${newOrder.orderNo} corrected${head ? " \u2014 " + head : ""}.`,
+      `Order ${newOrder.orderNo} corrected${head ? "   " + head : ""}.`,
       updatedDocs.length
         ? `Auto-updated ${updatedDocs.length} linked sheet(s): ${updatedDocs.slice(0, 6).join(", ")}${updatedDocs.length > 6 ? "\u2026" : ""}.`
         : "",
@@ -7127,7 +8192,7 @@ var init_repo = __esm({
             .join(" \xB7 ");
           pushNotification({
             type: "change",
-            title: `${e.label} corrected \u2014 ${label(e, saved)}`,
+            title: `${e.label} corrected   ${label(e, saved)}`,
             message: `${actor(user).name} changed ${changes.length} field(s). ${top}${changes.length > 3 ? " \u2026" : ""}`,
             roles: notifyEntityAudience(key),
             link: `/go/${e.slug}/${id}`,
@@ -7258,21 +8323,21 @@ var init_notificationPrefs = __esm({
 
 // src/Components/utils/format.js
 function fmtDate(d) {
-  if (!d) return "\u2014";
+  if (!d) return " ";
   const s = String(d).slice(0, 10);
   const [y, m, day] = s.split("-");
   if (!y || !m || !day) return String(d);
   return `${day} ${MONTHS[Number(m) - 1] || m} ${y}`;
 }
 function fmtDateTime(d) {
-  if (!d) return "\u2014";
+  if (!d) return " ";
   const dt = new Date(d);
   if (Number.isNaN(dt.getTime())) return String(d);
   return `${fmtDate(dt.toISOString())}, ${String(dt.getHours()).padStart(2, "0")}:${String(dt.getMinutes()).padStart(2, "0")}`;
 }
 function fmtNum(n2, d = 0) {
   if (n2 === "" || n2 === null || n2 === void 0 || Number.isNaN(Number(n2)))
-    return "\u2014";
+    return " ";
   return Number(n2).toLocaleString("en-US", {
     minimumFractionDigits: d,
     maximumFractionDigits: Math.max(d, 2),
@@ -7280,7 +8345,7 @@ function fmtNum(n2, d = 0) {
 }
 function fmtMoney(n2, cur = "USD") {
   if (n2 === "" || n2 === null || n2 === void 0 || Number.isNaN(Number(n2)))
-    return "\u2014";
+    return " ";
   const sym =
     cur === "BDT"
       ? "\u09F3"
@@ -7426,7 +8491,7 @@ import {
   useMemo as useMemo4,
   useState as useState8,
 } from "react";
-import { jsx as jsx16 } from "react/jsx-runtime";
+import { jsx as jsx15 } from "react/jsx-runtime";
 function NotificationProvider({ children }) {
   const { user } = useAuth();
   const { push } = useToast();
@@ -7497,7 +8562,7 @@ function NotificationProvider({ children }) {
     () => ({ items, unread, ring, markRead, markAllRead, clearAll, refresh }),
     [items, unread, ring, markRead, markAllRead, clearAll, refresh],
   );
-  return /* @__PURE__ */ jsx16(NotificationContext.Provider, {
+  return /* @__PURE__ */ jsx15(NotificationContext.Provider, {
     value,
     children,
   });
@@ -7536,8 +8601,12 @@ var init_useNotifications = __esm({
 });
 
 // src/Components/Shared/NotificationBell.jsx
-import { useEffect as useEffect9, useRef, useState as useState9 } from "react";
-import { Link as Link7, useNavigate as useNavigate2 } from "react-router-dom";
+import {
+  useEffect as useEffect9,
+  useRef as useRef2,
+  useState as useState9,
+} from "react";
+import { Link as Link7, useNavigate as useNavigate3 } from "react-router-dom";
 import {
   FiBell,
   FiCheck as FiCheck2,
@@ -7547,13 +8616,13 @@ import {
   FiCheckCircle as FiCheckCircle2,
   FiXCircle as FiXCircle2,
 } from "react-icons/fi";
-import { jsx as jsx17, jsxs as jsxs13 } from "react/jsx-runtime";
+import { jsx as jsx16, jsxs as jsxs12 } from "react/jsx-runtime";
 function NotificationBell({ allPath }) {
   const { items, unread, ring, markRead, markAllRead } = useNotifications();
   const { user } = useAuth();
-  const navigate = useNavigate2();
+  const navigate = useNavigate3();
   const [open, setOpen] = useState9(false);
-  const box = useRef();
+  const box = useRef2();
   useEffect9(() => {
     const h = (e) =>
       box.current && !box.current.contains(e.target) && setOpen(false);
@@ -7565,31 +8634,31 @@ function NotificationBell({ allPath }) {
     setOpen(false);
     if (n2.link) navigate(n2.link);
   };
-  return /* @__PURE__ */ jsxs13("div", {
+  return /* @__PURE__ */ jsxs12("div", {
     ref: box,
     className: "relative no-print",
     children: [
-      /* @__PURE__ */ jsxs13("button", {
+      /* @__PURE__ */ jsxs12("button", {
         type: "button",
         className: "btn-icon relative h-10 w-10",
         onClick: () => setOpen((o) => !o),
         "aria-label": "Notifications",
         children: [
-          /* @__PURE__ */ jsx17(
+          /* @__PURE__ */ jsx16(
             FiBell,
             { size: 20, className: ring ? "animate-wiggle" : "" },
             ring,
           ),
           unread > 0 &&
-            /* @__PURE__ */ jsxs13("span", {
+            /* @__PURE__ */ jsxs12("span", {
               className:
                 "absolute right-1 top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-rose-500 px-1 text-[10px] font-bold text-white",
               children: [
-                /* @__PURE__ */ jsx17("span", {
+                /* @__PURE__ */ jsx16("span", {
                   className:
                     "absolute inset-0 animate-pulse-dot rounded-full bg-rose-400",
                 }),
-                /* @__PURE__ */ jsx17("span", {
+                /* @__PURE__ */ jsx16("span", {
                   className: "relative",
                   children: unread > 99 ? "99+" : unread,
                 }),
@@ -7598,77 +8667,77 @@ function NotificationBell({ allPath }) {
         ],
       }),
       open &&
-        /* @__PURE__ */ jsxs13("div", {
+        /* @__PURE__ */ jsxs12("div", {
           className:
             "absolute right-0 z-50 mt-2 w-[24rem] max-w-[92vw] animate-scale-in overflow-hidden rounded-2xl border border-ink-100 bg-white",
           children: [
-            /* @__PURE__ */ jsxs13("div", {
+            /* @__PURE__ */ jsxs12("div", {
               className:
                 "flex items-center justify-between border-b border-ink-100 px-4 py-3",
               children: [
-                /* @__PURE__ */ jsxs13("h4", {
+                /* @__PURE__ */ jsxs12("h4", {
                   className: "font-display text-sm font-bold",
                   children: [
                     "Notifications ",
-                    /* @__PURE__ */ jsxs13("span", {
+                    /* @__PURE__ */ jsxs12("span", {
                       className: "text-ink-400",
                       children: ["(", unread, " new)"],
                     }),
                   ],
                 }),
-                /* @__PURE__ */ jsxs13("button", {
+                /* @__PURE__ */ jsxs12("button", {
                   className: "btn btn-ghost btn-sm",
                   onClick: markAllRead,
                   children: [
-                    /* @__PURE__ */ jsx17(FiCheck2, {}),
+                    /* @__PURE__ */ jsx16(FiCheck2, {}),
                     " Mark all read",
                   ],
                 }),
               ],
             }),
-            /* @__PURE__ */ jsxs13("ul", {
+            /* @__PURE__ */ jsxs12("ul", {
               className: "max-h-[26rem] divide-y divide-ink-50 overflow-y-auto",
               children: [
                 items.length === 0 &&
-                  /* @__PURE__ */ jsx17("li", {
+                  /* @__PURE__ */ jsx16("li", {
                     className: "px-4 py-10 text-center text-sm text-ink-400",
                     children: "You are all caught up.",
                   }),
                 items.slice(0, 20).map((n2) => {
                   const [Ico, cls] = ICON[n2.type] || ICON.info;
                   const isNew = !(n2.readBy || []).includes(user?.id);
-                  return /* @__PURE__ */ jsx17(
+                  return /* @__PURE__ */ jsx16(
                     "li",
                     {
-                      children: /* @__PURE__ */ jsxs13("button", {
+                      children: /* @__PURE__ */ jsxs12("button", {
                         type: "button",
                         onClick: () => go(n2),
                         className: `flex w-full items-start gap-3 px-4 py-3 text-left transition-colors duration-150 hover:bg-ink-50 ${isNew ? "bg-brand-50/40" : ""}`,
                         children: [
-                          /* @__PURE__ */ jsx17("span", {
+                          /* @__PURE__ */ jsx16("span", {
                             className: `mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${cls}`,
-                            children: /* @__PURE__ */ jsx17(Ico, { size: 16 }),
+                            children: /* @__PURE__ */ jsx16(Ico, { size: 16 }),
                           }),
-                          /* @__PURE__ */ jsxs13("span", {
+                          /* @__PURE__ */ jsxs12("span", {
                             className: "min-w-0 flex-1",
                             children: [
-                              /* @__PURE__ */ jsx17("span", {
+                              /* @__PURE__ */ jsx16("span", {
                                 className:
                                   "block truncate text-sm font-semibold text-ink-900",
                                 children: n2.title,
                               }),
-                              /* @__PURE__ */ jsx17("span", {
+                              /* @__PURE__ */ jsx16("span", {
                                 className: "line-clamp-2 text-xs text-ink-500",
                                 children: n2.message,
                               }),
-                              /* @__PURE__ */ jsx17("span", {
+                              /* @__PURE__ */ jsx16("span", {
                                 className: "text-[10px] text-ink-400",
                                 children: fmtDateTime(n2.createdAt),
                               }),
                             ],
                           }),
                           isNew &&
-                            /* @__PURE__ */ jsx17("span", {
+                            /* @__PURE__ */ jsx16("span", {
                               className:
                                 "mt-1.5 h-2 w-2 rounded-full bg-brand-600",
                             }),
@@ -7680,7 +8749,7 @@ function NotificationBell({ allPath }) {
                 }),
               ],
             }),
-            /* @__PURE__ */ jsx17(Link7, {
+            /* @__PURE__ */ jsx16(Link7, {
               to: allPath,
               onClick: () => setOpen(false),
               className:
@@ -7713,26 +8782,26 @@ var init_NotificationBell = __esm({
 import {
   useEffect as useEffect10,
   useMemo as useMemo5,
-  useRef as useRef2,
+  useRef as useRef3,
   useState as useState10,
 } from "react";
-import { Link as Link8, useNavigate as useNavigate3 } from "react-router-dom";
+import { Link as Link8, useNavigate as useNavigate4 } from "react-router-dom";
 import {
   FiMenu as FiMenu2,
   FiSearch,
   FiVolume2,
   FiVolumeX,
   FiLogOut,
-  FiChevronDown,
+  FiChevronDown as FiChevronDown3,
   FiGrid,
   FiSidebar,
 } from "react-icons/fi";
-import { jsx as jsx18, jsxs as jsxs14 } from "react/jsx-runtime";
+import { jsx as jsx17, jsxs as jsxs13 } from "react/jsx-runtime";
 function GlobalSearch() {
   const [q, setQ] = useState10("");
   const [open, setOpen] = useState10(false);
-  const navigate = useNavigate3();
-  const box = useRef2();
+  const navigate = useNavigate4();
+  const box = useRef3();
   const { data: data2 } = useCollections([
     "orders",
     "styles",
@@ -7765,14 +8834,13 @@ function GlobalSearch() {
         "orders",
         "orders",
         ["orderNo", "poNo", "styleNo", "orderTitle"],
-        (r) =>
-          `${r.orderNo} \xB7 ${r.styleNo || ""} \xB7 PO ${r.poNo || "\u2014"}`,
+        (r) => `${r.orderNo} \xB7 ${r.styleNo || ""} \xB7 PO ${r.poNo || " "}`,
       ),
       ...pick(
         "styles",
         "styles",
         ["styleNo", "description"],
-        (r) => `${r.styleNo} \u2014 ${r.description || ""}`,
+        (r) => `${r.styleNo}   ${r.description || ""}`,
       ),
       ...pick("buyers", "buyers", ["name", "code", "brand"], (r) => r.name),
       ...pick(
@@ -7789,16 +8857,16 @@ function GlobalSearch() {
       ),
     ];
   }, [q, data2]);
-  return /* @__PURE__ */ jsxs14("div", {
+  return /* @__PURE__ */ jsxs13("div", {
     ref: box,
     className: "relative hidden w-full max-w-sm md:block",
     children: [
-      /* @__PURE__ */ jsx18(FiSearch, {
+      /* @__PURE__ */ jsx17(FiSearch, {
         className:
           "pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-ink-300",
         size: 16,
       }),
-      /* @__PURE__ */ jsx18("input", {
+      /* @__PURE__ */ jsx17("input", {
         className: "input rounded-xl bg-ink-50 pl-9",
         placeholder: "Search order, PO, style, buyer, shipment\u2026",
         value: q,
@@ -7810,20 +8878,20 @@ function GlobalSearch() {
       }),
       open &&
         q.trim().length >= 2 &&
-        /* @__PURE__ */ jsxs14("ul", {
+        /* @__PURE__ */ jsxs13("ul", {
           className:
             "absolute left-0 right-0 z-50 mt-1 max-h-80 animate-scale-in overflow-y-auto rounded-xl border border-ink-100 bg-white p-1",
           children: [
             results.length === 0 &&
-              /* @__PURE__ */ jsx18("li", {
+              /* @__PURE__ */ jsx17("li", {
                 className: "px-3 py-4 text-center text-sm text-ink-400",
                 children: "No matches",
               }),
             results.map((r) =>
-              /* @__PURE__ */ jsx18(
+              /* @__PURE__ */ jsx17(
                 "li",
                 {
-                  children: /* @__PURE__ */ jsxs14("button", {
+                  children: /* @__PURE__ */ jsxs13("button", {
                     type: "button",
                     className:
                       "flex w-full items-center justify-between gap-2 rounded-lg px-3 py-2 text-left text-sm transition-colors hover:bg-brand-50",
@@ -7833,11 +8901,11 @@ function GlobalSearch() {
                       navigate(`/go/${r.slug}/${r.id}`);
                     },
                     children: [
-                      /* @__PURE__ */ jsx18("span", {
+                      /* @__PURE__ */ jsx17("span", {
                         className: "truncate",
                         children: r.text,
                       }),
-                      /* @__PURE__ */ jsx18("span", {
+                      /* @__PURE__ */ jsx17("span", {
                         className: "pill pill-neutral",
                         children: r.kind,
                       }),
@@ -7854,12 +8922,12 @@ function GlobalSearch() {
 }
 function Topbar({ moduleSlug, onMenu, onCollapse, pageTitle }) {
   const { user, logout } = useAuth();
-  const navigate = useNavigate3();
+  const navigate = useNavigate4();
   const mod = MODULES[moduleSlug];
   const [sound, setSound] = useState10(getPrefs().sound);
   const [menu, setMenu] = useState10(false);
   const [mods, setMods] = useState10(false);
-  const box = useRef2();
+  const box = useRef3();
   useEffect10(() => {
     const h = (e) =>
       box.current &&
@@ -7868,84 +8936,84 @@ function Topbar({ moduleSlug, onMenu, onCollapse, pageTitle }) {
     document.addEventListener("mousedown", h);
     return () => document.removeEventListener("mousedown", h);
   }, []);
-  return /* @__PURE__ */ jsxs14("header", {
+  return /* @__PURE__ */ jsxs13("header", {
     className:
       "no-print sticky top-0 z-20 flex h-16 items-center gap-3 border-b border-ink-100 bg-white/95 px-4 backdrop-blur-sm",
     children: [
-      /* @__PURE__ */ jsx18("button", {
+      /* @__PURE__ */ jsx17("button", {
         className: "btn-icon lg:hidden",
         onClick: onMenu,
         "aria-label": "Open menu",
-        children: /* @__PURE__ */ jsx18(FiMenu2, { size: 20 }),
+        children: /* @__PURE__ */ jsx17(FiMenu2, { size: 20 }),
       }),
-      /* @__PURE__ */ jsx18("button", {
+      /* @__PURE__ */ jsx17("button", {
         className: "btn-icon hidden lg:inline-flex",
         onClick: onCollapse,
         "aria-label": "Collapse sidebar",
-        children: /* @__PURE__ */ jsx18(FiSidebar, { size: 18 }),
+        children: /* @__PURE__ */ jsx17(FiSidebar, { size: 18 }),
       }),
-      /* @__PURE__ */ jsxs14("div", {
+      /* @__PURE__ */ jsxs13("div", {
         className: "hidden min-w-0 sm:block",
         children: [
-          /* @__PURE__ */ jsx18("p", {
+          /* @__PURE__ */ jsx17("p", {
             className:
               "text-[10px] font-bold uppercase tracking-widest text-accent-600",
             children: mod.label,
           }),
-          /* @__PURE__ */ jsx18("p", {
+          /* @__PURE__ */ jsx17("p", {
             className:
               "truncate font-display text-sm font-extrabold text-ink-900",
             children: pageTitle,
           }),
         ],
       }),
-      /* @__PURE__ */ jsx18("div", {
+      /* @__PURE__ */ jsx17("div", {
         className: "mx-auto flex w-full max-w-md flex-1 justify-center",
-        children: /* @__PURE__ */ jsx18(GlobalSearch, {}),
+        children: /* @__PURE__ */ jsx17(GlobalSearch, {}),
       }),
-      /* @__PURE__ */ jsxs14("div", {
+      /* @__PURE__ */ jsxs13("div", {
         ref: box,
         className: "flex items-center gap-1",
         children: [
           user?.role === "admin" &&
-            /* @__PURE__ */ jsxs14("div", {
+            /* @__PURE__ */ jsxs13("div", {
               className: "relative",
               children: [
-                /* @__PURE__ */ jsxs14("button", {
+                /* @__PURE__ */ jsxs13("button", {
                   className: "btn btn-outline btn-sm",
                   onClick: () => {
                     setMods((m) => !m);
                     setMenu(false);
                   },
                   children: [
-                    /* @__PURE__ */ jsx18(FiGrid, {}),
+                    /* @__PURE__ */ jsx17(FiGrid, {}),
                     " ",
-                    /* @__PURE__ */ jsx18("span", {
+                    /* @__PURE__ */ jsx17("span", {
                       className: "hidden sm:inline",
                       children: "Modules",
                     }),
                   ],
                 }),
                 mods &&
-                  /* @__PURE__ */ jsx18("div", {
+                  /* @__PURE__ */ jsx17("div", {
                     className:
                       "absolute right-0 z-50 mt-2 w-64 animate-scale-in rounded-2xl border border-ink-100 bg-white p-1.5",
                     children: MODULE_LIST.map((m) =>
-                      /* @__PURE__ */ jsxs14(
+                      /* @__PURE__ */ jsxs13(
                         Link8,
                         {
                           to: `/app/${m.slug}/dashboard`,
                           onClick: () => setMods(false),
                           className: `flex items-center gap-3 rounded-xl px-3 py-2 text-sm transition-colors hover:bg-brand-50 ${m.slug === moduleSlug ? "bg-brand-50 font-bold text-brand-700" : ""}`,
                           children: [
-                            /* @__PURE__ */ jsx18(Icon, { name: m.icon }),
-                            /* @__PURE__ */ jsxs14("span", {
+                            /* @__PURE__ */ jsx17(Icon, { name: m.icon }),
+                            /* @__PURE__ */ jsxs13("span", {
                               children: [
-                                /* @__PURE__ */ jsx18("b", {
+                                /* @__PURE__ */ jsx17("b", {
                                   className: "block leading-tight",
                                   children: m.label,
                                 }),
-                                /* @__PURE__ */ jsx18("span", {
+                                /* @__PURE__ */ jsx17("span", {
                                   className: "text-[11px] text-ink-400",
                                   children: m.sub,
                                 }),
@@ -7959,7 +9027,7 @@ function Topbar({ moduleSlug, onMenu, onCollapse, pageTitle }) {
                   }),
               ],
             }),
-          /* @__PURE__ */ jsx18("button", {
+          /* @__PURE__ */ jsx17("button", {
             className: "btn-icon h-10 w-10",
             title: sound ? "Sound on" : "Sound off",
             onClick: () => {
@@ -7968,16 +9036,16 @@ function Topbar({ moduleSlug, onMenu, onCollapse, pageTitle }) {
               setPrefs({ sound: v });
             },
             children: sound
-              ? /* @__PURE__ */ jsx18(FiVolume2, { size: 19 })
-              : /* @__PURE__ */ jsx18(FiVolumeX, { size: 19 }),
+              ? /* @__PURE__ */ jsx17(FiVolume2, { size: 19 })
+              : /* @__PURE__ */ jsx17(FiVolumeX, { size: 19 }),
           }),
-          /* @__PURE__ */ jsx18(NotificationBell, {
+          /* @__PURE__ */ jsx17(NotificationBell, {
             allPath: `/app/${moduleSlug}/notifications`,
           }),
-          /* @__PURE__ */ jsxs14("div", {
+          /* @__PURE__ */ jsxs13("div", {
             className: "relative",
             children: [
-              /* @__PURE__ */ jsxs14("button", {
+              /* @__PURE__ */ jsxs13("button", {
                 className:
                   "flex items-center gap-2 rounded-xl py-1 pl-1 pr-2 transition-colors hover:bg-ink-50",
                 onClick: () => {
@@ -7986,54 +9054,54 @@ function Topbar({ moduleSlug, onMenu, onCollapse, pageTitle }) {
                 },
                 children: [
                   user?.photo
-                    ? /* @__PURE__ */ jsx18("img", {
+                    ? /* @__PURE__ */ jsx17("img", {
                         src: user.photo,
                         alt: "",
                         className: "h-9 w-9 rounded-full object-cover",
                       })
-                    : /* @__PURE__ */ jsx18("span", {
+                    : /* @__PURE__ */ jsx17("span", {
                         className:
                           "flex h-9 w-9 items-center justify-center rounded-full text-xs font-bold text-white",
                         style: { background: user?.avatarColor || "#0f8a3c" },
                         children: initials(user?.name),
                       }),
-                  /* @__PURE__ */ jsxs14("span", {
+                  /* @__PURE__ */ jsxs13("span", {
                     className: "hidden text-left leading-tight md:block",
                     children: [
-                      /* @__PURE__ */ jsx18("b", {
+                      /* @__PURE__ */ jsx17("b", {
                         className: "block text-sm",
                         children: user?.name,
                       }),
-                      /* @__PURE__ */ jsx18("span", {
+                      /* @__PURE__ */ jsx17("span", {
                         className: "text-[11px] text-ink-400",
                         children: ROLE_LABELS[user?.role],
                       }),
                     ],
                   }),
-                  /* @__PURE__ */ jsx18(FiChevronDown, {
+                  /* @__PURE__ */ jsx17(FiChevronDown3, {
                     className: "hidden text-ink-400 md:block",
                   }),
                 ],
               }),
               menu &&
-                /* @__PURE__ */ jsxs14("div", {
+                /* @__PURE__ */ jsxs13("div", {
                   className:
                     "absolute right-0 z-50 mt-2 w-56 animate-scale-in rounded-2xl border border-ink-100 bg-white p-1.5",
                   children: [
-                    /* @__PURE__ */ jsxs14("div", {
+                    /* @__PURE__ */ jsxs13("div", {
                       className: "px-3 py-2",
                       children: [
-                        /* @__PURE__ */ jsx18("p", {
+                        /* @__PURE__ */ jsx17("p", {
                           className: "truncate text-sm font-bold",
                           children: user?.name,
                         }),
-                        /* @__PURE__ */ jsx18("p", {
+                        /* @__PURE__ */ jsx17("p", {
                           className: "truncate text-xs text-ink-400",
                           children: user?.email,
                         }),
                       ],
                     }),
-                    /* @__PURE__ */ jsxs14("button", {
+                    /* @__PURE__ */ jsxs13("button", {
                       className:
                         "flex w-full items-center gap-2 rounded-xl px-3 py-2 text-sm text-rose-600 transition-colors hover:bg-rose-50",
                       onClick: () => {
@@ -8041,7 +9109,7 @@ function Topbar({ moduleSlug, onMenu, onCollapse, pageTitle }) {
                         navigate("/login");
                       },
                       children: [
-                        /* @__PURE__ */ jsx18(FiLogOut, {}),
+                        /* @__PURE__ */ jsx17(FiLogOut, {}),
                         " Sign out",
                       ],
                     }),
@@ -8074,84 +9142,84 @@ import {
   FiMail as FiMail2,
   FiGlobe as FiGlobe2,
 } from "react-icons/fi";
-import { jsx as jsx19, jsxs as jsxs15 } from "react/jsx-runtime";
+import { jsx as jsx18, jsxs as jsxs14 } from "react/jsx-runtime";
 function Letterhead({ compact = false }) {
   const c = useCompany();
-  return /* @__PURE__ */ jsxs15("header", {
+  return /* @__PURE__ */ jsxs14("header", {
     className: "mb-3",
     children: [
-      /* @__PURE__ */ jsxs15("div", {
+      /* @__PURE__ */ jsxs14("div", {
         className: "flex items-center gap-4 pb-3",
         children: [
-          /* @__PURE__ */ jsx19("img", {
+          /* @__PURE__ */ jsx18("img", {
             src: c.logo || "/brand/farriz-logo.png",
             alt: c.name,
             className: compact ? "h-12 w-auto" : "h-16 w-auto",
           }),
-          /* @__PURE__ */ jsxs15("div", {
+          /* @__PURE__ */ jsxs14("div", {
             className: "min-w-0 flex-1",
             children: [
-              /* @__PURE__ */ jsx19("h2", {
+              /* @__PURE__ */ jsx18("h2", {
                 className:
                   "font-display text-2xl font-extrabold leading-tight text-brand-800",
                 children: c.name,
               }),
               c.tagline &&
-                /* @__PURE__ */ jsx19("p", {
+                /* @__PURE__ */ jsx18("p", {
                   className:
                     "text-[11px] font-semibold uppercase tracking-[0.18em] text-accent-700",
                   children: c.tagline,
                 }),
               !compact &&
                 (c.usOffice || c.bdOffice) &&
-                /* @__PURE__ */ jsxs15("div", {
+                /* @__PURE__ */ jsxs14("div", {
                   className:
                     "mt-1 space-y-0.5 text-[10.5px] leading-snug text-ink-600",
                   children: [
                     c.usOffice &&
-                      /* @__PURE__ */ jsx19("p", { children: c.usOffice }),
+                      /* @__PURE__ */ jsx18("p", { children: c.usOffice }),
                     c.bdOffice &&
-                      /* @__PURE__ */ jsx19("p", { children: c.bdOffice }),
+                      /* @__PURE__ */ jsx18("p", { children: c.bdOffice }),
                   ],
                 }),
             ],
           }),
-          /* @__PURE__ */ jsxs15("div", {
+          /* @__PURE__ */ jsxs14("div", {
             className: "space-y-0.5 text-right text-[10.5px] text-ink-600",
             children: [
               c.phone &&
-                /* @__PURE__ */ jsxs15("p", {
+                /* @__PURE__ */ jsxs14("p", {
                   className: "flex items-center justify-end gap-1.5",
                   children: [
-                    /* @__PURE__ */ jsx19(FiPhone2, { size: 11 }),
+                    /* @__PURE__ */ jsx18(FiPhone2, { size: 11 }),
                     " ",
                     c.phone,
                   ],
                 }),
               c.usPhone &&
-                /* @__PURE__ */ jsxs15("p", {
+                /* @__PURE__ */ jsxs14("p", {
                   className: "flex items-center justify-end gap-1.5",
                   children: [
-                    /* @__PURE__ */ jsx19(FiPhone2, { size: 11 }),
+                    /* @__PURE__ */ jsx18(FiPhone2, { size: 11 }),
                     " ",
                     c.usPhone,
                     " (US)",
                   ],
                 }),
               c.email &&
-                /* @__PURE__ */ jsxs15("p", {
+                /* @__PURE__ */ jsxs14("p", {
                   className: "flex items-center justify-end gap-1.5",
                   children: [
-                    /* @__PURE__ */ jsx19(FiMail2, { size: 11 }),
+                    /* @__PURE__ */ jsx18(FiMail2, { size: 11 }),
                     " ",
                     c.email,
                   ],
                 }),
               c.website &&
-                /* @__PURE__ */ jsxs15("p", {
+                /* @__PURE__ */ jsxs14("p", {
                   className: "flex items-center justify-end gap-1.5",
                   children: [
-                    /* @__PURE__ */ jsx19(FiGlobe2, { size: 11 }),
+                    /* @__PURE__ */ jsx18(FiGlobe2, { size: 11 }),
                     " ",
                     c.website,
                   ],
@@ -8160,30 +9228,31 @@ function Letterhead({ compact = false }) {
           }),
         ],
       }),
-      /* @__PURE__ */ jsx19("div", { className: "h-1 bg-brand-600" }),
-      /* @__PURE__ */ jsx19("div", { className: "mt-0.5 h-0.5 bg-accent-500" }),
+      /* @__PURE__ */ jsx18("div", { className: "h-1 bg-brand-600" }),
+      /* @__PURE__ */ jsx18("div", { className: "mt-0.5 h-0.5 bg-accent-500" }),
     ],
   });
 }
 function LetterFooter() {
   const c = useCompany();
-  return /* @__PURE__ */ jsxs15("footer", {
+  return /* @__PURE__ */ jsxs14("footer", {
     className:
       "mt-6 flex items-center justify-between gap-3 border-t border-ink-200 pt-2 text-[10px] text-ink-500",
     children: [
-      /* @__PURE__ */ jsx19("span", { children: c.letterheadNote }),
-      /* @__PURE__ */ jsxs15("span", {
+      /* @__PURE__ */ jsx18("span", { children: c.letterheadNote }),
+      /* @__PURE__ */ jsxs14("span", {
         className: "flex items-center gap-1.5",
         children: [
           TECH_PARTNER.line,
-          ": ",
-          /* @__PURE__ */ jsx19("img", {
+          ":",
+          " ",
+          /* @__PURE__ */ jsx18("img", {
             src: TECH_PARTNER.logo,
             alt: "",
             className: "h-4 w-auto",
           }),
           " ",
-          /* @__PURE__ */ jsx19("b", {
+          /* @__PURE__ */ jsx18("b", {
             className: "text-navy-700",
             children: TECH_PARTNER.name,
           }),
@@ -8202,7 +9271,7 @@ var init_Letterhead = __esm({
 
 // src/Components/Shared/GlobalErrorBoundary.jsx
 import { Component } from "react";
-import { jsx as jsx20, jsxs as jsxs16 } from "react/jsx-runtime";
+import { jsx as jsx19, jsxs as jsxs15 } from "react/jsx-runtime";
 var GlobalErrorBoundary;
 var init_GlobalErrorBoundary = __esm({
   "src/Components/Shared/GlobalErrorBoundary.jsx"() {
@@ -8217,19 +9286,19 @@ var init_GlobalErrorBoundary = __esm({
       }
       render() {
         if (!this.state.error) return this.props.children;
-        return /* @__PURE__ */ jsxs16("div", {
+        return /* @__PURE__ */ jsxs15("div", {
           className:
             "flex min-h-[60vh] flex-col items-center justify-center gap-3 p-8 text-center",
           children: [
-            /* @__PURE__ */ jsx20("h2", {
+            /* @__PURE__ */ jsx19("h2", {
               className: "font-display text-xl font-extrabold text-rose-700",
               children: "Something went wrong on this page",
             }),
-            /* @__PURE__ */ jsx20("p", {
+            /* @__PURE__ */ jsx19("p", {
               className: "max-w-lg text-sm text-ink-500",
               children: String(this.state.error?.message || this.state.error),
             }),
-            /* @__PURE__ */ jsx20("button", {
+            /* @__PURE__ */ jsx19("button", {
               className: "btn btn-primary",
               onClick: () => {
                 this.setState({ error: null });
@@ -8251,10 +9320,24 @@ import {
   useLocation as useLocation4,
   useParams as useParams2,
   Navigate as Navigate3,
-  useNavigate as useNavigate4,
+  useNavigate as useNavigate5,
 } from "react-router-dom";
 import { useEffect as useEffect11 } from "react";
-import { jsx as jsx21, jsxs as jsxs17 } from "react/jsx-runtime";
+import { FiArrowLeft as FiArrowLeft2 } from "react-icons/fi";
+import { jsx as jsx20, jsxs as jsxs16 } from "react/jsx-runtime";
+function BackButton({ module }) {
+  const navigate = useNavigate5();
+  const go = () =>
+    window.history.state && window.history.state.idx > 0
+      ? navigate(-1)
+      : navigate(`/app/${module}/dashboard`);
+  return /* @__PURE__ */ jsxs16("button", {
+    type: "button",
+    onClick: go,
+    className: "btn btn-outline btn-sm no-print mb-3",
+    children: [/* @__PURE__ */ jsx20(FiArrowLeft2, {}), " Back"],
+  });
+}
 function ModuleLayout() {
   const { module } = useParams2();
   const location = useLocation4();
@@ -8271,21 +9354,21 @@ function ModuleLayout() {
   const ent = getEntityBySlug(seg);
   const title = PAGE_TITLES[seg] || ent?.plural || "Workspace";
   if (!MODULES[module])
-    return /* @__PURE__ */ jsx21(Navigate3, { to: "/", replace: true });
-  return /* @__PURE__ */ jsxs17("div", {
+    return /* @__PURE__ */ jsx20(Navigate3, { to: "/", replace: true });
+  return /* @__PURE__ */ jsxs16("div", {
     className: "min-h-screen bg-ink-50",
     children: [
-      /* @__PURE__ */ jsx21(Sidebar, {
+      /* @__PURE__ */ jsx20(Sidebar, {
         moduleSlug: module,
         role: user.role,
         collapsed,
         mobileOpen: mobile,
         onClose: () => setMobile(false),
       }),
-      /* @__PURE__ */ jsxs17("div", {
+      /* @__PURE__ */ jsxs16("div", {
         className: `app-main transition-all duration-300 ${collapsed ? "lg:ml-[4.5rem]" : "lg:ml-64"}`,
         children: [
-          /* @__PURE__ */ jsx21(Topbar, {
+          /* @__PURE__ */ jsx20(Topbar, {
             moduleSlug: module,
             pageTitle: title,
             onMenu: () => setMobile(true),
@@ -8295,30 +9378,32 @@ function ModuleLayout() {
                 return !c;
               }),
           }),
-          /* @__PURE__ */ jsxs17("main", {
+          /* @__PURE__ */ jsxs16("main", {
             className: "mx-auto w-full max-w-[1500px] p-4 sm:p-6",
             children: [
-              /* @__PURE__ */ jsxs17("div", {
+              seg !== "dashboard" &&
+                /* @__PURE__ */ jsx20(BackButton, { module }),
+              /* @__PURE__ */ jsxs16("div", {
                 className: "print-only",
                 children: [
-                  /* @__PURE__ */ jsx21(Letterhead, { compact: true }),
-                  /* @__PURE__ */ jsx21("p", {
+                  /* @__PURE__ */ jsx20(Letterhead, { compact: true }),
+                  /* @__PURE__ */ jsx20("p", {
                     className:
                       "mb-2 mt-1 bg-navy-900 px-2 py-1 text-center text-xs font-extrabold uppercase tracking-widest text-white",
                     children: title,
                   }),
                 ],
               }),
-              /* @__PURE__ */ jsx21(
+              /* @__PURE__ */ jsx20(
                 GlobalErrorBoundary,
                 {
-                  children: /* @__PURE__ */ jsx21(Suspense, {
-                    fallback: /* @__PURE__ */ jsx21(Loader, {}),
-                    children: /* @__PURE__ */ jsx21(
+                  children: /* @__PURE__ */ jsx20(Suspense, {
+                    fallback: /* @__PURE__ */ jsx20(Loader, {}),
+                    children: /* @__PURE__ */ jsx20(
                       "div",
                       {
                         className: "page-enter",
-                        children: /* @__PURE__ */ jsx21(Outlet2, {}),
+                        children: /* @__PURE__ */ jsx20(Outlet2, {}),
                       },
                       location.pathname,
                     ),
@@ -8326,25 +9411,28 @@ function ModuleLayout() {
                 },
                 location.pathname,
               ),
-              /* @__PURE__ */ jsx21("div", {
+              /* @__PURE__ */ jsx20("div", {
                 className: "print-only",
-                children: /* @__PURE__ */ jsx21(LetterFooter, {}),
+                children: /* @__PURE__ */ jsx20(LetterFooter, {}),
               }),
-              /* @__PURE__ */ jsxs17("footer", {
+              /* @__PURE__ */ jsxs16("footer", {
                 className:
                   "no-print mt-10 flex flex-wrap items-center justify-between gap-2 border-t border-ink-100 py-4 text-xs text-ink-400",
                 children: [
-                  /* @__PURE__ */ jsxs17("span", {
+                  /* @__PURE__ */ jsxs16("span", {
                     children: [
                       "\xA9 ",
                       /* @__PURE__ */ new Date().getFullYear(),
                       " Farriz Design Ltd. \xB7 Buying House ERP",
                     ],
                   }),
-                  /* @__PURE__ */ jsxs17("span", {
+                  /* @__PURE__ */ jsxs16("span", {
                     children: [
-                      "Technical partner: ",
-                      /* @__PURE__ */ jsx21("b", {}),
+                      "Technical partner:",
+                      " ",
+                      /* @__PURE__ */ jsx20("b", {
+                        className: "text-navy-700",
+                      }),
                     ],
                   }),
                 ],
@@ -8359,7 +9447,7 @@ function ModuleLayout() {
 function GoRedirect() {
   const { slug, id } = useParams2();
   const { user, loading } = useAuth();
-  const navigate = useNavigate4();
+  const navigate = useNavigate5();
   useEffect11(() => {
     if (!loading) {
       if (!user) navigate("/login", { replace: true });
@@ -8369,7 +9457,7 @@ function GoRedirect() {
         });
     }
   }, [loading, user, slug, id, navigate]);
-  return /* @__PURE__ */ jsx21(Loader, { label: "Opening\u2026" });
+  return /* @__PURE__ */ jsx20(Loader, { label: "Opening\u2026" });
 }
 var PAGE_TITLES;
 var init_ModuleLayout = __esm({
@@ -8406,14 +9494,14 @@ var init_ModuleLayout = __esm({
 });
 
 // src/Components/Shared/Badge.jsx
-import { jsx as jsx22 } from "react/jsx-runtime";
+import { jsx as jsx21 } from "react/jsx-runtime";
 function Badge({ value, tone }) {
   if (value === void 0 || value === null || value === "")
-    return /* @__PURE__ */ jsx22("span", {
+    return /* @__PURE__ */ jsx21("span", {
       className: "text-ink-300",
-      children: "\u2014",
+      children: " ",
     });
-  return /* @__PURE__ */ jsx22("span", {
+  return /* @__PURE__ */ jsx21("span", {
     className: `pill pill-${tone || statusTone(value)}`,
     children: String(value),
   });
@@ -8835,24 +9923,24 @@ var init_options = __esm({
 
 // src/Components/Shared/valueRenderer.jsx
 import { FiPaperclip } from "react-icons/fi";
-import { jsx as jsx23, jsxs as jsxs18 } from "react/jsx-runtime";
-function refText(field, value, rec, lookup) {
+import { jsx as jsx22, jsxs as jsxs17 } from "react/jsx-runtime";
+function refText(field2, value, rec, lookup) {
   const key =
-    typeof field.refDynamic === "function"
-      ? field.refDynamic(rec || {})
-      : field.ref;
+    typeof field2.refDynamic === "function"
+      ? field2.refDynamic(rec || {})
+      : field2.ref;
   const r = (lookup(key) || []).find((x) => x.id === value);
   if (!r) return String(value);
   const e = getEntity(key);
   return (e?.display ? e.display(r) : r.name || r.id) || r.id;
 }
-function formatValue(field, value, rec, lookup = () => []) {
+function formatValue(field2, value, rec, lookup = () => []) {
   if (isEmpty2(value)) return "";
-  switch (field.type) {
+  switch (field2.type) {
     case "ref":
-      return refText(field, value, rec, lookup);
+      return refText(field2, value, rec, lookup);
     case "select": {
-      const o = resolveOptions(field.options, OPTIONS).find(
+      const o = resolveOptions(field2.options, OPTIONS).find(
         (x) => x.value === value,
       );
       return o ? o.label : String(value);
@@ -8879,43 +9967,43 @@ function formatValue(field, value, rec, lookup = () => []) {
       return String(value);
   }
 }
-function CellValue({ field, value, rec, lookup, statusKey }) {
+function CellValue({ field: field2, value, rec, lookup, statusKey }) {
   if (isEmpty2(value))
-    return /* @__PURE__ */ jsx23("span", {
+    return /* @__PURE__ */ jsx22("span", {
       className: "text-ink-400",
-      children: (rec?._na || []).includes(field.key) ? "N/A" : "Not provided",
+      children: (rec?._na || []).includes(field2.key) ? "N/A" : "Not provided",
     });
-  if (field.type === "image")
-    return /* @__PURE__ */ jsx23("img", {
+  if (field2.type === "image")
+    return /* @__PURE__ */ jsx22("img", {
       src: value,
       alt: "",
       className: "h-10 w-10 rounded-lg border border-ink-100 object-cover",
     });
-  if (field.type === "file")
-    return /* @__PURE__ */ jsxs18("span", {
+  if (field2.type === "file")
+    return /* @__PURE__ */ jsxs17("span", {
       className: "inline-flex items-center gap-1 text-xs text-teal-700",
-      children: [/* @__PURE__ */ jsx23(FiPaperclip, {}), value?.name || "File"],
+      children: [/* @__PURE__ */ jsx22(FiPaperclip, {}), value?.name || "File"],
     });
-  if (field.type === "toggle")
-    return /* @__PURE__ */ jsx23(Badge, {
+  if (field2.type === "toggle")
+    return /* @__PURE__ */ jsx22(Badge, {
       value: value ? "Yes" : "No",
       tone: value ? "success" : "neutral",
     });
   if (
-    field.key === statusKey ||
-    field.badge ||
-    ["status", "result", "comment", "docsStatus"].includes(field.key)
+    field2.key === statusKey ||
+    field2.badge ||
+    ["status", "result", "comment", "docsStatus"].includes(field2.key)
   )
-    return /* @__PURE__ */ jsx23(Badge, {
-      value: formatValue(field, value, rec, lookup),
+    return /* @__PURE__ */ jsx22(Badge, {
+      value: formatValue(field2, value, rec, lookup),
     });
-  if (["money", "number", "percent"].includes(field.type))
-    return /* @__PURE__ */ jsx23("span", {
+  if (["money", "number", "percent"].includes(field2.type))
+    return /* @__PURE__ */ jsx22("span", {
       className: "font-medium tabular-nums",
-      children: formatValue(field, value, rec, lookup),
+      children: formatValue(field2, value, rec, lookup),
     });
-  return /* @__PURE__ */ jsx23("span", {
-    children: formatValue(field, value, rec, lookup),
+  return /* @__PURE__ */ jsx22("span", {
+    children: formatValue(field2, value, rec, lookup),
   });
 }
 var isEmpty2;
@@ -9100,20 +10188,20 @@ function shipmentVariant(v, rec, ctx2, order) {
   const lines = (rec.lines || []).filter((r) => r.qty || r.style);
   const cur = rec.currency || "USD";
   const common = [
-    ["Invoice No.", rec.invoiceNo || "\u2014"],
+    ["Invoice No.", rec.invoiceNo || " "],
     ["Invoice Date", fmtDate(rec.invoiceDate)],
-    ["Buyer PO", order?.poNo || "\u2014"],
-    ["Order No.", order?.orderNo || "\u2014"],
-    ["Buyer", buyer?.name || "\u2014"],
-    ["Consignee", rec.consignee || buyer?.name || "\u2014"],
-    ["Notify Party", rec.notifyParty || "\u2014"],
-    ["Port of Loading", rec.portLoading || "\u2014"],
-    ["Port of Discharge", rec.portDischarge || "\u2014"],
-    ["Vessel / Flight", rec.vesselName || "\u2014"],
-    ["B/L / AWB No.", rec.blNo || "\u2014"],
+    ["Buyer PO", order?.poNo || " "],
+    ["Order No.", order?.orderNo || " "],
+    ["Buyer", buyer?.name || " "],
+    ["Consignee", rec.consignee || buyer?.name || " "],
+    ["Notify Party", rec.notifyParty || " "],
+    ["Port of Loading", rec.portLoading || " "],
+    ["Port of Discharge", rec.portDischarge || " "],
+    ["Vessel / Flight", rec.vesselName || " "],
+    ["B/L / AWB No.", rec.blNo || " "],
     [
       "Container / Seal",
-      [rec.containerNo, rec.sealNo].filter(Boolean).join(" / ") || "\u2014",
+      [rec.containerNo, rec.sealNo].filter(Boolean).join(" / ") || " ",
     ],
   ];
   if (v === "packing-list")
@@ -9164,8 +10252,8 @@ function shipmentVariant(v, rec, ctx2, order) {
         rows: [
           ["Exporter", `${company.name}`],
           ...common,
-          ["Incoterm", rec.incoterm || "\u2014"],
-          ["Payment Terms", rec.paymentTerms || "\u2014"],
+          ["Incoterm", rec.incoterm || " "],
+          ["Payment Terms", rec.paymentTerms || " "],
           ["Currency", cur],
         ],
       },
@@ -9210,15 +10298,15 @@ function shipmentVariant(v, rec, ctx2, order) {
       title: "Shipping Advice",
       rows: [
         ...common,
-        ["Booking No.", rec.bookingNo || "\u2014"],
-        ["Forwarder / CNF", rec.forwarder || "\u2014"],
+        ["Booking No.", rec.bookingNo || " "],
+        ["Forwarder / CNF", rec.forwarder || " "],
         ["ETD", fmtDate(rec.etd)],
         ["ETA", fmtDate(rec.eta)],
         ["Ex-factory", fmtDate(rec.exFactoryDate)],
         ["Cartons / CBM", `${fmtNum(rec.cartons)} / ${fmtNum(rec.cbm, 2)}`],
         ["Shipped Qty", fmtNum(rec.shippedQty)],
         ["Shipped Value", fmtMoney(rec.shippedValue, cur)],
-        ["Docs Status", rec.docsStatus || "\u2014"],
+        ["Docs Status", rec.docsStatus || " "],
       ],
     },
     {
@@ -9256,14 +10344,14 @@ function payslip(rec, ctx2) {
       type: "kv",
       title: "Employee",
       rows: [
-        ["Employee", emp?.name || "\u2014"],
-        ["Employee ID", emp?.empCode || "\u2014"],
-        ["Designation", desig?.name || "\u2014"],
-        ["Department", emp?.department || "\u2014"],
+        ["Employee", emp?.name || " "],
+        ["Employee ID", emp?.empCode || " "],
+        ["Designation", desig?.name || " "],
+        ["Department", emp?.department || " "],
         ["Pay Period", `${rec.month} ${rec.year}`],
-        ["Payment Method", rec.paymentMethod || "\u2014"],
+        ["Payment Method", rec.paymentMethod || " "],
         ["Pay Date", fmtDate(rec.payDate)],
-        ["Status", rec.status || "\u2014"],
+        ["Status", rec.status || " "],
       ],
     },
     {
@@ -9320,40 +10408,40 @@ var init_printBuilders = __esm({
 import { useMemo as useMemo6 } from "react";
 import {
   Link as Link9,
-  useNavigate as useNavigate5,
+  useNavigate as useNavigate6,
   useParams as useParams3,
   useSearchParams,
 } from "react-router-dom";
-import { FiPrinter, FiArrowLeft as FiArrowLeft2 } from "react-icons/fi";
-import { jsx as jsx24, jsxs as jsxs19 } from "react/jsx-runtime";
+import { FiPrinter, FiArrowLeft as FiArrowLeft3 } from "react-icons/fi";
+import { jsx as jsx23, jsxs as jsxs18 } from "react/jsx-runtime";
 function PrintBlocks({ blocks }) {
-  return /* @__PURE__ */ jsx24("div", {
+  return /* @__PURE__ */ jsx23("div", {
     className: "space-y-4",
     children: blocks.map((b, i) => {
       if (b.type === "kv")
-        return /* @__PURE__ */ jsxs19(
+        return /* @__PURE__ */ jsxs18(
           "section",
           {
             className: "break-inside-avoid",
             children: [
-              /* @__PURE__ */ jsx24("h4", {
+              /* @__PURE__ */ jsx23("h4", {
                 className:
                   "mb-1 border-b-2 border-brand-600 pb-0.5 text-[11px] font-extrabold uppercase tracking-wide text-brand-800",
                 children: b.title,
               }),
-              /* @__PURE__ */ jsx24("table", {
+              /* @__PURE__ */ jsx23("table", {
                 className: "w-full border-collapse text-[11px]",
-                children: /* @__PURE__ */ jsx24("tbody", {
+                children: /* @__PURE__ */ jsx23("tbody", {
                   children: Array.from(
                     { length: Math.ceil(b.rows.length / 2) },
                     (_, r) =>
-                      /* @__PURE__ */ jsx24(
+                      /* @__PURE__ */ jsx23(
                         "tr",
                         {
                           children: [b.rows[r * 2], b.rows[r * 2 + 1]]
                             .filter(Boolean)
                             .map((p, k, arr) => [
-                              /* @__PURE__ */ jsx24(
+                              /* @__PURE__ */ jsx23(
                                 "td",
                                 {
                                   className:
@@ -9362,7 +10450,7 @@ function PrintBlocks({ blocks }) {
                                 },
                                 `l${k}`,
                               ),
-                              /* @__PURE__ */ jsx24(
+                              /* @__PURE__ */ jsx23(
                                 "td",
                                 {
                                   colSpan: arr.length === 1 ? 3 : 1,
@@ -9384,22 +10472,22 @@ function PrintBlocks({ blocks }) {
           i,
         );
       if (b.type === "table")
-        return /* @__PURE__ */ jsxs19(
+        return /* @__PURE__ */ jsxs18(
           "section",
           {
             children: [
-              /* @__PURE__ */ jsx24("h4", {
+              /* @__PURE__ */ jsx23("h4", {
                 className:
                   "mb-1 border-b-2 border-accent-500 pb-0.5 text-[11px] font-extrabold uppercase tracking-wide text-accent-800",
                 children: b.title,
               }),
-              /* @__PURE__ */ jsxs19("table", {
+              /* @__PURE__ */ jsxs18("table", {
                 className: "w-full border-collapse text-[10.5px]",
                 children: [
-                  /* @__PURE__ */ jsx24("thead", {
-                    children: /* @__PURE__ */ jsx24("tr", {
+                  /* @__PURE__ */ jsx23("thead", {
+                    children: /* @__PURE__ */ jsx23("tr", {
                       children: b.columns.map((c, k) =>
-                        /* @__PURE__ */ jsx24(
+                        /* @__PURE__ */ jsx23(
                           "th",
                           {
                             className: `border border-ink-400 bg-brand-50 px-1.5 py-1 font-bold text-ink-800 ${c.align === "right" ? "text-right" : "text-left"}`,
@@ -9410,17 +10498,17 @@ function PrintBlocks({ blocks }) {
                       ),
                     }),
                   }),
-                  /* @__PURE__ */ jsx24("tbody", {
+                  /* @__PURE__ */ jsx23("tbody", {
                     children: b.rows.map((r, ri) =>
-                      /* @__PURE__ */ jsx24(
+                      /* @__PURE__ */ jsx23(
                         "tr",
                         {
                           children: r.map((c, k) =>
-                            /* @__PURE__ */ jsx24(
+                            /* @__PURE__ */ jsx23(
                               "td",
                               {
                                 className: `border border-ink-300 px-1.5 py-0.5 ${b.columns[k]?.align === "right" ? "text-right tabular-nums" : ""}`,
-                                children: c === "" || c == null ? "\u2014" : c,
+                                children: c === "" || c == null ? " " : c,
                               },
                               k,
                             ),
@@ -9431,14 +10519,14 @@ function PrintBlocks({ blocks }) {
                     ),
                   }),
                   b.totals &&
-                    /* @__PURE__ */ jsx24("tfoot", {
-                      children: /* @__PURE__ */ jsx24("tr", {
+                    /* @__PURE__ */ jsx23("tfoot", {
+                      children: /* @__PURE__ */ jsx23("tr", {
                         children: b.totals.map((c, k) =>
-                          /* @__PURE__ */ jsx24(
+                          /* @__PURE__ */ jsx23(
                             "td",
                             {
                               className: `border border-ink-400 bg-ink-100 px-1.5 py-1 font-bold ${b.columns[k]?.align === "right" ? "text-right" : ""}`,
-                              children: c === "" || c == null ? "\u2014" : c,
+                              children: c === "" || c == null ? " " : c,
                             },
                             k,
                           ),
@@ -9452,23 +10540,23 @@ function PrintBlocks({ blocks }) {
           i,
         );
       if (b.type === "images")
-        return /* @__PURE__ */ jsx24(
+        return /* @__PURE__ */ jsx23(
           "section",
           {
             className: "flex flex-wrap gap-4 break-inside-avoid",
             children: b.items.map((im) =>
-              /* @__PURE__ */ jsxs19(
+              /* @__PURE__ */ jsxs18(
                 "figure",
                 {
                   className: "text-center",
                   children: [
-                    /* @__PURE__ */ jsx24("img", {
+                    /* @__PURE__ */ jsx23("img", {
                       src: im.src,
                       alt: im.label,
                       className:
                         "h-44 max-w-[16rem] border border-ink-300 object-contain",
                     }),
-                    /* @__PURE__ */ jsx24("figcaption", {
+                    /* @__PURE__ */ jsx23("figcaption", {
                       className: "mt-1 text-[10px] font-semibold text-ink-600",
                       children: im.label,
                     }),
@@ -9480,17 +10568,17 @@ function PrintBlocks({ blocks }) {
           },
           i,
         );
-      return /* @__PURE__ */ jsxs19(
+      return /* @__PURE__ */ jsxs18(
         "section",
         {
           className: "break-inside-avoid",
           children: [
-            /* @__PURE__ */ jsx24("h4", {
+            /* @__PURE__ */ jsx23("h4", {
               className:
                 "mb-1 text-[11px] font-extrabold uppercase text-brand-800",
               children: b.title,
             }),
-            /* @__PURE__ */ jsx24("p", {
+            /* @__PURE__ */ jsx23("p", {
               className:
                 "border border-ink-300 px-2 py-1.5 text-[11px] font-semibold",
               children: b.text,
@@ -9503,13 +10591,13 @@ function PrintBlocks({ blocks }) {
   });
 }
 function SignatureRow({ labels }) {
-  return /* @__PURE__ */ jsx24("div", {
+  return /* @__PURE__ */ jsx23("div", {
     className: "mt-14 grid break-inside-avoid gap-6",
     style: {
       gridTemplateColumns: `repeat(${labels.length}, minmax(0, 1fr))`,
     },
     children: labels.map((l) =>
-      /* @__PURE__ */ jsx24(
+      /* @__PURE__ */ jsx23(
         "div",
         {
           className:
@@ -9524,7 +10612,7 @@ function SignatureRow({ labels }) {
 function PrintDocument() {
   const { slug, id } = useParams3();
   const [sp, setSp] = useSearchParams();
-  const navigate = useNavigate5();
+  const navigate = useNavigate6();
   const entity2 = getEntityBySlug(slug);
   const variant = sp.get("variant") || "";
   const { user } = useAuth();
@@ -9554,19 +10642,19 @@ function PrintDocument() {
   );
   const { data: look, loading: l2 } = useCollections(refKeys);
   if (!entity2)
-    return /* @__PURE__ */ jsx24("p", {
+    return /* @__PURE__ */ jsx23("p", {
       className: "p-8 text-sm text-rose-600",
       children: "Unknown document type.",
     });
-  if (loading || l2) return /* @__PURE__ */ jsx24(Loader, {});
+  if (loading || l2) return /* @__PURE__ */ jsx23(Loader, {});
   const rec = byId[id];
   if (!rec)
-    return /* @__PURE__ */ jsx24("p", {
+    return /* @__PURE__ */ jsx23("p", {
       className: "p-8 text-sm text-rose-600",
       children: "Record not found.",
     });
   if (!can(user?.role, entity2.key, "print"))
-    return /* @__PURE__ */ jsx24("p", {
+    return /* @__PURE__ */ jsx23("p", {
       className: "p-8 text-sm text-rose-600",
       children: "You do not have permission to print this document.",
     });
@@ -9582,30 +10670,30 @@ function PrintDocument() {
   const date = rec[entity2.dateField] || rec.createdAt;
   const statusKey = entity2.statusField;
   const order = (look.orders || []).find((o) => o.id === rec.orderId);
-  return /* @__PURE__ */ jsxs19("div", {
+  return /* @__PURE__ */ jsxs18("div", {
     className: "mx-auto max-w-[210mm] p-4 print:p-0",
     children: [
-      /* @__PURE__ */ jsxs19("div", {
+      /* @__PURE__ */ jsxs18("div", {
         className: "no-print mb-4 flex flex-wrap items-center gap-2",
         children: [
-          /* @__PURE__ */ jsxs19("button", {
+          /* @__PURE__ */ jsxs18("button", {
             className: "btn btn-outline",
             onClick: () => navigate(-1),
-            children: [/* @__PURE__ */ jsx24(FiArrowLeft2, {}), " Back"],
+            children: [/* @__PURE__ */ jsx23(FiArrowLeft3, {}), " Back"],
           }),
           entity2.printVariants &&
-            /* @__PURE__ */ jsxs19("select", {
+            /* @__PURE__ */ jsxs18("select", {
               className: "input w-auto",
               value: variant,
               onChange: (e) =>
                 setSp(e.target.value ? { variant: e.target.value } : {}),
               children: [
-                /* @__PURE__ */ jsxs19("option", {
+                /* @__PURE__ */ jsxs18("option", {
                   value: "",
                   children: [entity2.label, " (standard)"],
                 }),
                 entity2.printVariants.map((v) =>
-                  /* @__PURE__ */ jsx24(
+                  /* @__PURE__ */ jsx23(
                     "option",
                     { value: v.key, children: v.label },
                     v.key,
@@ -9613,95 +10701,95 @@ function PrintDocument() {
                 ),
               ],
             }),
-          /* @__PURE__ */ jsxs19("button", {
+          /* @__PURE__ */ jsxs18("button", {
             className: "btn btn-primary ml-auto",
             onClick: () => window.print(),
             children: [
-              /* @__PURE__ */ jsx24(FiPrinter, {}),
+              /* @__PURE__ */ jsx23(FiPrinter, {}),
               " Print / Save PDF",
             ],
           }),
         ],
       }),
-      /* @__PURE__ */ jsxs19("article", {
+      /* @__PURE__ */ jsxs18("article", {
         className:
           "print-doc animate-fade-up border border-ink-200 bg-white p-8",
         children: [
-          /* @__PURE__ */ jsx24(Letterhead, {}),
-          /* @__PURE__ */ jsx24("div", {
+          /* @__PURE__ */ jsx23(Letterhead, {}),
+          /* @__PURE__ */ jsx23("div", {
             className:
               "my-3 bg-navy-900 px-3 py-1.5 text-center font-display text-sm font-extrabold tracking-[0.16em] text-white",
             children: title,
           }),
-          /* @__PURE__ */ jsx24("table", {
+          /* @__PURE__ */ jsx23("table", {
             className: "mb-3 w-full border-collapse text-[11px]",
-            children: /* @__PURE__ */ jsx24("tbody", {
-              children: /* @__PURE__ */ jsxs19("tr", {
+            children: /* @__PURE__ */ jsx23("tbody", {
+              children: /* @__PURE__ */ jsxs18("tr", {
                 children: [
-                  /* @__PURE__ */ jsxs19("td", {
+                  /* @__PURE__ */ jsxs18("td", {
                     className: "w-1/4 border border-ink-300 px-2 py-1",
                     children: [
-                      /* @__PURE__ */ jsx24("span", {
+                      /* @__PURE__ */ jsx23("span", {
                         className: "text-ink-500",
                         children: "Doc No.",
                       }),
-                      /* @__PURE__ */ jsx24("br", {}),
-                      /* @__PURE__ */ jsx24("b", { children: docNo2 }),
+                      /* @__PURE__ */ jsx23("br", {}),
+                      /* @__PURE__ */ jsx23("b", { children: docNo2 }),
                     ],
                   }),
-                  /* @__PURE__ */ jsxs19("td", {
+                  /* @__PURE__ */ jsxs18("td", {
                     className: "w-1/4 border border-ink-300 px-2 py-1",
                     children: [
-                      /* @__PURE__ */ jsx24("span", {
+                      /* @__PURE__ */ jsx23("span", {
                         className: "text-ink-500",
                         children: "Date",
                       }),
-                      /* @__PURE__ */ jsx24("br", {}),
-                      /* @__PURE__ */ jsx24("b", { children: fmtDate(date) }),
+                      /* @__PURE__ */ jsx23("br", {}),
+                      /* @__PURE__ */ jsx23("b", { children: fmtDate(date) }),
                     ],
                   }),
-                  /* @__PURE__ */ jsxs19("td", {
+                  /* @__PURE__ */ jsxs18("td", {
                     className: "w-1/4 border border-ink-300 px-2 py-1",
                     children: [
-                      /* @__PURE__ */ jsx24("span", {
+                      /* @__PURE__ */ jsx23("span", {
                         className: "text-ink-500",
                         children: order ? "Order / PO" : "Status",
                       }),
-                      /* @__PURE__ */ jsx24("br", {}),
-                      /* @__PURE__ */ jsx24("b", {
+                      /* @__PURE__ */ jsx23("br", {}),
+                      /* @__PURE__ */ jsx23("b", {
                         children: order
-                          ? `${order.orderNo} / ${order.poNo || "\u2014"}`
+                          ? `${order.orderNo} / ${order.poNo || " "}`
                           : statusKey && rec[statusKey]
                             ? rec[statusKey]
-                            : "\u2014",
+                            : " ",
                       }),
                     ],
                   }),
-                  /* @__PURE__ */ jsxs19("td", {
+                  /* @__PURE__ */ jsxs18("td", {
                     className: "w-1/4 border border-ink-300 px-2 py-1",
                     children: [
-                      /* @__PURE__ */ jsx24("span", {
+                      /* @__PURE__ */ jsx23("span", {
                         className: "text-ink-500",
                         children: "Status",
                       }),
-                      /* @__PURE__ */ jsx24("br", {}),
+                      /* @__PURE__ */ jsx23("br", {}),
                       statusKey && rec[statusKey]
-                        ? /* @__PURE__ */ jsx24(Badge, {
+                        ? /* @__PURE__ */ jsx23(Badge, {
                             value: rec[statusKey],
                           })
-                        : /* @__PURE__ */ jsx24("b", { children: "\u2014" }),
+                        : /* @__PURE__ */ jsx23("b", { children: " " }),
                     ],
                   }),
                 ],
               }),
             }),
           }),
-          /* @__PURE__ */ jsx24(PrintBlocks, { blocks }),
-          /* @__PURE__ */ jsx24(SignatureRow, {
+          /* @__PURE__ */ jsx23(PrintBlocks, { blocks }),
+          /* @__PURE__ */ jsx23(SignatureRow, {
             labels: entity2.print?.signatures || ["Prepared By", "Approved By"],
           }),
-          /* @__PURE__ */ jsx24(LetterFooter, {}),
-          /* @__PURE__ */ jsxs19("p", {
+          /* @__PURE__ */ jsx23(LetterFooter, {}),
+          /* @__PURE__ */ jsxs18("p", {
             className: "mt-1 text-[9px] text-ink-400",
             children: [
               "Printed ",
@@ -9819,7 +10907,7 @@ var init_files = __esm({
 // src/Components/Shared/Modal.jsx
 import { useEffect as useEffect12 } from "react";
 import { FiX as FiX4 } from "react-icons/fi";
-import { jsx as jsx25, jsxs as jsxs20 } from "react/jsx-runtime";
+import { jsx as jsx24, jsxs as jsxs19 } from "react/jsx-runtime";
 function Modal({ open, onClose, title, children, size = "md", footer }) {
   useEffect12(() => {
     if (!open) return void 0;
@@ -9838,39 +10926,39 @@ function Modal({ open, onClose, title, children, size = "md", footer }) {
     lg: "max-w-5xl",
     xl: "max-w-7xl",
   }[size];
-  return /* @__PURE__ */ jsxs20("div", {
+  return /* @__PURE__ */ jsxs19("div", {
     className:
       "no-print fixed inset-0 z-[90] flex items-start justify-center overflow-y-auto p-4 sm:p-8",
     role: "dialog",
     "aria-modal": "true",
     children: [
-      /* @__PURE__ */ jsx25("div", {
+      /* @__PURE__ */ jsx24("div", {
         className: "fixed inset-0 animate-fade-in bg-navy-950/60",
         onClick: onClose,
       }),
-      /* @__PURE__ */ jsxs20("div", {
+      /* @__PURE__ */ jsxs19("div", {
         className: `relative z-10 w-full ${w2} animate-scale-in rounded-2xl border border-ink-100 bg-white`,
         children: [
-          /* @__PURE__ */ jsxs20("div", {
+          /* @__PURE__ */ jsxs19("div", {
             className:
               "flex items-center justify-between border-b border-ink-100 px-5 py-3.5",
             children: [
-              /* @__PURE__ */ jsx25("h3", {
+              /* @__PURE__ */ jsx24("h3", {
                 className: "font-display text-base font-bold text-ink-900",
                 children: title,
               }),
-              /* @__PURE__ */ jsx25("button", {
+              /* @__PURE__ */ jsx24("button", {
                 type: "button",
                 className: "btn-icon",
                 onClick: onClose,
                 "aria-label": "Close",
-                children: /* @__PURE__ */ jsx25(FiX4, {}),
+                children: /* @__PURE__ */ jsx24(FiX4, {}),
               }),
             ],
           }),
-          /* @__PURE__ */ jsx25("div", { className: "p-5", children }),
+          /* @__PURE__ */ jsx24("div", { className: "p-5", children }),
           footer &&
-            /* @__PURE__ */ jsx25("div", {
+            /* @__PURE__ */ jsx24("div", {
               className:
                 "flex justify-end gap-2 border-t border-ink-100 px-5 py-3",
               children: footer,
@@ -9882,6 +10970,54 @@ function Modal({ open, onClose, title, children, size = "md", footer }) {
 }
 var init_Modal = __esm({
   "src/Components/Shared/Modal.jsx"() {
+    init_define_import_meta_env();
+  },
+});
+
+// src/Components/Shared/FormField.jsx
+import { jsx as jsx25, jsxs as jsxs20 } from "react/jsx-runtime";
+function FormField({
+  label: label2,
+  error,
+  children,
+  htmlFor,
+  required,
+  hint,
+}) {
+  return /* @__PURE__ */ jsxs20("div", {
+    className: "flex flex-col gap-1",
+    children: [
+      label2 &&
+        /* @__PURE__ */ jsxs20("label", {
+          htmlFor,
+          className: "label",
+          children: [
+            label2,
+            " ",
+            required &&
+              /* @__PURE__ */ jsx25("span", {
+                className: "text-rose-500",
+                children: "*",
+              }),
+          ],
+        }),
+      children,
+      hint &&
+        !error &&
+        /* @__PURE__ */ jsx25("span", {
+          className: "text-[11px] text-ink-400",
+          children: hint,
+        }),
+      error &&
+        /* @__PURE__ */ jsx25("span", {
+          className: "animate-fade-in text-xs font-medium text-rose-600",
+          children: error,
+        }),
+    ],
+  });
+}
+var init_FormField = __esm({
+  "src/Components/Shared/FormField.jsx"() {
     init_define_import_meta_env();
   },
 });
@@ -9973,7 +11109,7 @@ function LineGrid({
         disabled: ro,
         onChange: (e) => setCell(i, c.key, e.target.value),
         children: [
-          /* @__PURE__ */ jsx26("option", { value: "", children: "\u2014" }),
+          /* @__PURE__ */ jsx26("option", { value: "", children: " " }),
           resolveOptions(c.options, OPTIONS).map((o) =>
             /* @__PURE__ */ jsx26(
               "option",
@@ -9990,7 +11126,7 @@ function LineGrid({
         disabled: ro,
         onChange: (e) => setCell(i, c.key, e.target.value),
         children: [
-          /* @__PURE__ */ jsx26("option", { value: "", children: "\u2014" }),
+          /* @__PURE__ */ jsx26("option", { value: "", children: " " }),
           (lookups[c.ref] || []).map((o) =>
             /* @__PURE__ */ jsx26(
               "option",
@@ -10017,7 +11153,7 @@ function LineGrid({
         type: "button",
         className:
           "shrink-0 rounded bg-ink-100 px-1.5 py-0.5 text-[10px] font-bold text-ink-600",
-        title: "Marked as not applicable \u2014 click to undo",
+        title: "Marked as not applicable   click to undo",
         onClick: () => setNa(i, c.key, false),
         children: "N/A \u2715",
       });
@@ -10045,9 +11181,9 @@ function LineGrid({
             children: [
               grid2.title,
               locked &&
-                /* @__PURE__ */ jsx26("span", {
+                /* @__PURE__ */ jsxs21("span", {
                   className: "ml-2 text-xs font-normal text-ink-500",
-                  children: "\u2014 complete the fields above first",
+                  children: [" ", "complete the fields above first"],
                 }),
             ],
           }),
@@ -10093,7 +11229,7 @@ function LineGrid({
                     children: /* @__PURE__ */ jsx26("td", {
                       colSpan: cols.length + 2,
                       className: "px-4 py-8 text-center text-sm text-ink-400",
-                      children: "No rows yet \u2014 click \u201CAdd row\u201D.",
+                      children: "No rows yet click \u201CAdd row\u201D.",
                     }),
                   }),
                 rows.map((r, i) =>
@@ -10259,7 +11395,7 @@ import {
   useState as useState12,
 } from "react";
 import {
-  useNavigate as useNavigate6,
+  useNavigate as useNavigate7,
   useLocation as useLocation5,
   useParams as useParams4,
 } from "react-router-dom";
@@ -10283,7 +11419,7 @@ function EntityForm({
   basePath,
 }) {
   const params = useParams4();
-  const navigate = useNavigate6();
+  const navigate = useNavigate7();
   const location = useLocation5();
   const { user } = useAuth();
   const { push } = useToast();
@@ -10446,7 +11582,7 @@ function EntityForm({
         saved = res.record;
         push(
           res.changes.length
-            ? `${entity2.label} updated \u2014 ${res.changes.length} change(s) logged.`
+            ? `${entity2.label} updated   ${res.changes.length} change(s) logged.`
             : "No changes to save.",
           res.changes.length ? "success" : "info",
         );
@@ -10616,7 +11752,7 @@ function EntityForm({
                                       type: "button",
                                       className: "pill pill-neutral mt-1.5",
                                       title:
-                                        "Marked as not applicable \u2014 click to undo",
+                                        "Marked as not applicable   click to undo",
                                       onClick: () => markNa(f.key, false),
                                       children: "N/A \u2715",
                                     })
@@ -10764,7 +11900,7 @@ var init_EntityForm = __esm({
 });
 
 // src/Components/Shared/FieldInput.jsx
-import { useRef as useRef3, useState as useState13 } from "react";
+import { useRef as useRef4, useState as useState13 } from "react";
 import {
   FiUpload,
   FiX as FiX6,
@@ -10785,16 +11921,23 @@ function refLabel(entityKey, rec) {
     rec.id
   );
 }
-function RefSelect({ field, value, onChange, values, disabled, invalid }) {
+function RefSelect({
+  field: field2,
+  value,
+  onChange,
+  values,
+  disabled,
+  invalid,
+}) {
   const refKey =
-    typeof field.refDynamic === "function"
-      ? field.refDynamic(values || {})
-      : field.ref;
+    typeof field2.refDynamic === "function"
+      ? field2.refDynamic(values || {})
+      : field2.ref;
   const { records } = useCollection(refKey);
   const [quick, setQuick] = useState13(false);
   const ent = getEntity(refKey);
   const list = records
-    .filter((r) => (field.refFilter ? field.refFilter(r) : true))
+    .filter((r) => (field2.refFilter ? field2.refFilter(r) : true))
     .map((r) => ({ id: r.id, label: refLabel(refKey, r) }))
     .sort((a, b) => a.label.localeCompare(b.label));
   return /* @__PURE__ */ jsxs24(Fragment4, {
@@ -10810,7 +11953,7 @@ function RefSelect({ field, value, onChange, values, disabled, invalid }) {
             children: [
               /* @__PURE__ */ jsxs24("option", {
                 value: "",
-                children: ["\u2014 Select ", ent?.label || "", " \u2014"],
+                children: [" Select ", ent?.label || "", " "],
               }),
               list.map((o) =>
                 /* @__PURE__ */ jsx29(
@@ -10821,7 +11964,7 @@ function RefSelect({ field, value, onChange, values, disabled, invalid }) {
               ),
             ],
           }),
-          field.quick &&
+          field2.quick &&
             ent?.quick !== false &&
             !disabled &&
             /* @__PURE__ */ jsx29("button", {
@@ -10837,7 +11980,7 @@ function RefSelect({ field, value, onChange, values, disabled, invalid }) {
         /* @__PURE__ */ jsx29(Modal, {
           open: true,
           onClose: () => setQuick(false),
-          title: `Quick add \u2014 ${ent?.label}`,
+          title: `Quick add   ${ent?.label}`,
           size: "lg",
           children: /* @__PURE__ */ jsx29(EntityForm, {
             entityKey: refKey,
@@ -10853,7 +11996,7 @@ function RefSelect({ field, value, onChange, values, disabled, invalid }) {
   });
 }
 function ImageField({ value, onChange, disabled }) {
-  const ref = useRef3();
+  const ref = useRef4();
   const { push } = useToast();
   const pick = async (f) => {
     if (!f) return;
@@ -10912,7 +12055,7 @@ function ImageField({ value, onChange, disabled }) {
   });
 }
 function FileField({ value, onChange, disabled }) {
-  const ref = useRef3();
+  const ref = useRef4();
   const { push } = useToast();
   const pick = async (f) => {
     if (!f) return;
@@ -10920,7 +12063,7 @@ function FileField({ value, onChange, disabled }) {
     if (f.size <= MAX_FILE_BYTES) meta.data = await readFileAsDataUrl(f);
     else
       push(
-        "File is large \u2014 only its name is stored in this demo build (the backend will store the real file).",
+        "File is large   only its name is stored in this demo build (the backend will store the real file).",
         "info",
       );
     onChange(meta);
@@ -10971,11 +12114,18 @@ function FileField({ value, onChange, disabled }) {
     ],
   });
 }
-function FieldInput({ field, value, onChange, values = {}, error, disabled }) {
-  const ro = disabled || field.readOnly || !!field.compute;
-  const cls = `input ${error ? "input-error" : ""} ${field.auto ? "input-auto" : ""}`;
-  const id = `f-${field.key}`;
-  switch (field.type) {
+function FieldInput({
+  field: field2,
+  value,
+  onChange,
+  values = {},
+  error,
+  disabled,
+}) {
+  const ro = disabled || field2.readOnly || !!field2.compute;
+  const cls = `input ${error ? "input-error" : ""} ${field2.auto ? "input-auto" : ""}`;
+  const id = `f-${field2.key}`;
+  switch (field2.type) {
     case "textarea":
       return /* @__PURE__ */ jsx29("textarea", {
         id,
@@ -10983,7 +12133,7 @@ function FieldInput({ field, value, onChange, values = {}, error, disabled }) {
         className: cls,
         value: value ?? "",
         disabled: ro,
-        placeholder: field.placeholder,
+        placeholder: field2.placeholder,
         onChange: (e) => onChange(e.target.value),
       });
     case "select":
@@ -10994,11 +12144,8 @@ function FieldInput({ field, value, onChange, values = {}, error, disabled }) {
         disabled: ro,
         onChange: (e) => onChange(e.target.value),
         children: [
-          /* @__PURE__ */ jsx29("option", {
-            value: "",
-            children: "\u2014 Select \u2014",
-          }),
-          resolveOptions(field.options, OPTIONS).map((o) =>
+          /* @__PURE__ */ jsx29("option", { value: "", children: " Select " }),
+          resolveOptions(field2.options, OPTIONS).map((o) =>
             /* @__PURE__ */ jsx29(
               "option",
               { value: o.value, children: o.label },
@@ -11009,7 +12156,7 @@ function FieldInput({ field, value, onChange, values = {}, error, disabled }) {
       });
     case "ref":
       return /* @__PURE__ */ jsx29(RefSelect, {
-        field,
+        field: field2,
         value,
         onChange,
         values,
@@ -11056,7 +12203,7 @@ function FieldInput({ field, value, onChange, values = {}, error, disabled }) {
       return /* @__PURE__ */ jsxs24("div", {
         className: "relative",
         children: [
-          field.type === "money" &&
+          field2.type === "money" &&
             /* @__PURE__ */ jsx29("span", {
               className:
                 "pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-xs font-semibold text-ink-400",
@@ -11067,13 +12214,13 @@ function FieldInput({ field, value, onChange, values = {}, error, disabled }) {
             type: "number",
             step: "any",
             inputMode: "decimal",
-            className: `${cls} ${field.type === "money" ? "pl-7" : ""} ${field.type === "percent" ? "pr-8" : ""} ${field.compute ? "bg-ink-50 font-semibold" : ""}`,
+            className: `${cls} ${field2.type === "money" ? "pl-7" : ""} ${field2.type === "percent" ? "pr-8" : ""} ${field2.compute ? "bg-ink-50 font-semibold" : ""}`,
             value: value ?? "",
             disabled: ro,
-            placeholder: field.placeholder,
+            placeholder: field2.placeholder,
             onChange: (e) => onChange(e.target.value),
           }),
-          field.type === "percent" &&
+          field2.type === "percent" &&
             /* @__PURE__ */ jsx29("span", {
               className:
                 "pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-xs font-semibold text-ink-400",
@@ -11098,7 +12245,7 @@ function FieldInput({ field, value, onChange, values = {}, error, disabled }) {
         className: cls,
         value: value ?? "",
         disabled: ro,
-        placeholder: field.placeholder,
+        placeholder: field2.placeholder,
         onChange: (e) => onChange(e.target.value),
       });
     case "tel":
@@ -11108,7 +12255,7 @@ function FieldInput({ field, value, onChange, values = {}, error, disabled }) {
         className: cls,
         value: value ?? "",
         disabled: ro,
-        placeholder: field.placeholder,
+        placeholder: field2.placeholder,
         maxLength: 20,
         onChange: (e) => onChange(e.target.value),
       });
@@ -11120,7 +12267,7 @@ function FieldInput({ field, value, onChange, values = {}, error, disabled }) {
         className: cls,
         value: value ?? "",
         disabled: ro,
-        placeholder: field.placeholder,
+        placeholder: field2.placeholder,
         maxLength: 128,
         onChange: (e) => onChange(e.target.value),
       });
@@ -11131,7 +12278,7 @@ function FieldInput({ field, value, onChange, values = {}, error, disabled }) {
         className: cls,
         value: value ?? "",
         disabled: ro,
-        placeholder: field.placeholder,
+        placeholder: field2.placeholder,
         maxLength: 300,
         onChange: (e) => onChange(e.target.value),
       });
@@ -11184,7 +12331,10 @@ var init_SearchInput = __esm({
 });
 
 // src/Components/Shared/Pagination.jsx
-import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import {
+  FiChevronLeft as FiChevronLeft2,
+  FiChevronRight as FiChevronRight2,
+} from "react-icons/fi";
 import { jsx as jsx31, jsxs as jsxs26 } from "react/jsx-runtime";
 function Pagination({ page, pages, onPage, total, perPage }) {
   if (pages <= 1)
@@ -11219,7 +12369,7 @@ function Pagination({ page, pages, onPage, total, perPage }) {
             disabled: page === 1,
             onClick: () => onPage(page - 1),
             "aria-label": "Previous",
-            children: /* @__PURE__ */ jsx31(FiChevronLeft, {}),
+            children: /* @__PURE__ */ jsx31(FiChevronLeft2, {}),
           }),
           nums.map((n2, i) =>
             n2 === "\u2026"
@@ -11243,7 +12393,7 @@ function Pagination({ page, pages, onPage, total, perPage }) {
             disabled: page === pages,
             onClick: () => onPage(page + 1),
             "aria-label": "Next",
-            children: /* @__PURE__ */ jsx31(FiChevronRight, {}),
+            children: /* @__PURE__ */ jsx31(FiChevronRight2, {}),
           }),
         ],
       }),
@@ -11344,7 +12494,7 @@ var init_ConfirmDialog = __esm({
 import { useMemo as useMemo9, useState as useState14 } from "react";
 import {
   Link as Link10,
-  useNavigate as useNavigate7,
+  useNavigate as useNavigate8,
   useParams as useParams5,
 } from "react-router-dom";
 import {
@@ -11355,7 +12505,7 @@ import {
   FiPrinter as FiPrinter2,
   FiDownload,
   FiChevronUp,
-  FiChevronDown as FiChevronDown2,
+  FiChevronDown as FiChevronDown4,
 } from "react-icons/fi";
 import {
   Fragment as Fragment6,
@@ -11370,7 +12520,7 @@ function EntityList({
   title,
 }) {
   const params = useParams5();
-  const navigate = useNavigate7();
+  const navigate = useNavigate8();
   const { user } = useAuth();
   const { push } = useToast();
   const entity2 = getEntity(entityKey);
@@ -11728,7 +12878,7 @@ function EntityList({
                                               size: 12,
                                             })
                                           : /* @__PURE__ */ jsx34(
-                                              FiChevronDown2,
+                                              FiChevronDown4,
                                               { size: 12 },
                                             )),
                                     ],
@@ -11803,7 +12953,6 @@ function EntityList({
                                         className: "btn-icon",
                                         to: `/print/${entity2.slug}/${r.id}`,
                                         title: "Print",
-                                        target: "_blank",
                                         children: /* @__PURE__ */ jsx34(
                                           FiPrinter2,
                                           { size: 15 },
@@ -11857,7 +13006,8 @@ function EntityList({
           entity2.plural,
           " \xB7 ",
           rows.length,
-          " record(s) \xB7 filtered ",
+          " record(s) \xB7 filtered",
+          " ",
           fmtDate(/* @__PURE__ */ new Date().toISOString()),
         ],
       }),
@@ -11929,7 +13079,8 @@ function ChangeLog({ entityKey, recordId }) {
                 /* @__PURE__ */ jsx35("b", { children: l.userName }),
                 " ",
                 l.action,
-                " this record ",
+                " this record",
+                " ",
                 /* @__PURE__ */ jsxs30("span", {
                   className: "text-xs text-ink-400",
                   children: ["\xB7 ", fmtDateTime(l.at)],
@@ -12048,7 +13199,7 @@ var init_Tabs = __esm({
 import { useMemo as useMemo10, useState as useState16 } from "react";
 import {
   Link as Link11,
-  useNavigate as useNavigate8,
+  useNavigate as useNavigate9,
   useParams as useParams6,
 } from "react-router-dom";
 import {
@@ -12056,10 +13207,10 @@ import {
   FiPrinter as FiPrinter3,
   FiTrash2 as FiTrash23,
   FiCopy as FiCopy2,
-  FiArrowLeft as FiArrowLeft3,
+  FiArrowLeft as FiArrowLeft4,
   FiGitBranch,
   FiLink as FiLink2,
-  FiChevronDown as FiChevronDown3,
+  FiChevronDown as FiChevronDown5,
 } from "react-icons/fi";
 import {
   Fragment as Fragment7,
@@ -12068,7 +13219,7 @@ import {
 } from "react/jsx-runtime";
 function EntityDetail({ entityKey, basePath }) {
   const params = useParams6();
-  const navigate = useNavigate8();
+  const navigate = useNavigate9();
   const { user } = useAuth();
   const { push } = useToast();
   const company = useCompany();
@@ -12104,7 +13255,8 @@ function EntityDetail({ entityKey, basePath }) {
     return /* @__PURE__ */ jsxs32("div", {
       className: "card p-8 text-center text-sm text-ink-500",
       children: [
-        "This record no longer exists. ",
+        "This record no longer exists.",
+        " ",
         /* @__PURE__ */ jsx37("button", {
           className: "btn btn-outline btn-sm ml-2",
           onClick: () => navigate(base),
@@ -12186,7 +13338,7 @@ function EntityDetail({ entityKey, basePath }) {
             /* @__PURE__ */ jsxs32("button", {
               className: "btn btn-outline",
               onClick: () => navigate(base),
-              children: [/* @__PURE__ */ jsx37(FiArrowLeft3, {}), " List"],
+              children: [/* @__PURE__ */ jsx37(FiArrowLeft4, {}), " List"],
             }),
             entity2.hub &&
               /* @__PURE__ */ jsxs32(Link11, {
@@ -12214,7 +13366,7 @@ function EntityDetail({ entityKey, basePath }) {
                         children: [
                           /* @__PURE__ */ jsx37(FiPrinter3, {}),
                           " Print ",
-                          /* @__PURE__ */ jsx37(FiChevronDown3, {}),
+                          /* @__PURE__ */ jsx37(FiChevronDown5, {}),
                         ],
                       }),
                       menu &&
@@ -12225,7 +13377,6 @@ function EntityDetail({ entityKey, basePath }) {
                           children: [
                             /* @__PURE__ */ jsxs32(Link11, {
                               to: `/print/${entity2.slug}/${id}`,
-                              target: "_blank",
                               className:
                                 "block rounded-lg px-3 py-2 text-sm hover:bg-ink-50",
                               children: [entity2.label, " (standard)"],
@@ -12235,7 +13386,6 @@ function EntityDetail({ entityKey, basePath }) {
                                 Link11,
                                 {
                                   to: `/print/${entity2.slug}/${id}?variant=${v.key}`,
-                                  target: "_blank",
                                   className:
                                     "block rounded-lg px-3 py-2 text-sm hover:bg-ink-50",
                                   children: v.label,
@@ -12249,7 +13399,6 @@ function EntityDetail({ entityKey, basePath }) {
                   })
                 : /* @__PURE__ */ jsxs32(Link11, {
                     to: `/print/${entity2.slug}/${id}`,
-                    target: "_blank",
                     className: "btn btn-navy",
                     children: [/* @__PURE__ */ jsx37(FiPrinter3, {}), " Print"],
                   })),
@@ -12377,13 +13526,13 @@ var init_EntityDetail = __esm({
 // src/Components/Shared/StatCard.jsx
 import {
   useEffect as useEffect15,
-  useRef as useRef4,
+  useRef as useRef5,
   useState as useState17,
 } from "react";
 import { jsx as jsx38, jsxs as jsxs33 } from "react/jsx-runtime";
 function useCountUp(target2, ms = 800) {
   const [v, setV] = useState17(0);
-  const raf = useRef4();
+  const raf = useRef5();
   useEffect15(() => {
     const t0 = performance.now();
     const to = Number(target2) || 0;
@@ -13022,7 +14171,7 @@ var init_finance = __esm({
 // src/Pages/modules/Dashboards.jsx
 import { useMemo as useMemo11 } from "react";
 import { Link as Link12, useParams as useParams7 } from "react-router-dom";
-import { FiArrowRight } from "react-icons/fi";
+import { FiArrowRight as FiArrowRight2 } from "react-icons/fi";
 import { jsx as jsx40, jsxs as jsxs35 } from "react/jsx-runtime";
 function ModuleDashboard() {
   const { module } = useParams7();
@@ -13056,7 +14205,7 @@ function ModuleDashboard() {
         !["Shipped", "Closed", "Cancelled"].includes(o.status),
     )
     .sort((a, b) => a.shipmentDate.localeCompare(b.shipmentDate));
-  const buyerName = (id) => d.buyers.find((b) => b.id === id)?.name || "\u2014";
+  const buyerName = (id) => d.buyers.find((b) => b.id === id)?.name || " ";
   const orderRow = (o) => ({
     title: `${o.orderNo} \xB7 ${o.styleNo}`,
     sub: `${buyerName(o.buyerId)} \xB7 ship ${fmtDate(o.shipmentDate)}`,
@@ -13075,7 +14224,7 @@ function ModuleDashboard() {
         children: [
           /* @__PURE__ */ jsx40("h1", {
             className: "font-display text-xl font-extrabold",
-            children: `${mod.label} \u2014 ${module === "admin" ? "Executive overview" : "Dashboard"}`,
+            children: `${mod.label}   ${module === "admin" ? "Executive overview" : "Dashboard"}`,
           }),
           /* @__PURE__ */ jsx40("p", {
             className: "text-sm text-white/85",
@@ -13804,7 +14953,7 @@ function ModuleDashboard() {
                           }),
                         ],
                       }),
-                      /* @__PURE__ */ jsx40(FiArrowRight, {
+                      /* @__PURE__ */ jsx40(FiArrowRight2, {
                         className: "ml-auto text-ink-300",
                       }),
                     ],
@@ -13873,7 +15022,7 @@ var init_Dashboards = __esm({
     countBy = (rows, f) => {
       const m = {};
       rows.forEach((r) => {
-        const k = f(r) || "\u2014";
+        const k = f(r) || " ";
         m[k] = (m[k] || 0) + 1;
       });
       return Object.entries(m).map(([label2, value]) => ({
@@ -13884,7 +15033,7 @@ var init_Dashboards = __esm({
     sumBy = (rows, f, v) => {
       const m = {};
       rows.forEach((r) => {
-        const k = f(r) || "\u2014";
+        const k = f(r) || " ";
         m[k] = (m[k] || 0) + num(v(r));
       });
       return Object.entries(m).map(([label2, value]) => ({
@@ -13987,7 +15136,7 @@ var init_Dashboards = __esm({
         children: [
           label2,
           " ",
-          /* @__PURE__ */ jsx40(FiArrowRight, { size: 12 }),
+          /* @__PURE__ */ jsx40(FiArrowRight2, { size: 12 }),
         ],
       });
   },
@@ -14059,7 +15208,7 @@ function buildTrackerRows(d) {
         order: o,
         line: l,
         first: i === 0,
-        buyerName: buyers2[o.buyerId]?.name || "\u2014",
+        buyerName: buyers2[o.buyerId]?.name || " ",
         stage,
         comp,
         priceTicket: pt
@@ -14172,7 +15321,8 @@ import {
 function usePrintLandscape() {
   useEffect16(() => {
     const s = document.createElement("style");
-    s.textContent = "@media print{@page{size:A3 landscape;margin:8mm}}";
+    s.textContent =
+      "@media print{@page{size:A4 landscape;margin:10mm 8mm 12mm}}";
     document.head.appendChild(s);
     return () => s.remove();
   }, []);
@@ -14180,6 +15330,7 @@ function usePrintLandscape() {
 function OrderTracker() {
   usePrintLandscape();
   const { module } = useParams8();
+  const navigate = useNavigate();
   const { data: data2, loading } = useCollections(KEYS2);
   const [q, setQ] = useState18("");
   const [buyer, setBuyer] = useState18("");
@@ -14285,7 +15436,7 @@ function OrderTracker() {
     ]);
     exportXlsx("order-tracker", headers, out, "Tracker");
   };
-  const th =
+  const th2 =
     "border-b border-r border-navy-700 px-1.5 py-1 text-center text-[10px] font-bold uppercase tracking-wide text-white";
   const cell = "border-b border-r border-ink-100 px-1.5 py-1 text-[11px]";
   return /* @__PURE__ */ jsxs36("div", {
@@ -14439,8 +15590,13 @@ function OrderTracker() {
           }),
         ],
       }),
+      /* @__PURE__ */ jsx41(TrackerPrintTable, {
+        rows: view,
+        totals,
+        filters: `Printed ${fmtDate(/* @__PURE__ */ new Date().toISOString())} \xB7 ${view.length} order line(s)${buyer ? ` \xB7 Buyer: ${(data2.buyers || []).find((b) => b.id === buyer)?.name || ""}` : ""}${season ? ` \xB7 Season: ${season}` : ""}${status ? ` \xB7 Status: ${status}` : ""}${q ? ` \xB7 Search: \u201C${q}\u201D` : ""}`,
+      }),
       /* @__PURE__ */ jsx41("div", {
-        className: "card overflow-hidden",
+        className: "card no-print overflow-hidden",
         children: /* @__PURE__ */ jsx41("div", {
           className: "table-scroll max-h-[70vh]",
           children: /* @__PURE__ */ jsxs36("table", {
@@ -14453,12 +15609,12 @@ function OrderTracker() {
                     children: [
                       /* @__PURE__ */ jsx41("th", {
                         colSpan: 4,
-                        className: `${th} sticky left-0 z-20 bg-navy-900`,
+                        className: `${th2} sticky left-0 z-20 bg-navy-900`,
                         children: "Order",
                       }),
                       /* @__PURE__ */ jsx41("th", {
                         colSpan: 9,
-                        className: `${th} bg-navy-900`,
+                        className: `${th2} bg-navy-900`,
                         children: "Order details",
                       }),
                       SAMPLE_GROUPS.map((g, gi) =>
@@ -14466,7 +15622,7 @@ function OrderTracker() {
                           "th",
                           {
                             colSpan: g.stages.length * 3,
-                            className: `${th} ${GROUP_TONE[(gi + 1) % GROUP_TONE.length]}`,
+                            className: `${th2} ${GROUP_TONE[(gi + 1) % GROUP_TONE.length]}`,
                             children: g.title,
                           },
                           g.title,
@@ -14474,22 +15630,22 @@ function OrderTracker() {
                       ),
                       /* @__PURE__ */ jsx41("th", {
                         colSpan: 7,
-                        className: `${th} bg-brand-800`,
+                        className: `${th2} bg-brand-800`,
                         children: "Production milestones",
                       }),
                       /* @__PURE__ */ jsx41("th", {
                         colSpan: 5,
-                        className: `${th} bg-teal-800`,
+                        className: `${th2} bg-teal-800`,
                         children: "Shipment",
                       }),
                       /* @__PURE__ */ jsx41("th", {
                         colSpan: 3,
-                        className: `${th} bg-accent-800`,
+                        className: `${th2} bg-accent-800`,
                         children: "Price ticket / Special",
                       }),
                       /* @__PURE__ */ jsx41("th", {
                         colSpan: COMPLIANCE_COLS.length,
-                        className: `${th} bg-navy-800`,
+                        className: `${th2} bg-navy-800`,
                         children: "Compliance approvals",
                       }),
                     ],
@@ -14501,7 +15657,7 @@ function OrderTracker() {
                         /* @__PURE__ */ jsx41(
                           "th",
                           {
-                            className: `${th} sticky z-20 bg-navy-800`,
+                            className: `${th2} sticky z-20 bg-navy-800`,
                             style: { left: [0, 42, 130, 218][i] },
                             children: h,
                           },
@@ -14521,7 +15677,7 @@ function OrderTracker() {
                       ].map((h) =>
                         /* @__PURE__ */ jsx41(
                           "th",
-                          { className: `${th} bg-navy-800`, children: h },
+                          { className: `${th2} bg-navy-800`, children: h },
                           h,
                         ),
                       ),
@@ -14531,7 +15687,7 @@ function OrderTracker() {
                             "th",
                             {
                               colSpan: 3,
-                              className: `${th} bg-navy-700`,
+                              className: `${th2} bg-navy-700`,
                               children: s,
                             },
                             s,
@@ -14549,7 +15705,7 @@ function OrderTracker() {
                       ].map((h) =>
                         /* @__PURE__ */ jsx41(
                           "th",
-                          { className: `${th} bg-navy-800`, children: h },
+                          { className: `${th2} bg-navy-800`, children: h },
                           h,
                         ),
                       ),
@@ -14557,7 +15713,7 @@ function OrderTracker() {
                         (h) =>
                           /* @__PURE__ */ jsx41(
                             "th",
-                            { className: `${th} bg-navy-800`, children: h },
+                            { className: `${th2} bg-navy-800`, children: h },
                             h,
                           ),
                       ),
@@ -14568,14 +15724,14 @@ function OrderTracker() {
                       ].map((h) =>
                         /* @__PURE__ */ jsx41(
                           "th",
-                          { className: `${th} bg-navy-800`, children: h },
+                          { className: `${th2} bg-navy-800`, children: h },
                           h,
                         ),
                       ),
                       COMPLIANCE_COLS.map((h) =>
                         /* @__PURE__ */ jsx41(
                           "th",
-                          { className: `${th} bg-navy-800`, children: h },
+                          { className: `${th2} bg-navy-800`, children: h },
                           h,
                         ),
                       ),
@@ -14586,7 +15742,7 @@ function OrderTracker() {
                     children: [
                       /* @__PURE__ */ jsx41("th", {
                         colSpan: 13,
-                        className: th,
+                        className: th2,
                       }),
                       SAMPLE_GROUPS.flatMap((g) =>
                         g.stages.flatMap(([st]) =>
@@ -14594,7 +15750,7 @@ function OrderTracker() {
                             /* @__PURE__ */ jsx41(
                               "th",
                               {
-                                className: `${th} bg-navy-700 font-semibold normal-case`,
+                                className: `${th2} bg-navy-700 font-semibold normal-case`,
                                 children: x,
                               },
                               st + x,
@@ -14604,7 +15760,7 @@ function OrderTracker() {
                       ),
                       /* @__PURE__ */ jsx41("th", {
                         colSpan: 7 + 5 + 3 + COMPLIANCE_COLS.length,
-                        className: th,
+                        className: th2,
                       }),
                     ],
                   }),
@@ -14625,7 +15781,12 @@ function OrderTracker() {
                     /* @__PURE__ */ jsxs36(
                       "tr",
                       {
-                        className: "row-hover animate-fade-in",
+                        className: "row-hover animate-fade-in cursor-pointer",
+                        title: "Open this order",
+                        onClick: () =>
+                          navigate(
+                            `/app/${module}/order-tracker/${r.order.id}`,
+                          ),
                         children: [
                           /* @__PURE__ */ jsx41("td", {
                             className: `${cell} sticky left-0 z-[5] w-[42px] bg-white text-center`,
@@ -14634,9 +15795,8 @@ function OrderTracker() {
                           /* @__PURE__ */ jsx41("td", {
                             className: `${cell} sticky z-[5] w-[88px] bg-white font-semibold`,
                             style: { left: 42 },
-                            children: /* @__PURE__ */ jsx41(Link13, {
+                            children: /* @__PURE__ */ jsx41("span", {
                               className: "text-brand-700 hover:underline",
-                              to: `/go/orders/${r.order.id}`,
                               children: r.order.poNo || r.order.orderNo,
                             }),
                           }),
@@ -14789,8 +15949,12 @@ function OrderTracker() {
         }),
       }),
       /* @__PURE__ */ jsxs36("p", {
-        className: "mt-3 flex flex-wrap gap-3 text-xs text-ink-500",
+        className:
+          "no-print mt-3 flex flex-wrap items-center gap-3 text-xs text-ink-500",
         children: [
+          /* @__PURE__ */ jsx41("b", {
+            children: "Click any row to open that order.",
+          }),
           /* @__PURE__ */ jsx41("span", {
             className: "pill bg-brand-100 text-brand-800",
             children: "Apvd",
@@ -14868,7 +16032,7 @@ var init_OrderTracker = __esm({
 import { useMemo as useMemo13, useState as useState19 } from "react";
 import {
   Link as Link14,
-  useNavigate as useNavigate9,
+  useNavigate as useNavigate10,
   useParams as useParams9,
 } from "react-router-dom";
 import { FiFolder, FiPlus as FiPlus5 } from "react-icons/fi";
@@ -14876,7 +16040,7 @@ import { jsx as jsx42, jsxs as jsxs37 } from "react/jsx-runtime";
 function OrderCentre() {
   const { module } = useParams9();
   const { user } = useAuth();
-  const navigate = useNavigate9();
+  const navigate = useNavigate10();
   const keys = useMemo13(
     () => [
       "orders",
@@ -14932,7 +16096,7 @@ function OrderCentre() {
           .toLowerCase()
           .includes(q.toLowerCase())),
   );
-  const th = "th whitespace-nowrap";
+  const th2 = "th whitespace-nowrap";
   return /* @__PURE__ */ jsxs37("div", {
     className: "page-enter",
     children: [
@@ -15049,7 +16213,8 @@ function OrderCentre() {
               }),
               /* @__PURE__ */ jsxs37("span", {
                 children: [
-                  "Qty ",
+                  "Qty",
+                  " ",
                   /* @__PURE__ */ jsx42("b", {
                     children: fmtNum(
                       view.reduce((s, r) => s + (Number(r.o.totalQty) || 0), 0),
@@ -15059,7 +16224,8 @@ function OrderCentre() {
               }),
               /* @__PURE__ */ jsxs37("span", {
                 children: [
-                  "Value ",
+                  "Value",
+                  " ",
                   /* @__PURE__ */ jsx42("b", {
                     children: fmtMoney(
                       view.reduce(
@@ -15092,50 +16258,50 @@ function OrderCentre() {
                       children: /* @__PURE__ */ jsxs37("tr", {
                         children: [
                           /* @__PURE__ */ jsx42("th", {
-                            className: th,
+                            className: th2,
                             children: "Item",
                           }),
                           /* @__PURE__ */ jsx42("th", {
-                            className: th,
+                            className: th2,
                             children: "Order No.",
                           }),
                           /* @__PURE__ */ jsx42("th", {
-                            className: th,
+                            className: th2,
                             children: "Buyer PO",
                           }),
                           /* @__PURE__ */ jsx42("th", {
-                            className: th,
+                            className: th2,
                             children: "Buyer",
                           }),
                           /* @__PURE__ */ jsx42("th", {
-                            className: th,
+                            className: th2,
                             children: "Style",
                           }),
                           /* @__PURE__ */ jsx42("th", {
-                            className: `${th} text-right`,
+                            className: `${th2} text-right`,
                             children: "Qty",
                           }),
                           /* @__PURE__ */ jsx42("th", {
-                            className: `${th} text-right`,
+                            className: `${th2} text-right`,
                             children: "Value",
                           }),
                           /* @__PURE__ */ jsx42("th", {
-                            className: th,
+                            className: th2,
                             children: "Ship date",
                           }),
                           /* @__PURE__ */ jsx42("th", {
-                            className: th,
+                            className: th2,
                             children: "Status",
                           }),
                           /* @__PURE__ */ jsx42("th", {
-                            className: `${th} text-right`,
+                            className: `${th2} text-right`,
                             children: "Documents",
                           }),
                           /* @__PURE__ */ jsx42("th", {
-                            className: `${th} text-right`,
+                            className: `${th2} text-right`,
                             children: "Empty fields",
                           }),
-                          /* @__PURE__ */ jsx42("th", { className: th }),
+                          /* @__PURE__ */ jsx42("th", { className: th2 }),
                         ],
                       }),
                     }),
@@ -15247,29 +16413,589 @@ var init_OrderCentre = __esm({
   },
 });
 
-// src/Pages/modules/OrderDocuments.jsx
+// src/Pages/modules/lib/TrackerPrintTable.jsx
+import { jsx as jsx43, jsxs as jsxs38 } from "react/jsx-runtime";
+var MILESTONES, STAGES;
+var init_TrackerPrintTable = __esm({
+  "src/Pages/modules/lib/TrackerPrintTable.jsx"() {
+    init_define_import_meta_env();
+    init_format();
+    init_tracker();
+    MILESTONES = [
+      ["yarnInhouseDate", "Yarn in-house"],
+      ["knittingStart", "Knitting start"],
+      ["linkingStart", "Linking start"],
+      ["finishingStart", "Finishing start"],
+      ["finalInspectionDate", "Final inspection"],
+      ["exFactoryDate", "Ex-factory"],
+    ];
+    STAGES = SAMPLE_GROUPS.flatMap((g) => g.stages);
+  },
+});
+
+// src/Pages/modules/OrderTrackerDetail.jsx
+import { useMemo as useMemo14 } from "react";
 import {
-  Fragment as Fragment9,
-  useEffect as useEffect17,
-  useMemo as useMemo14,
-  useState as useState20,
-} from "react";
-import { Link as Link15, useParams as useParams10 } from "react-router-dom";
+  Link as Link15,
+  useNavigate as useNavigate11,
+  useParams as useParams10,
+} from "react-router-dom";
 import {
-  FiArrowLeft as FiArrowLeft4,
   FiEdit2 as FiEdit23,
-  FiEye as FiEye3,
-  FiPaperclip as FiPaperclip3,
-  FiPlus as FiPlus6,
+  FiFolder as FiFolder2,
   FiPrinter as FiPrinter5,
 } from "react-icons/fi";
 import {
+  Fragment as Fragment9,
+  jsx as jsx44,
+  jsxs as jsxs39,
+} from "react/jsx-runtime";
+function OrderTrackerDetail() {
+  const { id, module } = useParams10();
+  const { data: data2, loading } = useCollections(KEYS3);
+  const rows = useMemo14(
+    () =>
+      loading ? [] : buildTrackerRows(data2).filter((r) => r.order.id === id),
+    [data2, loading, id],
+  );
+  if (loading) return /* @__PURE__ */ jsx44(Loader, {});
+  if (!rows.length)
+    return /* @__PURE__ */ jsx44("p", {
+      className: "card p-8 text-center text-sm text-ink-500",
+      children: "This order is not in the tracker (it may have been deleted).",
+    });
+  const first = rows[0];
+  const o = first.order;
+  const ships = (data2.shipments || []).filter((s) => s.orderId === id);
+  const qty = rows.reduce((s, r) => s + (Number(r.line.qty) || 0), 0);
+  const val = rows.reduce((s, r) => s + (Number(r.line.total) || 0), 0);
+  const shipped = rows.reduce((s, r) => s + r.shippedQty, 0);
+  const facts = [
+    ["Order No.", o.orderNo],
+    ["Buyer PO", o.poNo],
+    ["Customer", first.buyerName],
+    ["Style", o.styleNo],
+    ["Season", `${o.season || ""} ${o.year || ""}`.trim()],
+    ["Item", o.itemDescription],
+    ["Weight", o.ogWeight],
+    ["Shipment date", fmtDate(o.shipmentDate)],
+    ["Ex-factory date", fmtDate(o.factoryExDate)],
+    ["Total quantity", fmtNum(qty)],
+    ["Total value", fmtMoney(val, o.currency)],
+    ["Shipped so far", fmtNum(shipped)],
+  ];
+  return /* @__PURE__ */ jsxs39("div", {
+    className: "page-enter",
+    children: [
+      /* @__PURE__ */ jsx44(PageHeader, {
+        icon: "FiGrid",
+        title: `Order ${o.orderNo} \u2014 tracker details`,
+        subtitle: `${first.buyerName} \xB7 PO ${show(o.poNo)}`,
+        actions: /* @__PURE__ */ jsxs39(Fragment9, {
+          children: [
+            /* @__PURE__ */ jsxs39(Link15, {
+              to: `/app/${module}/order-centre/${id}`,
+              className: "btn btn-outline",
+              children: [
+                /* @__PURE__ */ jsx44(FiFolder2, {}),
+                " All documents",
+              ],
+            }),
+            /* @__PURE__ */ jsxs39(Link15, {
+              to: `/app/${module}/orders/${id}`,
+              className: "btn btn-outline",
+              children: [/* @__PURE__ */ jsx44(FiEdit23, {}), " Order sheet"],
+            }),
+            /* @__PURE__ */ jsxs39("button", {
+              className: "btn btn-navy",
+              onClick: () => window.print(),
+              children: [
+                /* @__PURE__ */ jsx44(FiPrinter5, {}),
+                " Print this order",
+              ],
+            }),
+          ],
+        }),
+      }),
+      /* @__PURE__ */ jsxs39("div", {
+        className: "print-only mb-2 text-[11px]",
+        children: [
+          /* @__PURE__ */ jsxs39("b", { children: ["Order ", o.orderNo] }),
+          " \xB7 ",
+          first.buyerName,
+          " \xB7 PO ",
+          show(o.poNo),
+        ],
+      }),
+      /* @__PURE__ */ jsxs39(Section, {
+        title: "Order summary",
+        children: [
+          /* @__PURE__ */ jsxs39("div", {
+            className: "flex flex-wrap items-start gap-5",
+            children: [
+              /* @__PURE__ */ jsx44(OrderThumb, {
+                order: o,
+                className: "h-32 w-32 rounded-xl",
+              }),
+              /* @__PURE__ */ jsxs39("dl", {
+                className:
+                  "grid flex-1 grid-cols-2 gap-x-6 gap-y-2 text-sm md:grid-cols-4",
+                children: [
+                  facts.map(([k, v]) =>
+                    /* @__PURE__ */ jsxs39(
+                      "div",
+                      {
+                        children: [
+                          /* @__PURE__ */ jsx44("dt", {
+                            className: "label !mb-0",
+                            children: k,
+                          }),
+                          /* @__PURE__ */ jsx44("dd", {
+                            className: "font-semibold text-ink-900",
+                            children: show(v),
+                          }),
+                        ],
+                      },
+                      k,
+                    ),
+                  ),
+                  /* @__PURE__ */ jsxs39("div", {
+                    children: [
+                      /* @__PURE__ */ jsx44("dt", {
+                        className: "label !mb-0",
+                        children: "Status",
+                      }),
+                      /* @__PURE__ */ jsx44("dd", {
+                        children: /* @__PURE__ */ jsx44(Badge, {
+                          value: o.status,
+                        }),
+                      }),
+                    ],
+                  }),
+                ],
+              }),
+            ],
+          }),
+          /* @__PURE__ */ jsxs39("p", {
+            className: "mt-3 text-sm",
+            children: [
+              /* @__PURE__ */ jsx44("b", { children: "Special instruction: " }),
+              show(o.specialInstruction),
+            ],
+          }),
+        ],
+      }),
+      /* @__PURE__ */ jsx44(Section, {
+        title: "Order lines",
+        children: /* @__PURE__ */ jsx44("div", {
+          className: "table-scroll",
+          children: /* @__PURE__ */ jsxs39("table", {
+            className: "w-full border-collapse",
+            children: [
+              /* @__PURE__ */ jsx44("thead", {
+                children: /* @__PURE__ */ jsx44("tr", {
+                  children: [
+                    "Style",
+                    "Colour",
+                    "Item",
+                    "Qty",
+                    "Unit price",
+                    "Value",
+                    "Ship date",
+                    "Shipped",
+                    "Short",
+                    "Excess",
+                  ].map((h) =>
+                    /* @__PURE__ */ jsx44(
+                      "th",
+                      { className: th, children: h },
+                      h,
+                    ),
+                  ),
+                }),
+              }),
+              /* @__PURE__ */ jsxs39("tbody", {
+                children: [
+                  rows.map((r) =>
+                    /* @__PURE__ */ jsxs39(
+                      "tr",
+                      {
+                        style: { breakInside: "avoid" },
+                        children: [
+                          /* @__PURE__ */ jsx44("td", {
+                            className: td,
+                            children: show(r.line.style),
+                          }),
+                          /* @__PURE__ */ jsx44("td", {
+                            className: td,
+                            children: show(r.line.color),
+                          }),
+                          /* @__PURE__ */ jsx44("td", {
+                            className: td,
+                            children: show(r.line.item || o.itemDescription),
+                          }),
+                          /* @__PURE__ */ jsx44("td", {
+                            className: `${td} text-right`,
+                            children: fmtNum(r.line.qty),
+                          }),
+                          /* @__PURE__ */ jsx44("td", {
+                            className: `${td} text-right`,
+                            children: fmtMoney(r.line.unitPrice),
+                          }),
+                          /* @__PURE__ */ jsx44("td", {
+                            className: `${td} text-right`,
+                            children: fmtMoney(r.line.total),
+                          }),
+                          /* @__PURE__ */ jsx44("td", {
+                            className: td,
+                            children: show(
+                              fmtDate(r.line.shipDate || o.shipmentDate),
+                            ),
+                          }),
+                          /* @__PURE__ */ jsx44("td", {
+                            className: `${td} text-right`,
+                            children: fmtNum(r.shippedQty),
+                          }),
+                          /* @__PURE__ */ jsx44("td", {
+                            className: `${td} text-right`,
+                            children: r.shippedQty
+                              ? fmtNum(r.shortQty)
+                              : "\u2014",
+                          }),
+                          /* @__PURE__ */ jsx44("td", {
+                            className: `${td} text-right`,
+                            children: r.shippedQty
+                              ? fmtNum(r.excessQty)
+                              : "\u2014",
+                          }),
+                        ],
+                      },
+                      r.key,
+                    ),
+                  ),
+                  /* @__PURE__ */ jsxs39("tr", {
+                    children: [
+                      /* @__PURE__ */ jsx44("td", {
+                        colSpan: 3,
+                        className: `${td} bg-ink-100 text-right font-bold`,
+                        children: "Total",
+                      }),
+                      /* @__PURE__ */ jsx44("td", {
+                        className: `${td} bg-ink-100 text-right font-bold`,
+                        children: fmtNum(qty),
+                      }),
+                      /* @__PURE__ */ jsx44("td", {
+                        className: `${td} bg-ink-100`,
+                      }),
+                      /* @__PURE__ */ jsx44("td", {
+                        className: `${td} bg-ink-100 text-right font-bold`,
+                        children: fmtMoney(val),
+                      }),
+                      /* @__PURE__ */ jsx44("td", {
+                        className: `${td} bg-ink-100`,
+                      }),
+                      /* @__PURE__ */ jsx44("td", {
+                        className: `${td} bg-ink-100 text-right font-bold`,
+                        children: fmtNum(shipped),
+                      }),
+                      /* @__PURE__ */ jsx44("td", {
+                        colSpan: 2,
+                        className: `${td} bg-ink-100`,
+                      }),
+                    ],
+                  }),
+                ],
+              }),
+            ],
+          }),
+        }),
+      }),
+      /* @__PURE__ */ jsx44(Section, {
+        title: "Samples and approvals",
+        children: /* @__PURE__ */ jsx44("div", {
+          className: "table-scroll",
+          children: /* @__PURE__ */ jsxs39("table", {
+            className: "w-full border-collapse",
+            children: [
+              /* @__PURE__ */ jsx44("thead", {
+                children: /* @__PURE__ */ jsx44("tr", {
+                  children: [
+                    "Group",
+                    "Stage",
+                    "Sent",
+                    "Received by buyer",
+                    "Comment / status",
+                  ].map((h) =>
+                    /* @__PURE__ */ jsx44(
+                      "th",
+                      { className: th, children: h },
+                      h,
+                    ),
+                  ),
+                }),
+              }),
+              /* @__PURE__ */ jsx44("tbody", {
+                children: SAMPLE_GROUPS.flatMap((g) =>
+                  g.stages.map(([k, label2]) => {
+                    const s = first.stage[k];
+                    return /* @__PURE__ */ jsxs39(
+                      "tr",
+                      {
+                        style: { breakInside: "avoid" },
+                        children: [
+                          /* @__PURE__ */ jsx44("td", {
+                            className: td,
+                            children: g.title,
+                          }),
+                          /* @__PURE__ */ jsx44("td", {
+                            className: `${td} font-semibold`,
+                            children: label2,
+                          }),
+                          /* @__PURE__ */ jsx44("td", {
+                            className: td,
+                            children: s?.send ? fmtDate(s.send) : "Not sent",
+                          }),
+                          /* @__PURE__ */ jsx44("td", {
+                            className: td,
+                            children: s?.rcv ? fmtDate(s.rcv) : "Not received",
+                          }),
+                          /* @__PURE__ */ jsx44("td", {
+                            className: `${td} font-semibold ${stageClass(s?.comment)}`,
+                            children: s?.comment || "No record",
+                          }),
+                        ],
+                      },
+                      k,
+                    );
+                  }),
+                ),
+              }),
+            ],
+          }),
+        }),
+      }),
+      /* @__PURE__ */ jsxs39("div", {
+        className: "grid gap-5 lg:grid-cols-2",
+        children: [
+          /* @__PURE__ */ jsx44(Section, {
+            title: "Production milestones",
+            children: /* @__PURE__ */ jsx44("table", {
+              className: "w-full border-collapse",
+              children: /* @__PURE__ */ jsx44("tbody", {
+                children: MILESTONES.map(([k, label2]) =>
+                  /* @__PURE__ */ jsxs39(
+                    "tr",
+                    {
+                      style: { breakInside: "avoid" },
+                      children: [
+                        /* @__PURE__ */ jsx44("td", {
+                          className: `${td} w-1/2 bg-ink-50 font-semibold`,
+                          children: label2,
+                        }),
+                        /* @__PURE__ */ jsx44("td", {
+                          className: td,
+                          children: first.plan[k]
+                            ? fmtDate(first.plan[k])
+                            : "Not planned",
+                        }),
+                      ],
+                    },
+                    k,
+                  ),
+                ),
+              }),
+            }),
+          }),
+          /* @__PURE__ */ jsx44(Section, {
+            title: "Compliance approvals",
+            children: /* @__PURE__ */ jsx44("table", {
+              className: "w-full border-collapse",
+              children: /* @__PURE__ */ jsxs39("tbody", {
+                children: [
+                  COMPLIANCE_COLS.map((c) =>
+                    /* @__PURE__ */ jsxs39(
+                      "tr",
+                      {
+                        style: { breakInside: "avoid" },
+                        children: [
+                          /* @__PURE__ */ jsx44("td", {
+                            className: `${td} w-1/2 bg-ink-50 font-semibold`,
+                            children: c,
+                          }),
+                          /* @__PURE__ */ jsx44("td", {
+                            className: `${td} font-semibold ${stageClass(first.comp[c]?.status)}`,
+                            children: first.comp[c]
+                              ? `${first.comp[c].status}${first.comp[c].date ? ` \xB7 ${fmtDate(first.comp[c].date)}` : ""}`
+                              : "No record",
+                          }),
+                        ],
+                      },
+                      c,
+                    ),
+                  ),
+                  /* @__PURE__ */ jsxs39("tr", {
+                    children: [
+                      /* @__PURE__ */ jsx44("td", {
+                        className: `${td} bg-ink-50 font-semibold`,
+                        children: "Price ticket",
+                      }),
+                      /* @__PURE__ */ jsx44("td", {
+                        className: td,
+                        children: first.priceTicket
+                          ? `Sent ${first.priceTicket.sent ? fmtDate(first.priceTicket.sent) : "\u2014"} \xB7 Received ${first.priceTicket.rcv ? fmtDate(first.priceTicket.rcv) : "\u2014"}`
+                          : "No record",
+                      }),
+                    ],
+                  }),
+                ],
+              }),
+            }),
+          }),
+        ],
+      }),
+      /* @__PURE__ */ jsx44(Section, {
+        title: "Shipments",
+        children:
+          ships.length === 0
+            ? /* @__PURE__ */ jsx44("p", {
+                className: "text-sm text-ink-500",
+                children: "No shipment has been recorded for this order yet.",
+              })
+            : /* @__PURE__ */ jsx44("div", {
+                className: "table-scroll",
+                children: /* @__PURE__ */ jsxs39("table", {
+                  className: "w-full border-collapse",
+                  children: [
+                    /* @__PURE__ */ jsx44("thead", {
+                      children: /* @__PURE__ */ jsx44("tr", {
+                        children: [
+                          "Shipment",
+                          "Invoice",
+                          "Ex-factory",
+                          "ETD",
+                          "ETA",
+                          "Shipped qty",
+                          "Status",
+                        ].map((h) =>
+                          /* @__PURE__ */ jsx44(
+                            "th",
+                            { className: th, children: h },
+                            h,
+                          ),
+                        ),
+                      }),
+                    }),
+                    /* @__PURE__ */ jsx44("tbody", {
+                      children: ships.map((s) =>
+                        /* @__PURE__ */ jsxs39(
+                          "tr",
+                          {
+                            style: { breakInside: "avoid" },
+                            children: [
+                              /* @__PURE__ */ jsx44("td", {
+                                className: td,
+                                children: show(s.shipNo),
+                              }),
+                              /* @__PURE__ */ jsx44("td", {
+                                className: td,
+                                children: show(s.invoiceNo),
+                              }),
+                              /* @__PURE__ */ jsx44("td", {
+                                className: td,
+                                children: show(fmtDate(s.exFactoryDate)),
+                              }),
+                              /* @__PURE__ */ jsx44("td", {
+                                className: td,
+                                children: show(fmtDate(s.etd)),
+                              }),
+                              /* @__PURE__ */ jsx44("td", {
+                                className: td,
+                                children: show(fmtDate(s.eta)),
+                              }),
+                              /* @__PURE__ */ jsx44("td", {
+                                className: `${td} text-right`,
+                                children: fmtNum(s.shippedQty),
+                              }),
+                              /* @__PURE__ */ jsx44("td", {
+                                className: td,
+                                children: show(s.status),
+                              }),
+                            ],
+                          },
+                          s.id,
+                        ),
+                      ),
+                    }),
+                  ],
+                }),
+              }),
+      }),
+    ],
+  });
+}
+var KEYS3, show, th, td, Section;
+var init_OrderTrackerDetail = __esm({
+  "src/Pages/modules/OrderTrackerDetail.jsx"() {
+    init_define_import_meta_env();
+    init_useCollection();
+    init_format();
+    init_Photo();
+    init_Badge();
+    init_Loader();
+    init_PageHeader();
+    init_tracker();
+    init_TrackerPrintTable();
+    init_TrackerPrintTable();
+    KEYS3 = [
+      "orders",
+      "buyers",
+      "samples",
+      "compliance",
+      "productionPlans",
+      "shipments",
+    ];
+    show = (v) => (v === "" || v === null || v === void 0 ? "\u2014" : v);
+    th =
+      "border border-ink-300 bg-brand-50 px-2 py-1.5 text-left text-[11px] font-bold text-ink-800";
+    td = "border border-ink-200 px-2 py-1.5 text-[12px]";
+    Section = ({ title, children }) =>
+      /* @__PURE__ */ jsxs39("section", {
+        className: "card mb-5 break-inside-avoid p-4",
+        children: [
+          /* @__PURE__ */ jsx44("h3", {
+            className:
+              "mb-3 border-b-2 border-brand-600 pb-1 font-display text-sm font-extrabold uppercase tracking-wide text-brand-800",
+            children: title,
+          }),
+          children,
+        ],
+      });
+  },
+});
+
+// src/Pages/modules/OrderDocuments.jsx
+import {
   Fragment as Fragment10,
-  jsx as jsx43,
-  jsxs as jsxs38,
+  useEffect as useEffect17,
+  useMemo as useMemo15,
+  useState as useState20,
+} from "react";
+import { Link as Link16, useParams as useParams11 } from "react-router-dom";
+import {
+  FiArrowLeft as FiArrowLeft5,
+  FiEdit2 as FiEdit24,
+  FiEye as FiEye3,
+  FiPaperclip as FiPaperclip3,
+  FiPlus as FiPlus6,
+  FiPrinter as FiPrinter6,
+} from "react-icons/fi";
+import {
+  Fragment as Fragment11,
+  jsx as jsx45,
+  jsxs as jsxs40,
 } from "react/jsx-runtime";
 function OrderDocuments() {
-  const { id, module } = useParams10();
+  const { id, module } = useParams11();
   const { user } = useAuth();
   const { byId, loading } = useCollection("orders");
   const { byId: buyers2 } = useCollection("buyers");
@@ -15292,11 +17018,11 @@ function OrderDocuments() {
   }, [id]);
   const order = byId[id];
   const orderEntity = getEntity("orders");
-  const groups = useMemo14(() => {
-    const used = new Set(STAGES.flatMap((s) => s.keys));
+  const groups = useMemo15(() => {
+    const used = new Set(STAGES2.flatMap((s) => s.keys));
     const rest = ORDER_LINKED.map((e) => e.key).filter((k) => !used.has(k));
     return [
-      ...STAGES,
+      ...STAGES2,
       ...(rest.length ? [{ title: "Other documents", keys: rest }] : []),
     ].map((s) => ({
       title: s.title,
@@ -15314,7 +17040,7 @@ function OrderDocuments() {
     }));
   }, [linked, user.role]);
   const all = groups.flatMap((g) => g.docs);
-  const attachments = useMemo14(
+  const attachments = useMemo15(
     () =>
       all.flatMap(({ e, rec }) =>
         allFields(e)
@@ -15325,9 +17051,9 @@ function OrderDocuments() {
       ),
     [all],
   );
-  if (loading) return /* @__PURE__ */ jsx43(Loader, {});
+  if (loading) return /* @__PURE__ */ jsx45(Loader, {});
   if (!order)
-    return /* @__PURE__ */ jsx43("p", {
+    return /* @__PURE__ */ jsx45("p", {
       className: "card p-8 text-center text-sm text-ink-500",
       children: "This order no longer exists.",
     });
@@ -15335,50 +17061,49 @@ function OrderDocuments() {
   const gapCount =
     orderGaps.length +
     all.reduce((n2, { e, rec }) => n2 + missingFields(e, rec).length, 0);
-  const th = "th whitespace-nowrap";
-  return /* @__PURE__ */ jsxs38("div", {
+  const th2 = "th whitespace-nowrap";
+  return /* @__PURE__ */ jsxs40("div", {
     className: "page-enter",
     children: [
-      /* @__PURE__ */ jsx43(PageHeader, {
+      /* @__PURE__ */ jsx45(PageHeader, {
         icon: "FiFolder",
-        title: `Order ${order.orderNo} \u2014 documents`,
+        title: `Order ${order.orderNo}   documents`,
         subtitle: `${refLabel("orders", order)} \xB7 ${buyers2[order.buyerId]?.name || ""}`,
-        actions: /* @__PURE__ */ jsxs38(Fragment10, {
+        actions: /* @__PURE__ */ jsxs40(Fragment11, {
           children: [
-            /* @__PURE__ */ jsxs38(Link15, {
+            /* @__PURE__ */ jsxs40(Link16, {
               to: `/app/${module}/order-centre`,
               className: "btn btn-outline",
               children: [
-                /* @__PURE__ */ jsx43(FiArrowLeft4, {}),
+                /* @__PURE__ */ jsx45(FiArrowLeft5, {}),
                 " All orders",
               ],
             }),
-            /* @__PURE__ */ jsxs38(Link15, {
+            /* @__PURE__ */ jsxs40(Link16, {
               to: `/app/${module}/orders/${id}`,
               className: "btn btn-outline",
-              children: [/* @__PURE__ */ jsx43(FiEye3, {}), " Order sheet"],
+              children: [/* @__PURE__ */ jsx45(FiEye3, {}), " Order sheet"],
             }),
             can(user.role, "orders", "print") &&
-              /* @__PURE__ */ jsxs38(Link15, {
+              /* @__PURE__ */ jsxs40(Link16, {
                 to: `/print-order/${id}`,
-                target: "_blank",
                 className: "btn btn-navy",
                 children: [
-                  /* @__PURE__ */ jsx43(FiPrinter5, {}),
+                  /* @__PURE__ */ jsx45(FiPrinter6, {}),
                   " Print all documents",
                 ],
               }),
           ],
         }),
       }),
-      /* @__PURE__ */ jsxs38("div", {
+      /* @__PURE__ */ jsxs40("div", {
         className: "card mb-5 flex flex-wrap items-start gap-5 p-4",
         children: [
-          /* @__PURE__ */ jsx43(OrderThumb, {
+          /* @__PURE__ */ jsx45(OrderThumb, {
             order,
             className: "h-28 w-28 rounded-xl",
           }),
-          /* @__PURE__ */ jsx43("dl", {
+          /* @__PURE__ */ jsx45("dl", {
             className:
               "grid flex-1 grid-cols-2 gap-x-6 gap-y-2 text-sm sm:grid-cols-4",
             children: [
@@ -15387,22 +17112,22 @@ function OrderDocuments() {
               ["Season", `${order.season || ""} ${order.year || ""}`.trim()],
               [
                 "Status",
-                /* @__PURE__ */ jsx43(Badge, { value: order.status }, "s"),
+                /* @__PURE__ */ jsx45(Badge, { value: order.status }, "s"),
               ],
               ["Quantity", fmtNum(order.totalQty)],
               ["Value", fmtMoney(order.totalValue, order.currency)],
               ["Ship date", fmtDate(order.shipmentDate)],
               ["Ex-factory", fmtDate(order.factoryExDate)],
             ].map(([k, v]) =>
-              /* @__PURE__ */ jsxs38(
+              /* @__PURE__ */ jsxs40(
                 "div",
                 {
                   children: [
-                    /* @__PURE__ */ jsx43("dt", {
+                    /* @__PURE__ */ jsx45("dt", {
                       className: "label !mb-0",
                       children: k,
                     }),
-                    /* @__PURE__ */ jsx43("dd", {
+                    /* @__PURE__ */ jsx45("dd", {
                       className: "font-semibold text-ink-900",
                       children: v || "Not provided",
                     }),
@@ -15412,24 +17137,24 @@ function OrderDocuments() {
               ),
             ),
           }),
-          /* @__PURE__ */ jsx43("div", {
+          /* @__PURE__ */ jsx45("div", {
             className: "grid grid-cols-3 gap-3 text-center",
             children: [
               ["Documents", all.length + 1],
               ["Attachments", attachments.length],
               ["Empty fields", gapCount],
             ].map(([k, v]) =>
-              /* @__PURE__ */ jsxs38(
+              /* @__PURE__ */ jsxs40(
                 "div",
                 {
                   className: "rounded-xl bg-ink-50 px-4 py-3",
                   children: [
-                    /* @__PURE__ */ jsx43("p", {
+                    /* @__PURE__ */ jsx45("p", {
                       className:
                         "font-display text-2xl font-extrabold text-ink-900",
                       children: v,
                     }),
-                    /* @__PURE__ */ jsx43("p", {
+                    /* @__PURE__ */ jsx45("p", {
                       className: "text-[11px] text-ink-500",
                       children: k,
                     }),
@@ -15441,44 +17166,44 @@ function OrderDocuments() {
           }),
         ],
       }),
-      /* @__PURE__ */ jsx43("div", {
+      /* @__PURE__ */ jsx45("div", {
         className: "card mb-5 overflow-hidden",
-        children: /* @__PURE__ */ jsx43("div", {
+        children: /* @__PURE__ */ jsx45("div", {
           className: "table-scroll",
-          children: /* @__PURE__ */ jsxs38("table", {
+          children: /* @__PURE__ */ jsxs40("table", {
             className: "w-full min-w-max border-collapse",
             children: [
-              /* @__PURE__ */ jsx43("thead", {
-                children: /* @__PURE__ */ jsxs38("tr", {
+              /* @__PURE__ */ jsx45("thead", {
+                children: /* @__PURE__ */ jsxs40("tr", {
                   children: [
-                    /* @__PURE__ */ jsx43("th", {
-                      className: th,
+                    /* @__PURE__ */ jsx45("th", {
+                      className: th2,
                       children: "Document",
                     }),
-                    /* @__PURE__ */ jsx43("th", {
-                      className: th,
+                    /* @__PURE__ */ jsx45("th", {
+                      className: th2,
                       children: "Number",
                     }),
-                    /* @__PURE__ */ jsx43("th", {
-                      className: th,
+                    /* @__PURE__ */ jsx45("th", {
+                      className: th2,
                       children: "Date",
                     }),
-                    /* @__PURE__ */ jsx43("th", {
-                      className: th,
+                    /* @__PURE__ */ jsx45("th", {
+                      className: th2,
                       children: "Status",
                     }),
-                    /* @__PURE__ */ jsx43("th", {
-                      className: th,
+                    /* @__PURE__ */ jsx45("th", {
+                      className: th2,
                       children: "Completeness",
                     }),
-                    /* @__PURE__ */ jsx43("th", {
-                      className: `${th} text-right`,
+                    /* @__PURE__ */ jsx45("th", {
+                      className: `${th2} text-right`,
                       children: "Action",
                     }),
                   ],
                 }),
               }),
-              /* @__PURE__ */ jsx43("tbody", {
+              /* @__PURE__ */ jsx45("tbody", {
                 children: [
                   {
                     title: "Order",
@@ -15489,12 +17214,12 @@ function OrderDocuments() {
                 ].map((g) =>
                   g.docs.length === 0
                     ? null
-                    : /* @__PURE__ */ jsxs38(
-                        Fragment9,
+                    : /* @__PURE__ */ jsxs40(
+                        Fragment10,
                         {
                           children: [
-                            /* @__PURE__ */ jsx43("tr", {
-                              children: /* @__PURE__ */ jsx43("td", {
+                            /* @__PURE__ */ jsx45("tr", {
+                              children: /* @__PURE__ */ jsx45("td", {
                                 colSpan: 6,
                                 className:
                                   "bg-accent-50 px-3 py-1.5 text-[11px] font-extrabold uppercase tracking-wider text-accent-800",
@@ -15503,18 +17228,18 @@ function OrderDocuments() {
                             }),
                             g.docs.map(({ e, rec }) => {
                               const gaps = missingFields(e, rec);
-                              return /* @__PURE__ */ jsxs38(
+                              return /* @__PURE__ */ jsxs40(
                                 "tr",
                                 {
                                   className: "row-hover",
                                   children: [
-                                    /* @__PURE__ */ jsx43("td", {
+                                    /* @__PURE__ */ jsx45("td", {
                                       className: "td",
-                                      children: /* @__PURE__ */ jsxs38("span", {
+                                      children: /* @__PURE__ */ jsxs40("span", {
                                         className:
                                           "flex items-center gap-2 font-semibold",
                                         children: [
-                                          /* @__PURE__ */ jsx43(Icon, {
+                                          /* @__PURE__ */ jsx45(Icon, {
                                             name: e.icon,
                                             size: 15,
                                             className: "text-brand-700",
@@ -15523,74 +17248,73 @@ function OrderDocuments() {
                                         ],
                                       }),
                                     }),
-                                    /* @__PURE__ */ jsx43("td", {
+                                    /* @__PURE__ */ jsx45("td", {
                                       className: "td",
                                       children: docNo(e, rec),
                                     }),
-                                    /* @__PURE__ */ jsx43("td", {
+                                    /* @__PURE__ */ jsx45("td", {
                                       className: "td",
                                       children: fmtDate(
                                         rec[e.dateField] || rec.createdAt,
                                       ),
                                     }),
-                                    /* @__PURE__ */ jsx43("td", {
+                                    /* @__PURE__ */ jsx45("td", {
                                       className: "td",
                                       children: e.statusField
-                                        ? /* @__PURE__ */ jsx43(Badge, {
+                                        ? /* @__PURE__ */ jsx45(Badge, {
                                             value: rec[e.statusField],
                                           })
-                                        : /* @__PURE__ */ jsx43("span", {
+                                        : /* @__PURE__ */ jsx45("span", {
                                             className: "text-ink-400",
                                             children: "No status on this form",
                                           }),
                                     }),
-                                    /* @__PURE__ */ jsx43("td", {
+                                    /* @__PURE__ */ jsx45("td", {
                                       className: "td",
                                       children: gaps.length
-                                        ? /* @__PURE__ */ jsxs38("span", {
+                                        ? /* @__PURE__ */ jsxs40("span", {
                                             className: "pill pill-warning",
                                             title: gaps.join("\n"),
                                             children: [
                                               gaps.length,
-                                              " empty \u2014 fill in",
+                                              " empty fill in",
                                             ],
                                           })
-                                        : /* @__PURE__ */ jsx43("span", {
+                                        : /* @__PURE__ */ jsx45("span", {
                                             className: "pill pill-success",
                                             children: "Complete",
                                           }),
                                     }),
-                                    /* @__PURE__ */ jsxs38("td", {
+                                    /* @__PURE__ */ jsxs40("td", {
                                       className:
                                         "td whitespace-nowrap text-right",
                                       children: [
-                                        /* @__PURE__ */ jsx43(Link15, {
+                                        /* @__PURE__ */ jsx45(Link16, {
                                           className: "btn-icon",
                                           to: `/app/${module}/${e.slug}/${rec.id}`,
                                           title: "View",
-                                          children: /* @__PURE__ */ jsx43(
+                                          children: /* @__PURE__ */ jsx45(
                                             FiEye3,
                                             { size: 15 },
                                           ),
                                         }),
                                         can(user.role, e.key, "edit") &&
-                                          /* @__PURE__ */ jsx43(Link15, {
+                                          /* @__PURE__ */ jsx45(Link16, {
                                             className: "btn-icon",
                                             to: `/app/${module}/${e.slug}/${rec.id}/edit`,
                                             title: "Edit",
-                                            children: /* @__PURE__ */ jsx43(
-                                              FiEdit23,
+                                            children: /* @__PURE__ */ jsx45(
+                                              FiEdit24,
                                               { size: 15 },
                                             ),
                                           }),
                                         can(user.role, e.key, "print") &&
-                                          /* @__PURE__ */ jsx43(Link15, {
+                                          /* @__PURE__ */ jsx45(Link16, {
                                             className: "btn-icon",
                                             to: `/print/${e.slug}/${rec.id}`,
-                                            target: "_blank",
                                             title: "Print",
-                                            children: /* @__PURE__ */ jsx43(
-                                              FiPrinter5,
+                                            children: /* @__PURE__ */ jsx45(
+                                              FiPrinter6,
                                               { size: 15 },
                                             ),
                                           }),
@@ -15611,53 +17335,53 @@ function OrderDocuments() {
           }),
         }),
       }),
-      /* @__PURE__ */ jsxs38("div", {
+      /* @__PURE__ */ jsxs40("div", {
         className: "grid gap-5 lg:grid-cols-2",
         children: [
-          /* @__PURE__ */ jsxs38("section", {
+          /* @__PURE__ */ jsxs40("section", {
             className: "card p-4",
             children: [
-              /* @__PURE__ */ jsx43("h3", {
+              /* @__PURE__ */ jsx45("h3", {
                 className:
                   "mb-3 font-display text-sm font-extrabold text-ink-900",
                 children: "Documents not made yet for this order",
               }),
               groups.every((g) => g.missing.length === 0)
-                ? /* @__PURE__ */ jsx43("p", {
+                ? /* @__PURE__ */ jsx45("p", {
                     className: "text-sm text-ink-500",
                     children: "Every document type has at least one record.",
                   })
                 : groups.map(
                     (g) =>
                       g.missing.length > 0 &&
-                      /* @__PURE__ */ jsxs38(
+                      /* @__PURE__ */ jsxs40(
                         "div",
                         {
                           className: "mb-3",
                           children: [
-                            /* @__PURE__ */ jsx43("p", {
+                            /* @__PURE__ */ jsx45("p", {
                               className:
                                 "mb-1 text-[11px] font-bold uppercase tracking-wide text-ink-500",
                               children: g.title,
                             }),
-                            /* @__PURE__ */ jsx43("div", {
+                            /* @__PURE__ */ jsx45("div", {
                               className: "flex flex-wrap gap-1.5",
                               children: g.missing.map((e) =>
                                 can(user.role, e.key, "create")
-                                  ? /* @__PURE__ */ jsxs38(
-                                      Link15,
+                                  ? /* @__PURE__ */ jsxs40(
+                                      Link16,
                                       {
                                         to: `/app/${module}/${e.slug}/new?orderId=${id}`,
                                         className: "btn btn-outline btn-sm",
                                         children: [
-                                          /* @__PURE__ */ jsx43(FiPlus6, {}),
+                                          /* @__PURE__ */ jsx45(FiPlus6, {}),
                                           " ",
                                           e.label,
                                         ],
                                       },
                                       e.key,
                                     )
-                                  : /* @__PURE__ */ jsx43(
+                                  : /* @__PURE__ */ jsx45(
                                       "span",
                                       {
                                         className: "pill pill-neutral",
@@ -15674,49 +17398,49 @@ function OrderDocuments() {
                   ),
             ],
           }),
-          /* @__PURE__ */ jsxs38("section", {
+          /* @__PURE__ */ jsxs40("section", {
             className: "card p-4",
             children: [
-              /* @__PURE__ */ jsx43("h3", {
+              /* @__PURE__ */ jsx45("h3", {
                 className:
                   "mb-3 font-display text-sm font-extrabold text-ink-900",
                 children: "Attached files and pictures",
               }),
               attachments.length === 0
-                ? /* @__PURE__ */ jsx43("p", {
+                ? /* @__PURE__ */ jsx45("p", {
                     className: "text-sm text-ink-500",
                     children:
                       "No file or picture is attached to any document of this order.",
                   })
-                : /* @__PURE__ */ jsx43("ul", {
+                : /* @__PURE__ */ jsx45("ul", {
                     className: "divide-y divide-ink-50",
                     children: attachments.map(({ e, rec, f, v }) =>
-                      /* @__PURE__ */ jsxs38(
+                      /* @__PURE__ */ jsxs40(
                         "li",
                         {
                           className: "flex items-center gap-3 py-2 text-sm",
                           children: [
                             f.type === "image"
-                              ? /* @__PURE__ */ jsx43("img", {
+                              ? /* @__PURE__ */ jsx45("img", {
                                   src: v,
                                   alt: "",
                                   className:
                                     "h-10 w-10 rounded border border-ink-100 object-cover",
                                 })
-                              : /* @__PURE__ */ jsx43(FiPaperclip3, {
+                              : /* @__PURE__ */ jsx45(FiPaperclip3, {
                                   className: "text-teal-700",
                                 }),
-                            /* @__PURE__ */ jsxs38("span", {
+                            /* @__PURE__ */ jsxs40("span", {
                               className: "min-w-0 flex-1",
                               children: [
-                                /* @__PURE__ */ jsx43("b", {
+                                /* @__PURE__ */ jsx45("b", {
                                   className: "block truncate",
                                   children:
                                     f.type === "image"
                                       ? f.label
                                       : v.name || f.label,
                                 }),
-                                /* @__PURE__ */ jsxs38("span", {
+                                /* @__PURE__ */ jsxs40("span", {
                                   className:
                                     "block truncate text-xs text-ink-500",
                                   children: [
@@ -15731,7 +17455,7 @@ function OrderDocuments() {
                             }),
                             f.type === "file" &&
                               v.data &&
-                              /* @__PURE__ */ jsx43("a", {
+                              /* @__PURE__ */ jsx45("a", {
                                 href: v.data,
                                 download: v.name,
                                 className: "btn btn-outline btn-sm",
@@ -15750,7 +17474,7 @@ function OrderDocuments() {
     ],
   });
 }
-var STAGES, docNo;
+var STAGES2, docNo;
 var init_OrderDocuments = __esm({
   "src/Pages/modules/OrderDocuments.jsx"() {
     init_define_import_meta_env();
@@ -15768,7 +17492,7 @@ var init_OrderDocuments = __esm({
     init_Icon();
     init_Loader();
     init_PageHeader();
-    STAGES = [
+    STAGES2 = [
       {
         title: "Inquiry & costing",
         keys: ["costings", "budgets", "negotiations"],
@@ -15818,22 +17542,22 @@ var init_OrderDocuments = __esm({
 });
 
 // src/Pages/modules/PrintOrderPack.jsx
-import { useMemo as useMemo15 } from "react";
+import { useMemo as useMemo16 } from "react";
 import {
-  useNavigate as useNavigate10,
-  useParams as useParams11,
+  useNavigate as useNavigate12,
+  useParams as useParams12,
 } from "react-router-dom";
 import {
-  FiArrowLeft as FiArrowLeft5,
-  FiPrinter as FiPrinter6,
+  FiArrowLeft as FiArrowLeft6,
+  FiPrinter as FiPrinter7,
 } from "react-icons/fi";
-import { jsx as jsx44, jsxs as jsxs39 } from "react/jsx-runtime";
+import { jsx as jsx46, jsxs as jsxs41 } from "react/jsx-runtime";
 function PrintOrderPack() {
-  const { id } = useParams11();
-  const navigate = useNavigate10();
+  const { id } = useParams12();
+  const navigate = useNavigate12();
   const { user } = useAuth();
   const company = useCompany();
-  const keys = useMemo15(() => {
+  const keys = useMemo16(() => {
     const set = /* @__PURE__ */ new Set([
       "orders",
       "buyers",
@@ -15858,16 +17582,16 @@ function PrintOrderPack() {
     return Array.from(set);
   }, []);
   const { data: data2, loading } = useCollections(keys);
-  if (loading) return /* @__PURE__ */ jsx44(Loader, {});
+  if (loading) return /* @__PURE__ */ jsx46(Loader, {});
   const order = (data2.orders || []).find((o) => o.id === id);
   if (!order)
-    return /* @__PURE__ */ jsx44("p", {
+    return /* @__PURE__ */ jsx46("p", {
       className: "p-8 text-sm text-rose-600",
       children: "Order not found.",
     });
   const lookup = (k) => data2[k] || [];
   const ordered = [
-    ...STAGES.flatMap((s) => s.keys),
+    ...STAGES2.flatMap((s) => s.keys),
     ...ORDER_LINKED.map((e) => e.key),
   ].filter((k, i, a) => a.indexOf(k) === i);
   const docs = [
@@ -15884,22 +17608,22 @@ function PrintOrderPack() {
   const label2 = ({ e, rec }) =>
     (e.autoNo ? rec[e.autoNo.field] : "") ||
     (e.display ? e.display(rec) : rec.id);
-  return /* @__PURE__ */ jsxs39("div", {
+  return /* @__PURE__ */ jsxs41("div", {
     className: "mx-auto max-w-[210mm] p-4 print:p-0",
     children: [
-      /* @__PURE__ */ jsxs39("div", {
+      /* @__PURE__ */ jsxs41("div", {
         className: "no-print mb-4 flex items-center gap-2",
         children: [
-          /* @__PURE__ */ jsxs39("button", {
+          /* @__PURE__ */ jsxs41("button", {
             className: "btn btn-outline",
             onClick: () => navigate(-1),
-            children: [/* @__PURE__ */ jsx44(FiArrowLeft5, {}), " Back"],
+            children: [/* @__PURE__ */ jsx46(FiArrowLeft6, {}), " Back"],
           }),
-          /* @__PURE__ */ jsxs39("button", {
+          /* @__PURE__ */ jsxs41("button", {
             className: "btn btn-primary ml-auto",
             onClick: () => window.print(),
             children: [
-              /* @__PURE__ */ jsx44(FiPrinter6, {}),
+              /* @__PURE__ */ jsx46(FiPrinter7, {}),
               " Print / Save PDF (",
               docs.length,
               " documents)",
@@ -15907,35 +17631,35 @@ function PrintOrderPack() {
           }),
         ],
       }),
-      /* @__PURE__ */ jsxs39("article", {
+      /* @__PURE__ */ jsxs41("article", {
         className: "print-doc border border-ink-200 bg-white p-8",
         style: { breakAfter: "page" },
         children: [
-          /* @__PURE__ */ jsx44(Letterhead, {}),
-          /* @__PURE__ */ jsxs39("div", {
+          /* @__PURE__ */ jsx46(Letterhead, {}),
+          /* @__PURE__ */ jsxs41("div", {
             className:
               "my-3 bg-navy-900 px-3 py-1.5 text-center font-display text-sm font-extrabold tracking-[0.16em] text-white",
-            children: ["ORDER FILE \u2014 ", order.orderNo],
+            children: ["ORDER FILE ", order.orderNo],
           }),
-          /* @__PURE__ */ jsx44("table", {
+          /* @__PURE__ */ jsx46("table", {
             className: "mb-4 w-full border-collapse text-[11px]",
-            children: /* @__PURE__ */ jsx44("tbody", {
+            children: /* @__PURE__ */ jsx46("tbody", {
               children: [
                 ["Buyer PO", order.poNo],
                 ["Style", order.styleNo],
                 ["Ship date", fmtDate(order.shipmentDate)],
                 ["Status", order.status],
               ].map(([k, v]) =>
-                /* @__PURE__ */ jsxs39(
+                /* @__PURE__ */ jsxs41(
                   "tr",
                   {
                     children: [
-                      /* @__PURE__ */ jsx44("td", {
+                      /* @__PURE__ */ jsx46("td", {
                         className:
                           "w-1/4 border border-ink-300 bg-ink-50 px-2 py-1 font-semibold",
                         children: k,
                       }),
-                      /* @__PURE__ */ jsx44("td", {
+                      /* @__PURE__ */ jsx46("td", {
                         className: "border border-ink-300 px-2 py-1",
                         children: v || "Not provided",
                       }),
@@ -15946,28 +17670,28 @@ function PrintOrderPack() {
               ),
             }),
           }),
-          /* @__PURE__ */ jsx44("h4", {
+          /* @__PURE__ */ jsx46("h4", {
             className:
               "mb-1 border-b-2 border-brand-600 pb-0.5 text-[11px] font-extrabold uppercase tracking-wide text-brand-800",
             children: "Contents",
           }),
-          /* @__PURE__ */ jsxs39("table", {
+          /* @__PURE__ */ jsxs41("table", {
             className: "w-full border-collapse text-[11px]",
             children: [
-              /* @__PURE__ */ jsx44("thead", {
-                children: /* @__PURE__ */ jsxs39("tr", {
+              /* @__PURE__ */ jsx46("thead", {
+                children: /* @__PURE__ */ jsxs41("tr", {
                   children: [
-                    /* @__PURE__ */ jsx44("th", {
+                    /* @__PURE__ */ jsx46("th", {
                       className:
                         "border border-ink-300 bg-brand-50 px-2 py-1 text-left",
                       children: "#",
                     }),
-                    /* @__PURE__ */ jsx44("th", {
+                    /* @__PURE__ */ jsx46("th", {
                       className:
                         "border border-ink-300 bg-brand-50 px-2 py-1 text-left",
                       children: "Document",
                     }),
-                    /* @__PURE__ */ jsx44("th", {
+                    /* @__PURE__ */ jsx46("th", {
                       className:
                         "border border-ink-300 bg-brand-50 px-2 py-1 text-left",
                       children: "Number",
@@ -15975,21 +17699,21 @@ function PrintOrderPack() {
                   ],
                 }),
               }),
-              /* @__PURE__ */ jsx44("tbody", {
+              /* @__PURE__ */ jsx46("tbody", {
                 children: docs.map((d, i) =>
-                  /* @__PURE__ */ jsxs39(
+                  /* @__PURE__ */ jsxs41(
                     "tr",
                     {
                       children: [
-                        /* @__PURE__ */ jsx44("td", {
+                        /* @__PURE__ */ jsx46("td", {
                           className: "border border-ink-300 px-2 py-0.5",
                           children: i + 1,
                         }),
-                        /* @__PURE__ */ jsx44("td", {
+                        /* @__PURE__ */ jsx46("td", {
                           className: "border border-ink-300 px-2 py-0.5",
                           children: d.e.label,
                         }),
-                        /* @__PURE__ */ jsx44("td", {
+                        /* @__PURE__ */ jsx46("td", {
                           className: "border border-ink-300 px-2 py-0.5",
                           children: label2(d),
                         }),
@@ -16001,66 +17725,66 @@ function PrintOrderPack() {
               }),
             ],
           }),
-          /* @__PURE__ */ jsx44(LetterFooter, {}),
+          /* @__PURE__ */ jsx46(LetterFooter, {}),
         ],
       }),
       docs.map(({ e, rec }, i) => {
         const blocks = buildBlocks(e, rec, { lookup, company }, "");
         const statusKey = e.statusField;
-        return /* @__PURE__ */ jsxs39(
+        return /* @__PURE__ */ jsxs41(
           "article",
           {
             className: "print-doc border border-ink-200 bg-white p-8",
             style: i < docs.length - 1 ? { breakAfter: "page" } : void 0,
             children: [
-              /* @__PURE__ */ jsx44(Letterhead, {}),
-              /* @__PURE__ */ jsx44("div", {
+              /* @__PURE__ */ jsx46(Letterhead, {}),
+              /* @__PURE__ */ jsx46("div", {
                 className:
                   "my-3 bg-navy-900 px-3 py-1.5 text-center font-display text-sm font-extrabold tracking-[0.16em] text-white",
                 children: (e.print?.title || e.plural).toUpperCase(),
               }),
-              /* @__PURE__ */ jsx44("table", {
+              /* @__PURE__ */ jsx46("table", {
                 className: "mb-3 w-full border-collapse text-[11px]",
-                children: /* @__PURE__ */ jsx44("tbody", {
-                  children: /* @__PURE__ */ jsxs39("tr", {
+                children: /* @__PURE__ */ jsx46("tbody", {
+                  children: /* @__PURE__ */ jsxs41("tr", {
                     children: [
-                      /* @__PURE__ */ jsxs39("td", {
+                      /* @__PURE__ */ jsxs41("td", {
                         className: "w-1/3 border border-ink-300 px-2 py-1",
                         children: [
-                          /* @__PURE__ */ jsx44("span", {
+                          /* @__PURE__ */ jsx46("span", {
                             className: "text-ink-500",
                             children: "Doc No.",
                           }),
-                          /* @__PURE__ */ jsx44("br", {}),
-                          /* @__PURE__ */ jsx44("b", {
+                          /* @__PURE__ */ jsx46("br", {}),
+                          /* @__PURE__ */ jsx46("b", {
                             children: label2({ e, rec }),
                           }),
                         ],
                       }),
-                      /* @__PURE__ */ jsxs39("td", {
+                      /* @__PURE__ */ jsxs41("td", {
                         className: "w-1/3 border border-ink-300 px-2 py-1",
                         children: [
-                          /* @__PURE__ */ jsx44("span", {
+                          /* @__PURE__ */ jsx46("span", {
                             className: "text-ink-500",
                             children: "Date",
                           }),
-                          /* @__PURE__ */ jsx44("br", {}),
-                          /* @__PURE__ */ jsx44("b", {
+                          /* @__PURE__ */ jsx46("br", {}),
+                          /* @__PURE__ */ jsx46("b", {
                             children: fmtDate(
                               rec[e.dateField] || rec.createdAt,
                             ),
                           }),
                         ],
                       }),
-                      /* @__PURE__ */ jsxs39("td", {
+                      /* @__PURE__ */ jsxs41("td", {
                         className: "w-1/3 border border-ink-300 px-2 py-1",
                         children: [
-                          /* @__PURE__ */ jsx44("span", {
+                          /* @__PURE__ */ jsx46("span", {
                             className: "text-ink-500",
                             children: "Status",
                           }),
-                          /* @__PURE__ */ jsx44("br", {}),
-                          /* @__PURE__ */ jsx44("b", {
+                          /* @__PURE__ */ jsx46("br", {}),
+                          /* @__PURE__ */ jsx46("b", {
                             children:
                               (statusKey && rec[statusKey]) ||
                               "No status on this form",
@@ -16071,12 +17795,12 @@ function PrintOrderPack() {
                   }),
                 }),
               }),
-              /* @__PURE__ */ jsx44(PrintBlocks, { blocks }),
-              /* @__PURE__ */ jsx44(SignatureRow, {
+              /* @__PURE__ */ jsx46(PrintBlocks, { blocks }),
+              /* @__PURE__ */ jsx46(SignatureRow, {
                 labels: e.print?.signatures || ["Prepared By", "Approved By"],
               }),
-              /* @__PURE__ */ jsx44(LetterFooter, {}),
-              /* @__PURE__ */ jsxs39("p", {
+              /* @__PURE__ */ jsx46(LetterFooter, {}),
+              /* @__PURE__ */ jsxs41("p", {
                 className: "mt-1 text-[9px] text-ink-400",
                 children: [
                   "Printed ",
@@ -16113,13 +17837,13 @@ var init_PrintOrderPack = __esm({
 });
 
 // src/Pages/modules/TnaBoard.jsx
-import { useMemo as useMemo16, useState as useState21 } from "react";
-import { Link as Link16, useParams as useParams12 } from "react-router-dom";
+import { useMemo as useMemo17, useState as useState21 } from "react";
+import { Link as Link17, useParams as useParams13 } from "react-router-dom";
 import { FiCheck as FiCheck3, FiDownload as FiDownload3 } from "react-icons/fi";
 import {
-  Fragment as Fragment11,
-  jsx as jsx45,
-  jsxs as jsxs40,
+  Fragment as Fragment12,
+  jsx as jsx47,
+  jsxs as jsxs42,
 } from "react/jsx-runtime";
 function taskState(t) {
   if (t.actualDate) return "done";
@@ -16128,13 +17852,13 @@ function taskState(t) {
   return d < 0 ? "late" : d <= 5 ? "soon" : "ok";
 }
 function TnaBoard() {
-  const { module } = useParams12();
+  const { module } = useParams13();
   const { user } = useAuth();
   const { push } = useToast();
   const { data: data2, loading } = useCollections(["tna", "orders", "buyers"]);
   const [owner, setOwner] = useState21("");
-  const [show, setShow] = useState21("open");
-  const rows = useMemo16(
+  const [show2, setShow] = useState21("open");
+  const rows = useMemo17(
     () =>
       (data2.tna || []).flatMap((t) =>
         (t.tasks || []).map((task, idx) => ({
@@ -16147,13 +17871,13 @@ function TnaBoard() {
       ),
     [data2],
   );
-  if (loading) return /* @__PURE__ */ jsx45(Loader, {});
+  if (loading) return /* @__PURE__ */ jsx47(Loader, {});
   const view = rows
     .filter(
       (r) =>
         (!owner || r.task.owner === owner) &&
-        (show === "all" ||
-          (show === "late" ? r.state === "late" : r.state !== "done")),
+        (show2 === "all" ||
+          (show2 === "late" ? r.state === "late" : r.state !== "done")),
     )
     .sort((a, b) =>
       (a.task.plannedDate || "").localeCompare(b.task.plannedDate || ""),
@@ -16171,7 +17895,7 @@ function TnaBoard() {
       pushNotification({
         type: "success",
         title: "TNA task completed",
-        message: `${r.task.task} \u2014 ${r.order?.orderNo || ""} (${r.order?.styleNo || ""})`,
+        message: `${r.task.task}   ${r.order?.orderNo || ""} (${r.order?.styleNo || ""})`,
         roles: ["admin", "us_office", "bd_office"],
         actorId: user.id,
       });
@@ -16194,22 +17918,22 @@ function TnaBoard() {
       ]),
       "TNA",
     );
-  return /* @__PURE__ */ jsxs40("div", {
+  return /* @__PURE__ */ jsxs42("div", {
     className: "page-enter",
     children: [
-      /* @__PURE__ */ jsx45(PageHeader, {
+      /* @__PURE__ */ jsx47(PageHeader, {
         icon: "FiCalendar",
         title: "TNA Board",
         subtitle:
-          "Time & Action \u2014 what is late, what is due this week, what is done.",
-        actions: /* @__PURE__ */ jsxs40(Fragment11, {
+          "Time & Action   what is late, what is due this week, what is done.",
+        actions: /* @__PURE__ */ jsxs42(Fragment12, {
           children: [
-            /* @__PURE__ */ jsxs40("button", {
+            /* @__PURE__ */ jsxs42("button", {
               className: "btn btn-outline",
               onClick: exp,
-              children: [/* @__PURE__ */ jsx45(FiDownload3, {}), " Excel"],
+              children: [/* @__PURE__ */ jsx47(FiDownload3, {}), " Excel"],
             }),
-            /* @__PURE__ */ jsx45(Link16, {
+            /* @__PURE__ */ jsx47(Link17, {
               className: "btn btn-primary",
               to: `/app/${module}/tna/new`,
               children: "New TNA",
@@ -16217,28 +17941,28 @@ function TnaBoard() {
           ],
         }),
       }),
-      /* @__PURE__ */ jsxs40("div", {
+      /* @__PURE__ */ jsxs42("div", {
         className: "mb-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-4 stagger",
         children: [
-          /* @__PURE__ */ jsx45(StatCard, {
+          /* @__PURE__ */ jsx47(StatCard, {
             label: "TNA calendars",
             value: (data2.tna || []).length,
             icon: "FiCalendar",
             tone: "navy",
           }),
-          /* @__PURE__ */ jsx45(StatCard, {
+          /* @__PURE__ */ jsx47(StatCard, {
             label: "Delayed tasks",
             value: late,
             icon: "FiAlertTriangle",
             tone: "rose",
           }),
-          /* @__PURE__ */ jsx45(StatCard, {
+          /* @__PURE__ */ jsx47(StatCard, {
             label: "Due within 5 days",
             value: soon,
             icon: "FiClock",
             tone: "accent",
           }),
-          /* @__PURE__ */ jsx45(StatCard, {
+          /* @__PURE__ */ jsx47(StatCard, {
             label: "Completed",
             value: done,
             icon: "FiCheckCircle",
@@ -16246,34 +17970,34 @@ function TnaBoard() {
           }),
         ],
       }),
-      /* @__PURE__ */ jsx45("div", {
+      /* @__PURE__ */ jsx47("div", {
         className: "mb-5 grid gap-3 md:grid-cols-2 xl:grid-cols-3",
         children: (data2.tna || []).map((t) => {
           const o = (data2.orders || []).find((x) => x.id === t.orderId);
-          return /* @__PURE__ */ jsxs40(
-            Link16,
+          return /* @__PURE__ */ jsxs42(
+            Link17,
             {
               to: `/app/${module}/tna/${t.id}`,
               className: "card card-hover p-4",
               children: [
-                /* @__PURE__ */ jsx45("p", {
+                /* @__PURE__ */ jsx47("p", {
                   className: "text-xs font-semibold text-accent-700",
                   children: t.tnaNo,
                 }),
-                /* @__PURE__ */ jsxs40("p", {
+                /* @__PURE__ */ jsxs42("p", {
                   className: "font-display font-bold",
                   children: [o?.orderNo, " \xB7 ", t.styleNo],
                 }),
-                /* @__PURE__ */ jsx45("div", {
+                /* @__PURE__ */ jsx47("div", {
                   className: "mt-2",
-                  children: /* @__PURE__ */ jsx45(ProgressBar, {
+                  children: /* @__PURE__ */ jsx47(ProgressBar, {
                     value: Number(t.progress) || 0,
                     label: "Completed",
                     tone: Number(t.delayed) ? "rose" : "brand",
                   }),
                 }),
                 Number(t.delayed) > 0 &&
-                  /* @__PURE__ */ jsxs40("p", {
+                  /* @__PURE__ */ jsxs42("p", {
                     className: "mt-1.5 text-xs font-semibold text-rose-600",
                     children: [t.delayed, " delayed"],
                   }),
@@ -16283,31 +18007,32 @@ function TnaBoard() {
           );
         }),
       }),
-      /* @__PURE__ */ jsxs40("div", {
+      /* @__PURE__ */ jsxs42("div", {
         className: "card",
         children: [
-          /* @__PURE__ */ jsxs40("div", {
+          /* @__PURE__ */ jsxs42("div", {
             className:
               "no-print flex flex-wrap items-center gap-3 border-b border-ink-100 p-4",
             children: [
-              /* @__PURE__ */ jsxs40("label", {
+              /* @__PURE__ */ jsxs42("label", {
                 className: "flex items-center gap-2 text-sm",
                 children: [
-                  "Show ",
-                  /* @__PURE__ */ jsxs40("select", {
+                  "Show",
+                  " ",
+                  /* @__PURE__ */ jsxs42("select", {
                     className: "input w-36 py-1.5",
-                    value: show,
+                    value: show2,
                     onChange: (e) => setShow(e.target.value),
                     children: [
-                      /* @__PURE__ */ jsx45("option", {
+                      /* @__PURE__ */ jsx47("option", {
                         value: "open",
                         children: "Open tasks",
                       }),
-                      /* @__PURE__ */ jsx45("option", {
+                      /* @__PURE__ */ jsx47("option", {
                         value: "late",
                         children: "Delayed only",
                       }),
-                      /* @__PURE__ */ jsx45("option", {
+                      /* @__PURE__ */ jsx47("option", {
                         value: "all",
                         children: "All tasks",
                       }),
@@ -16315,16 +18040,17 @@ function TnaBoard() {
                   }),
                 ],
               }),
-              /* @__PURE__ */ jsxs40("label", {
+              /* @__PURE__ */ jsxs42("label", {
                 className: "flex items-center gap-2 text-sm",
                 children: [
-                  "Owner ",
-                  /* @__PURE__ */ jsxs40("select", {
+                  "Owner",
+                  " ",
+                  /* @__PURE__ */ jsxs42("select", {
                     className: "input w-36 py-1.5",
                     value: owner,
                     onChange: (e) => setOwner(e.target.value),
                     children: [
-                      /* @__PURE__ */ jsx45("option", {
+                      /* @__PURE__ */ jsx47("option", {
                         value: "",
                         children: "All",
                       }),
@@ -16337,7 +18063,7 @@ function TnaBoard() {
                         "Accounts",
                         "Buyer",
                       ].map((o) =>
-                        /* @__PURE__ */ jsx45("option", { children: o }, o),
+                        /* @__PURE__ */ jsx47("option", { children: o }, o),
                       ),
                     ],
                   }),
@@ -16346,18 +18072,18 @@ function TnaBoard() {
             ],
           }),
           view.length === 0
-            ? /* @__PURE__ */ jsx45(EmptyState, {
+            ? /* @__PURE__ */ jsx47(EmptyState, {
                 icon: "FiCheckCircle",
                 title: "Nothing pending",
                 text: "All tasks in this view are complete.",
               })
-            : /* @__PURE__ */ jsx45("div", {
+            : /* @__PURE__ */ jsx47("div", {
                 className: "table-scroll",
-                children: /* @__PURE__ */ jsxs40("table", {
+                children: /* @__PURE__ */ jsxs42("table", {
                   className: "w-full min-w-max border-collapse",
                   children: [
-                    /* @__PURE__ */ jsx45("thead", {
-                      children: /* @__PURE__ */ jsx45("tr", {
+                    /* @__PURE__ */ jsx47("thead", {
+                      children: /* @__PURE__ */ jsx47("tr", {
                         children: [
                           "Order",
                           "Style",
@@ -16369,7 +18095,7 @@ function TnaBoard() {
                           "State",
                           "",
                         ].map((h) =>
-                          /* @__PURE__ */ jsx45(
+                          /* @__PURE__ */ jsx47(
                             "th",
                             { className: "th", children: h },
                             h,
@@ -16377,40 +18103,40 @@ function TnaBoard() {
                         ),
                       }),
                     }),
-                    /* @__PURE__ */ jsx45("tbody", {
+                    /* @__PURE__ */ jsx47("tbody", {
                       children: view.map((r) => {
                         const dd = r.task.plannedDate
                           ? daysBetween(todayIso(), r.task.plannedDate)
                           : null;
-                        return /* @__PURE__ */ jsxs40(
+                        return /* @__PURE__ */ jsxs42(
                           "tr",
                           {
                             className: "row-hover animate-fade-in",
                             children: [
-                              /* @__PURE__ */ jsx45("td", {
+                              /* @__PURE__ */ jsx47("td", {
                                 className: "td font-semibold text-brand-700",
-                                children: /* @__PURE__ */ jsx45(Link16, {
+                                children: /* @__PURE__ */ jsx47(Link17, {
                                   to: `/app/${module}/tna/${r.t.id}`,
                                   children: r.order?.orderNo,
                                 }),
                               }),
-                              /* @__PURE__ */ jsx45("td", {
+                              /* @__PURE__ */ jsx47("td", {
                                 className: "td",
                                 children: r.order?.styleNo,
                               }),
-                              /* @__PURE__ */ jsx45("td", {
+                              /* @__PURE__ */ jsx47("td", {
                                 className: "td min-w-64",
                                 children: r.task.task,
                               }),
-                              /* @__PURE__ */ jsx45("td", {
+                              /* @__PURE__ */ jsx47("td", {
                                 className: "td",
                                 children: r.task.owner,
                               }),
-                              /* @__PURE__ */ jsx45("td", {
+                              /* @__PURE__ */ jsx47("td", {
                                 className: "td",
                                 children: fmtDate(r.task.plannedDate),
                               }),
-                              /* @__PURE__ */ jsx45("td", {
+                              /* @__PURE__ */ jsx47("td", {
                                 className: `td font-semibold ${dd !== null && dd < 0 && !r.task.actualDate ? "text-rose-600" : ""}`,
                                 children: r.task.actualDate
                                   ? ""
@@ -16420,13 +18146,13 @@ function TnaBoard() {
                                       ? `${-dd}d late`
                                       : `${dd}d left`,
                               }),
-                              /* @__PURE__ */ jsx45("td", {
+                              /* @__PURE__ */ jsx47("td", {
                                 className: "td",
                                 children: fmtDate(r.task.actualDate),
                               }),
-                              /* @__PURE__ */ jsx45("td", {
+                              /* @__PURE__ */ jsx47("td", {
                                 className: "td",
-                                children: /* @__PURE__ */ jsx45("span", {
+                                children: /* @__PURE__ */ jsx47("span", {
                                   className: `pill ${RAG[r.state]}`,
                                   children: {
                                     done: "Done",
@@ -16436,16 +18162,16 @@ function TnaBoard() {
                                   }[r.state],
                                 }),
                               }),
-                              /* @__PURE__ */ jsx45("td", {
+                              /* @__PURE__ */ jsx47("td", {
                                 className: "td text-right",
                                 children:
                                   !r.task.actualDate &&
                                   can(user.role, "tna", "edit") &&
-                                  /* @__PURE__ */ jsxs40("button", {
+                                  /* @__PURE__ */ jsxs42("button", {
                                     className: "btn btn-outline btn-sm",
                                     onClick: () => complete(r),
                                     children: [
-                                      /* @__PURE__ */ jsx45(FiCheck3, {}),
+                                      /* @__PURE__ */ jsx47(FiCheck3, {}),
                                       " Done",
                                     ],
                                   }),
@@ -16491,12 +18217,12 @@ var init_TnaBoard = __esm({
 });
 
 // src/Pages/modules/QuotationCompare.jsx
-import { useMemo as useMemo17, useState as useState22 } from "react";
-import { Link as Link17, useParams as useParams13 } from "react-router-dom";
+import { useMemo as useMemo18, useState as useState22 } from "react";
+import { Link as Link18, useParams as useParams14 } from "react-router-dom";
 import { FiAward } from "react-icons/fi";
-import { jsx as jsx46, jsxs as jsxs41 } from "react/jsx-runtime";
+import { jsx as jsx48, jsxs as jsxs43 } from "react/jsx-runtime";
 function QuotationCompare() {
-  const { module } = useParams13();
+  const { module } = useParams14();
   const { user } = useAuth();
   const { push } = useToast();
   const { data: data2, loading } = useCollections([
@@ -16505,14 +18231,14 @@ function QuotationCompare() {
     "factories",
   ]);
   const [orderId, setOrderId] = useState22("");
-  const quotes = useMemo17(
+  const quotes = useMemo18(
     () =>
       (data2.factoryQuotations || []).filter(
         (q) => !orderId || q.orderId === orderId,
       ),
     [data2, orderId],
   );
-  if (loading) return /* @__PURE__ */ jsx46(Loader, {});
+  if (loading) return /* @__PURE__ */ jsx48(Loader, {});
   const num2 = (v) => Number(v) || 0;
   const priced = quotes.filter((q) => num2(q.quotedPrice) > 0);
   const best = priced.reduce(
@@ -16537,47 +18263,47 @@ function QuotationCompare() {
         );
       await repo.update("orders", q.orderId, { factoryId: q.factoryId }, user);
       push(
-        "Factory selected \u2014 the order and all linked sheets now show this factory.",
+        "Factory selected   the order and all linked sheets now show this factory.",
         "success",
       );
     } catch {
       push("Could not select the factory.", "error");
     }
   };
-  return /* @__PURE__ */ jsxs41("div", {
+  return /* @__PURE__ */ jsxs43("div", {
     className: "page-enter",
     children: [
-      /* @__PURE__ */ jsx46(PageHeader, {
+      /* @__PURE__ */ jsx48(PageHeader, {
         icon: "FiColumns",
         title: "Factory Quotation Comparison",
         subtitle:
           "Lowest price and shortest lead time are highlighted. Selecting a factory writes it to the order.",
-        actions: /* @__PURE__ */ jsx46(Link17, {
+        actions: /* @__PURE__ */ jsx48(Link18, {
           to: `/app/${module}/factory-quotations/new`,
           className: "btn btn-primary",
           children: "New RFQ",
         }),
       }),
-      /* @__PURE__ */ jsx46("div", {
+      /* @__PURE__ */ jsx48("div", {
         className: "card mb-4 p-4",
-        children: /* @__PURE__ */ jsxs41("label", {
+        children: /* @__PURE__ */ jsxs43("label", {
           className: "flex max-w-md flex-col gap-1",
           children: [
-            /* @__PURE__ */ jsx46("span", {
+            /* @__PURE__ */ jsx48("span", {
               className: "label !mb-0",
               children: "Order",
             }),
-            /* @__PURE__ */ jsxs41("select", {
+            /* @__PURE__ */ jsxs43("select", {
               className: "input",
               value: orderId,
               onChange: (e) => setOrderId(e.target.value),
               children: [
-                /* @__PURE__ */ jsx46("option", {
+                /* @__PURE__ */ jsx48("option", {
                   value: "",
                   children: "All orders",
                 }),
                 (data2.orders || []).map((o) =>
-                  /* @__PURE__ */ jsxs41(
+                  /* @__PURE__ */ jsxs43(
                     "option",
                     { value: o.id, children: [o.orderNo, " \xB7 ", o.styleNo] },
                     o.id,
@@ -16589,21 +18315,21 @@ function QuotationCompare() {
         }),
       }),
       quotes.length === 0
-        ? /* @__PURE__ */ jsx46("div", {
+        ? /* @__PURE__ */ jsx48("div", {
             className: "card",
-            children: /* @__PURE__ */ jsx46(EmptyState, {
+            children: /* @__PURE__ */ jsx48(EmptyState, {
               icon: "FiColumns",
               title: "No quotations yet",
               text: "Create a Request for Quotation for each candidate factory.",
             }),
           })
-        : /* @__PURE__ */ jsx46("div", {
+        : /* @__PURE__ */ jsx48("div", {
             className: "card table-scroll",
-            children: /* @__PURE__ */ jsxs41("table", {
+            children: /* @__PURE__ */ jsxs43("table", {
               className: "w-full min-w-max border-collapse",
               children: [
-                /* @__PURE__ */ jsx46("thead", {
-                  children: /* @__PURE__ */ jsx46("tr", {
+                /* @__PURE__ */ jsx48("thead", {
+                  children: /* @__PURE__ */ jsx48("tr", {
                     children: [
                       "Order",
                       "Factory",
@@ -16617,7 +18343,7 @@ function QuotationCompare() {
                       "Status",
                       "",
                     ].map((h) =>
-                      /* @__PURE__ */ jsx46(
+                      /* @__PURE__ */ jsx48(
                         "th",
                         { className: "th", children: h },
                         h,
@@ -16625,7 +18351,7 @@ function QuotationCompare() {
                     ),
                   }),
                 }),
-                /* @__PURE__ */ jsx46("tbody", {
+                /* @__PURE__ */ jsx48("tbody", {
                   children: quotes.map((q) => {
                     const o = (data2.orders || []).find(
                       (x) => x.id === q.orderId,
@@ -16633,71 +18359,71 @@ function QuotationCompare() {
                     const f = (data2.factories || []).find(
                       (x) => x.id === q.factoryId,
                     );
-                    return /* @__PURE__ */ jsxs41(
+                    return /* @__PURE__ */ jsxs43(
                       "tr",
                       {
                         className: "row-hover animate-fade-in",
                         children: [
-                          /* @__PURE__ */ jsxs41("td", {
+                          /* @__PURE__ */ jsxs43("td", {
                             className: "td font-semibold text-brand-700",
                             children: [o?.orderNo, " \xB7 ", q.styleNo],
                           }),
-                          /* @__PURE__ */ jsx46("td", {
+                          /* @__PURE__ */ jsx48("td", {
                             className: "td font-semibold",
                             children: f?.name,
                           }),
-                          /* @__PURE__ */ jsx46("td", {
+                          /* @__PURE__ */ jsx48("td", {
                             className: "td",
                             children: fmtMoney(q.yarnCost),
                           }),
-                          /* @__PURE__ */ jsx46("td", {
+                          /* @__PURE__ */ jsx48("td", {
                             className: "td",
                             children: fmtMoney(q.cmCost),
                           }),
-                          /* @__PURE__ */ jsx46("td", {
+                          /* @__PURE__ */ jsx48("td", {
                             className: "td",
                             children: fmtMoney(q.otherCost),
                           }),
-                          /* @__PURE__ */ jsxs41("td", {
+                          /* @__PURE__ */ jsxs43("td", {
                             className: `td font-bold ${best?.id === q.id ? "bg-brand-50 text-brand-700" : ""}`,
                             children: [
                               fmtMoney(q.quotedPrice),
                               " ",
                               best?.id === q.id &&
-                                /* @__PURE__ */ jsxs41("span", {
+                                /* @__PURE__ */ jsxs43("span", {
                                   className: "pill pill-success ml-1",
                                   children: [
-                                    /* @__PURE__ */ jsx46(FiAward, {}),
+                                    /* @__PURE__ */ jsx48(FiAward, {}),
                                     " lowest",
                                   ],
                                 }),
                             ],
                           }),
-                          /* @__PURE__ */ jsx46("td", {
+                          /* @__PURE__ */ jsx48("td", {
                             className: `td ${fastest?.id === q.id ? "bg-accent-50 font-bold text-accent-700" : ""}`,
                             children: q.leadTimeDays
                               ? `${q.leadTimeDays} days`
-                              : "\u2014",
+                              : " ",
                           }),
-                          /* @__PURE__ */ jsx46("td", {
+                          /* @__PURE__ */ jsx48("td", {
                             className: "td",
-                            children: q.moq || "\u2014",
+                            children: q.moq || " ",
                           }),
-                          /* @__PURE__ */ jsx46("td", {
+                          /* @__PURE__ */ jsx48("td", {
                             className: "td",
                             children: fmtDate(q.validUntil),
                           }),
-                          /* @__PURE__ */ jsx46("td", {
+                          /* @__PURE__ */ jsx48("td", {
                             className: "td",
-                            children: /* @__PURE__ */ jsx46(Badge, {
+                            children: /* @__PURE__ */ jsx48(Badge, {
                               value: q.status,
                             }),
                           }),
-                          /* @__PURE__ */ jsx46("td", {
+                          /* @__PURE__ */ jsx48("td", {
                             className: "td text-right",
                             children:
                               q.status !== "Selected" &&
-                              /* @__PURE__ */ jsx46("button", {
+                              /* @__PURE__ */ jsx48("button", {
                                 className: "btn btn-primary btn-sm",
                                 onClick: () => select(q),
                                 children: "Select",
@@ -16731,19 +18457,19 @@ var init_QuotationCompare = __esm({
 });
 
 // src/Pages/modules/DocumentsCenter.jsx
-import { useMemo as useMemo18, useState as useState23 } from "react";
-import { Link as Link18, useParams as useParams14 } from "react-router-dom";
+import { useMemo as useMemo19, useState as useState23 } from "react";
+import { Link as Link19, useParams as useParams15 } from "react-router-dom";
 import {
   FiPlus as FiPlus7,
   FiList,
-  FiPrinter as FiPrinter7,
+  FiPrinter as FiPrinter8,
 } from "react-icons/fi";
-import { jsx as jsx47, jsxs as jsxs42 } from "react/jsx-runtime";
+import { jsx as jsx49, jsxs as jsxs44 } from "react/jsx-runtime";
 function DocumentsCenter() {
-  const { module } = useParams14();
+  const { module } = useParams15();
   const { user } = useAuth();
   const [q, setQ] = useState23("");
-  const list = useMemo18(
+  const list = useMemo19(
     () =>
       ENTITIES.filter(
         (e) =>
@@ -16756,59 +18482,59 @@ function DocumentsCenter() {
   const printable =
     list.filter((e) => e.print?.title).length +
     list.reduce((n2, e) => n2 + (e.printVariants?.length || 0), 0);
-  return /* @__PURE__ */ jsxs42("div", {
+  return /* @__PURE__ */ jsxs44("div", {
     className: "page-enter",
     children: [
-      /* @__PURE__ */ jsx47(PageHeader, {
+      /* @__PURE__ */ jsx49(PageHeader, {
         icon: "FiPrinter",
         title: "Forms & Documents",
-        subtitle: `${list.length} forms \xB7 ${printable} printable documents \u2014 every one prints on the Farriz letterhead.`,
-        actions: /* @__PURE__ */ jsx47(SearchInput, {
+        subtitle: `${list.length} forms \xB7 ${printable} printable documents   every one prints on the Farriz letterhead.`,
+        actions: /* @__PURE__ */ jsx49(SearchInput, {
           className: "w-64",
           value: q,
           onChange: setQ,
           placeholder: "Find a form\u2026",
         }),
       }),
-      /* @__PURE__ */ jsx47("div", {
+      /* @__PURE__ */ jsx49("div", {
         className: "space-y-6",
         children: GROUPS.map(([mk, title]) => {
           const items = list.filter((e) => e.module === mk);
           if (!items.length) return null;
-          return /* @__PURE__ */ jsxs42(
+          return /* @__PURE__ */ jsxs44(
             "section",
             {
               children: [
-                /* @__PURE__ */ jsx47("h2", {
+                /* @__PURE__ */ jsx49("h2", {
                   className:
                     "mb-2 font-display text-sm font-extrabold uppercase tracking-wide text-accent-700",
                   children: title,
                 }),
-                /* @__PURE__ */ jsx47("div", {
+                /* @__PURE__ */ jsx49("div", {
                   className: "grid gap-3 sm:grid-cols-2 xl:grid-cols-3 stagger",
                   children: items.map((e) =>
-                    /* @__PURE__ */ jsxs42(
+                    /* @__PURE__ */ jsxs44(
                       "div",
                       {
                         className: "card card-hover flex items-start gap-3 p-4",
                         children: [
-                          /* @__PURE__ */ jsx47("span", {
+                          /* @__PURE__ */ jsx49("span", {
                             className:
                               "flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-700",
-                            children: /* @__PURE__ */ jsx47(Icon, {
+                            children: /* @__PURE__ */ jsx49(Icon, {
                               name: e.icon,
                               size: 19,
                             }),
                           }),
-                          /* @__PURE__ */ jsxs42("div", {
+                          /* @__PURE__ */ jsxs44("div", {
                             className: "min-w-0 flex-1",
                             children: [
-                              /* @__PURE__ */ jsx47("p", {
+                              /* @__PURE__ */ jsx49("p", {
                                 className:
                                   "truncate font-display text-sm font-bold",
                                 children: e.plural,
                               }),
-                              /* @__PURE__ */ jsxs42("p", {
+                              /* @__PURE__ */ jsxs44("p", {
                                 className: "truncate text-[11px] text-ink-500",
                                 children: [
                                   e.print?.title || "Form",
@@ -16817,31 +18543,31 @@ function DocumentsCenter() {
                                     : "",
                                 ],
                               }),
-                              /* @__PURE__ */ jsxs42("div", {
+                              /* @__PURE__ */ jsxs44("div", {
                                 className: "mt-2 flex flex-wrap gap-1.5",
                                 children: [
-                                  /* @__PURE__ */ jsxs42(Link18, {
+                                  /* @__PURE__ */ jsxs44(Link19, {
                                     to: `/app/${module}/${e.slug}`,
                                     className: "btn btn-outline btn-sm",
                                     children: [
-                                      /* @__PURE__ */ jsx47(FiList, {}),
+                                      /* @__PURE__ */ jsx49(FiList, {}),
                                       " Open",
                                     ],
                                   }),
                                   can(user.role, e.key, "create") &&
-                                    /* @__PURE__ */ jsxs42(Link18, {
+                                    /* @__PURE__ */ jsxs44(Link19, {
                                       to: `/app/${module}/${e.slug}/new`,
                                       className: "btn btn-primary btn-sm",
                                       children: [
-                                        /* @__PURE__ */ jsx47(FiPlus7, {}),
+                                        /* @__PURE__ */ jsx49(FiPlus7, {}),
                                         " New form",
                                       ],
                                     }),
                                   can(user.role, e.key, "print") &&
-                                    /* @__PURE__ */ jsxs42("span", {
+                                    /* @__PURE__ */ jsxs44("span", {
                                       className: "pill pill-info",
                                       children: [
-                                        /* @__PURE__ */ jsx47(FiPrinter7, {}),
+                                        /* @__PURE__ */ jsx49(FiPrinter8, {}),
                                         " printable",
                                       ],
                                     }),
@@ -16887,61 +18613,61 @@ var init_DocumentsCenter = __esm({
 });
 
 // src/Pages/modules/Reports.jsx
-import { useMemo as useMemo19, useState as useState24 } from "react";
+import { useMemo as useMemo20, useState as useState24 } from "react";
 import {
   FiDownload as FiDownload4,
-  FiPrinter as FiPrinter8,
+  FiPrinter as FiPrinter9,
 } from "react-icons/fi";
 import {
-  Fragment as Fragment12,
-  jsx as jsx48,
-  jsxs as jsxs43,
+  Fragment as Fragment13,
+  jsx as jsx50,
+  jsxs as jsxs45,
 } from "react/jsx-runtime";
 function Reports() {
   const { user } = useAuth();
-  const { data: data2, loading } = useCollections(KEYS3);
+  const { data: data2, loading } = useCollections(KEYS4);
   const avail = REPORTS.filter((r) => can(user.role, r.entity, "view"));
   const [sel, setSel] = useState24(avail[0]?.key);
   const [from, setFrom] = useState24("");
   const [to, setTo] = useState24("");
   const rep = avail.find((r) => r.key === sel) || avail[0];
-  const rows = useMemo19(
+  const rows = useMemo20(
     () =>
       rep && !loading
-        ? rep.rows(Object.fromEntries(KEYS3.map((k) => [k, data2[k] || []])), {
+        ? rep.rows(Object.fromEntries(KEYS4.map((k) => [k, data2[k] || []])), {
             from,
             to,
           })
         : [],
     [rep, data2, loading, from, to],
   );
-  if (loading) return /* @__PURE__ */ jsx48(Loader, {});
+  if (loading) return /* @__PURE__ */ jsx50(Loader, {});
   if (!rep)
-    return /* @__PURE__ */ jsx48("p", {
+    return /* @__PURE__ */ jsx50("p", {
       className: "card p-6 text-sm text-ink-500",
       children: "No reports available for your role.",
     });
-  return /* @__PURE__ */ jsxs43("div", {
+  return /* @__PURE__ */ jsxs45("div", {
     className: "page-enter",
     children: [
-      /* @__PURE__ */ jsx48(PageHeader, {
+      /* @__PURE__ */ jsx50(PageHeader, {
         icon: "FiBarChart2",
         title: "Reports",
         subtitle: `${avail.length} reports available to you`,
       }),
-      /* @__PURE__ */ jsxs43("div", {
+      /* @__PURE__ */ jsxs45("div", {
         className: "grid gap-4 lg:grid-cols-[16rem_1fr]",
         children: [
-          /* @__PURE__ */ jsx48("nav", {
+          /* @__PURE__ */ jsx50("nav", {
             className: "no-print card h-fit p-2",
             children: avail.map((r) =>
-              /* @__PURE__ */ jsxs43(
+              /* @__PURE__ */ jsxs45(
                 "button",
                 {
                   onClick: () => setSel(r.key),
                   className: `flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-left text-sm font-medium transition-all duration-200 ${rep.key === r.key ? "bg-brand-600 text-white" : "text-ink-700 hover:translate-x-0.5 hover:bg-brand-50"}`,
                   children: [
-                    /* @__PURE__ */ jsx48(Icon, { name: r.icon, size: 16 }),
+                    /* @__PURE__ */ jsx50(Icon, { name: r.icon, size: 16 }),
                     r.label,
                   ],
                 },
@@ -16949,35 +18675,35 @@ function Reports() {
               ),
             ),
           }),
-          /* @__PURE__ */ jsxs43("div", {
+          /* @__PURE__ */ jsxs45("div", {
             className: "card min-w-0",
             children: [
-              /* @__PURE__ */ jsxs43("div", {
+              /* @__PURE__ */ jsxs45("div", {
                 className:
                   "no-print flex flex-wrap items-end gap-3 border-b border-ink-100 p-4",
                 children: [
-                  /* @__PURE__ */ jsxs43("h2", {
+                  /* @__PURE__ */ jsxs45("h2", {
                     className: "mr-auto font-display text-base font-extrabold",
                     children: [
                       rep.label,
                       " ",
-                      /* @__PURE__ */ jsxs43("span", {
+                      /* @__PURE__ */ jsxs45("span", {
                         className: "text-sm font-medium text-ink-400",
                         children: ["\xB7 ", rows.length, " row(s)"],
                       }),
                     ],
                   }),
                   rep.dated &&
-                    /* @__PURE__ */ jsxs43(Fragment12, {
+                    /* @__PURE__ */ jsxs45(Fragment13, {
                       children: [
-                        /* @__PURE__ */ jsxs43("label", {
+                        /* @__PURE__ */ jsxs45("label", {
                           className: "flex flex-col gap-1",
                           children: [
-                            /* @__PURE__ */ jsx48("span", {
+                            /* @__PURE__ */ jsx50("span", {
                               className: "label !mb-0",
                               children: "From",
                             }),
-                            /* @__PURE__ */ jsx48("input", {
+                            /* @__PURE__ */ jsx50("input", {
                               type: "date",
                               className: "input py-1.5",
                               value: from,
@@ -16985,14 +18711,14 @@ function Reports() {
                             }),
                           ],
                         }),
-                        /* @__PURE__ */ jsxs43("label", {
+                        /* @__PURE__ */ jsxs45("label", {
                           className: "flex flex-col gap-1",
                           children: [
-                            /* @__PURE__ */ jsx48("span", {
+                            /* @__PURE__ */ jsx50("span", {
                               className: "label !mb-0",
                               children: "To",
                             }),
-                            /* @__PURE__ */ jsx48("input", {
+                            /* @__PURE__ */ jsx50("input", {
                               type: "date",
                               className: "input py-1.5",
                               value: to,
@@ -17002,28 +18728,28 @@ function Reports() {
                         }),
                       ],
                     }),
-                  /* @__PURE__ */ jsxs43("button", {
+                  /* @__PURE__ */ jsxs45("button", {
                     className: "btn btn-outline",
                     onClick: () => exportCsv(rep.key, rep.cols, rows),
-                    children: [/* @__PURE__ */ jsx48(FiDownload4, {}), " CSV"],
+                    children: [/* @__PURE__ */ jsx50(FiDownload4, {}), " CSV"],
                   }),
-                  /* @__PURE__ */ jsxs43("button", {
+                  /* @__PURE__ */ jsxs45("button", {
                     className: "btn btn-outline",
                     onClick: () =>
                       exportXlsx(rep.key, rep.cols, rows, rep.label),
                     children: [
-                      /* @__PURE__ */ jsx48(FiDownload4, {}),
+                      /* @__PURE__ */ jsx50(FiDownload4, {}),
                       " Excel",
                     ],
                   }),
-                  /* @__PURE__ */ jsxs43("button", {
+                  /* @__PURE__ */ jsxs45("button", {
                     className: "btn btn-navy",
                     onClick: () => window.print(),
-                    children: [/* @__PURE__ */ jsx48(FiPrinter8, {}), " Print"],
+                    children: [/* @__PURE__ */ jsx50(FiPrinter9, {}), " Print"],
                   }),
                 ],
               }),
-              /* @__PURE__ */ jsxs43("p", {
+              /* @__PURE__ */ jsxs45("p", {
                 className: "print-only px-1 pb-2 text-xs font-bold",
                 children: [
                   rep.label,
@@ -17033,25 +18759,25 @@ function Reports() {
                 ],
               }),
               rows.length === 0
-                ? /* @__PURE__ */ jsx48(EmptyState, {
+                ? /* @__PURE__ */ jsx50(EmptyState, {
                     icon: "FiBarChart2",
                     title: "No data for this report",
                     text: "Change the date range or add records.",
                   })
-                : /* @__PURE__ */ jsx48("div", {
+                : /* @__PURE__ */ jsx50("div", {
                     className: "table-scroll",
-                    children: /* @__PURE__ */ jsxs43("table", {
+                    children: /* @__PURE__ */ jsxs45("table", {
                       className: "w-full min-w-max border-collapse",
                       children: [
-                        /* @__PURE__ */ jsx48("thead", {
-                          children: /* @__PURE__ */ jsxs43("tr", {
+                        /* @__PURE__ */ jsx50("thead", {
+                          children: /* @__PURE__ */ jsxs45("tr", {
                             children: [
-                              /* @__PURE__ */ jsx48("th", {
+                              /* @__PURE__ */ jsx50("th", {
                                 className: "th",
                                 children: "SL",
                               }),
                               rep.cols.map((c) =>
-                                /* @__PURE__ */ jsx48(
+                                /* @__PURE__ */ jsx50(
                                   "th",
                                   { className: "th", children: c },
                                   c,
@@ -17060,27 +18786,27 @@ function Reports() {
                             ],
                           }),
                         }),
-                        /* @__PURE__ */ jsx48("tbody", {
+                        /* @__PURE__ */ jsx50("tbody", {
                           children: rows.map((r, i) =>
-                            /* @__PURE__ */ jsxs43(
+                            /* @__PURE__ */ jsxs45(
                               "tr",
                               {
                                 className: "row-hover",
                                 children: [
-                                  /* @__PURE__ */ jsx48("td", {
+                                  /* @__PURE__ */ jsx50("td", {
                                     className: "td text-xs text-ink-400",
                                     children: i + 1,
                                   }),
                                   r.map((c, k) =>
-                                    /* @__PURE__ */ jsx48(
+                                    /* @__PURE__ */ jsx50(
                                       "td",
                                       {
                                         className: "td",
                                         children:
                                           c === void 0 || c === null || c === ""
-                                            ? /* @__PURE__ */ jsx48("span", {
+                                            ? /* @__PURE__ */ jsx50("span", {
                                                 className: "text-ink-300",
-                                                children: "\u2014",
+                                                children: " ",
                                               })
                                             : String(c),
                                       },
@@ -17103,7 +18829,7 @@ function Reports() {
     ],
   });
 }
-var KEYS3, inRange, nm, REPORTS;
+var KEYS4, inRange, nm, REPORTS;
 var init_Reports = __esm({
   "src/Pages/modules/Reports.jsx"() {
     init_define_import_meta_env();
@@ -17118,7 +18844,7 @@ var init_Reports = __esm({
     init_EmptyState();
     init_Icon();
     init_finance();
-    KEYS3 = [
+    KEYS4 = [
       "orders",
       "buyers",
       "suppliers",
@@ -17147,8 +18873,7 @@ var init_Reports = __esm({
     ];
     inRange = (d, { from, to }) =>
       (!from || String(d || "") >= from) && (!to || String(d || "") <= to);
-    nm = (list, id, k = "name") =>
-      list?.find((x) => x.id === id)?.[k] || "\u2014";
+    nm = (list, id, k = "name") => list?.find((x) => x.id === id)?.[k] || " ";
     REPORTS = [
       {
         key: "order",
@@ -17657,15 +19382,15 @@ var init_Reports = __esm({
 });
 
 // src/Pages/modules/FinancePages.jsx
-import { useMemo as useMemo20, useState as useState25 } from "react";
+import { useMemo as useMemo21, useState as useState25 } from "react";
 import {
   FiDownload as FiDownload5,
-  FiPrinter as FiPrinter9,
+  FiPrinter as FiPrinter10,
 } from "react-icons/fi";
 import {
-  Fragment as Fragment13,
-  jsx as jsx49,
-  jsxs as jsxs44,
+  Fragment as Fragment14,
+  jsx as jsx51,
+  jsxs as jsxs46,
 } from "react/jsx-runtime";
 function MonthlyTransactions() {
   const { d, loading } = useFin();
@@ -17674,7 +19399,7 @@ function MonthlyTransactions() {
   const [mo, setMo] = useState25(OPTIONS.months[now.getMonth()].value);
   const [q, setQ] = useState25("");
   const mi = OPTIONS.months.findIndex((m) => m.value === mo) + 1;
-  const rows = useMemo20(() => {
+  const rows = useMemo21(() => {
     const k = `${yr}-${String(mi).padStart(2, "0")}`;
     const days = {};
     [
@@ -17701,19 +19426,19 @@ function MonthlyTransactions() {
         (x) => !q || x.rem.join(" ").toLowerCase().includes(q.toLowerCase()),
       );
   }, [d, yr, mi, q]);
-  if (loading) return /* @__PURE__ */ jsx49(Loader, {});
+  if (loading) return /* @__PURE__ */ jsx51(Loader, {});
   const cr = rows.reduce((s, r) => s + r.cr, 0);
   const dr = rows.reduce((s, r) => s + r.dr, 0);
-  return /* @__PURE__ */ jsxs44("div", {
+  return /* @__PURE__ */ jsxs46("div", {
     className: "page-enter",
     children: [
-      /* @__PURE__ */ jsx49(PageHeader, {
+      /* @__PURE__ */ jsx51(PageHeader, {
         icon: "FiCalendar",
         title: "Monthly Transaction",
         subtitle: `Month of ${mo} ${yr}`,
-        actions: /* @__PURE__ */ jsxs44(Fragment13, {
+        actions: /* @__PURE__ */ jsxs46(Fragment14, {
           children: [
-            /* @__PURE__ */ jsxs44("button", {
+            /* @__PURE__ */ jsxs46("button", {
               className: "btn btn-outline",
               onClick: () =>
                 exportXlsx(
@@ -17721,34 +19446,34 @@ function MonthlyTransactions() {
                   ["Date", "Transactions", "Credit", "Debit", "Net"],
                   rows.map((r) => [r.date, r.n, r.cr, r.dr, r.cr - r.dr]),
                 ),
-              children: [/* @__PURE__ */ jsx49(FiDownload5, {}), " Excel"],
+              children: [/* @__PURE__ */ jsx51(FiDownload5, {}), " Excel"],
             }),
-            /* @__PURE__ */ jsxs44("button", {
+            /* @__PURE__ */ jsxs46("button", {
               className: "btn btn-outline",
               onClick: () => window.print(),
-              children: [/* @__PURE__ */ jsx49(FiPrinter9, {}), " Print"],
+              children: [/* @__PURE__ */ jsx51(FiPrinter10, {}), " Print"],
             }),
           ],
         }),
       }),
-      /* @__PURE__ */ jsxs44("div", {
+      /* @__PURE__ */ jsxs46("div", {
         className: "mb-5 grid gap-4 sm:grid-cols-3 stagger",
         children: [
-          /* @__PURE__ */ jsx49(StatCard, {
+          /* @__PURE__ */ jsx51(StatCard, {
             label: "Total amount",
             value: cr + dr,
             prefix: "$",
             icon: "FiLayers",
             tone: "navy",
           }),
-          /* @__PURE__ */ jsx49(StatCard, {
+          /* @__PURE__ */ jsx51(StatCard, {
             label: "Credit amount",
             value: cr,
             prefix: "$",
             icon: "FiArrowDownLeft",
             tone: "brand",
           }),
-          /* @__PURE__ */ jsx49(StatCard, {
+          /* @__PURE__ */ jsx51(StatCard, {
             label: "Debit amount",
             value: dr,
             prefix: "$",
@@ -17757,40 +19482,40 @@ function MonthlyTransactions() {
           }),
         ],
       }),
-      /* @__PURE__ */ jsxs44("div", {
+      /* @__PURE__ */ jsxs46("div", {
         className: "card",
         children: [
-          /* @__PURE__ */ jsxs44("div", {
+          /* @__PURE__ */ jsxs46("div", {
             className:
               "no-print flex flex-wrap items-end gap-3 border-b border-ink-100 p-4",
             children: [
-              /* @__PURE__ */ jsxs44("label", {
+              /* @__PURE__ */ jsxs46("label", {
                 className: "flex flex-col gap-1",
                 children: [
-                  /* @__PURE__ */ jsx49("span", {
+                  /* @__PURE__ */ jsx51("span", {
                     className: "label !mb-0",
                     children: "Year",
                   }),
-                  /* @__PURE__ */ jsx49("input", {
+                  /* @__PURE__ */ jsx51("input", {
                     className: "input w-28 py-1.5",
                     value: yr,
                     onChange: (e) => setYr(e.target.value),
                   }),
                 ],
               }),
-              /* @__PURE__ */ jsxs44("label", {
+              /* @__PURE__ */ jsxs46("label", {
                 className: "flex flex-col gap-1",
                 children: [
-                  /* @__PURE__ */ jsx49("span", {
+                  /* @__PURE__ */ jsx51("span", {
                     className: "label !mb-0",
                     children: "Month",
                   }),
-                  /* @__PURE__ */ jsx49("select", {
+                  /* @__PURE__ */ jsx51("select", {
                     className: "input w-40 py-1.5",
                     value: mo,
                     onChange: (e) => setMo(e.target.value),
                     children: OPTIONS.months.map((m) =>
-                      /* @__PURE__ */ jsx49(
+                      /* @__PURE__ */ jsx51(
                         "option",
                         { children: m.label },
                         m.value,
@@ -17799,14 +19524,14 @@ function MonthlyTransactions() {
                   }),
                 ],
               }),
-              /* @__PURE__ */ jsxs44("label", {
+              /* @__PURE__ */ jsxs46("label", {
                 className: "flex flex-col gap-1",
                 children: [
-                  /* @__PURE__ */ jsx49("span", {
+                  /* @__PURE__ */ jsx51("span", {
                     className: "label !mb-0",
                     children: "Search remarks",
                   }),
-                  /* @__PURE__ */ jsx49("input", {
+                  /* @__PURE__ */ jsx51("input", {
                     className: "input w-56 py-1.5",
                     value: q,
                     onChange: (e) => setQ(e.target.value),
@@ -17815,7 +19540,7 @@ function MonthlyTransactions() {
               }),
             ],
           }),
-          /* @__PURE__ */ jsx49(Table, {
+          /* @__PURE__ */ jsx51(Table, {
             head: [
               "Date",
               "Total Transaction",
@@ -17851,7 +19576,7 @@ function PartyLedger() {
   const { d, loading } = useFin();
   const [tab, setTab] = useState25("buyers");
   const [q, setQ] = useState25("");
-  if (loading) return /* @__PURE__ */ jsx49(Loader, {});
+  if (loading) return /* @__PURE__ */ jsx51(Loader, {});
   const p = partyTotals(d)[tab].filter(
     (x) => !q || x.name.toLowerCase().includes(q.toLowerCase()),
   );
@@ -17864,45 +19589,45 @@ function PartyLedger() {
     }),
     { bill: 0, pay: 0, adv: 0, due: 0 },
   );
-  return /* @__PURE__ */ jsxs44("div", {
+  return /* @__PURE__ */ jsxs46("div", {
     className: "page-enter",
     children: [
-      /* @__PURE__ */ jsx49(PageHeader, {
+      /* @__PURE__ */ jsx51(PageHeader, {
         icon: "FiBook",
         title:
           tab === "buyers" ? "Buyer Ledger Details" : "Supplier Ledger Details",
         subtitle: "Bills, payments, advances and dues per party.",
-        actions: /* @__PURE__ */ jsxs44("button", {
+        actions: /* @__PURE__ */ jsxs46("button", {
           className: "btn btn-outline",
           onClick: () => window.print(),
-          children: [/* @__PURE__ */ jsx49(FiPrinter9, {}), " Print"],
+          children: [/* @__PURE__ */ jsx51(FiPrinter10, {}), " Print"],
         }),
       }),
-      /* @__PURE__ */ jsxs44("div", {
+      /* @__PURE__ */ jsxs46("div", {
         className: "mb-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-4 stagger",
         children: [
-          /* @__PURE__ */ jsx49(StatCard, {
+          /* @__PURE__ */ jsx51(StatCard, {
             label: "Total bill",
             value: t.bill,
             prefix: "$",
             icon: "FiFileText",
             tone: "navy",
           }),
-          /* @__PURE__ */ jsx49(StatCard, {
+          /* @__PURE__ */ jsx51(StatCard, {
             label: "Total payment",
             value: t.pay,
             prefix: "$",
             icon: "FiCheckCircle",
             tone: "brand",
           }),
-          /* @__PURE__ */ jsx49(StatCard, {
+          /* @__PURE__ */ jsx51(StatCard, {
             label: "Advance amount",
             value: t.adv,
             prefix: "$",
             icon: "FiTrendingUp",
             tone: "teal",
           }),
-          /* @__PURE__ */ jsx49(StatCard, {
+          /* @__PURE__ */ jsx51(StatCard, {
             label: "Due amount",
             value: t.due,
             prefix: "$",
@@ -17911,14 +19636,14 @@ function PartyLedger() {
           }),
         ],
       }),
-      /* @__PURE__ */ jsxs44("div", {
+      /* @__PURE__ */ jsxs46("div", {
         className: "card",
         children: [
-          /* @__PURE__ */ jsxs44("div", {
+          /* @__PURE__ */ jsxs46("div", {
             className:
               "no-print flex flex-wrap items-center justify-between gap-3 border-b border-ink-100 px-4 pt-2",
             children: [
-              /* @__PURE__ */ jsx49(Tabs, {
+              /* @__PURE__ */ jsx51(Tabs, {
                 active: tab,
                 onChange: setTab,
                 tabs: [
@@ -17926,7 +19651,7 @@ function PartyLedger() {
                   { key: "suppliers", label: "Supplier" },
                 ],
               }),
-              /* @__PURE__ */ jsx49("input", {
+              /* @__PURE__ */ jsx51("input", {
                 className: "input mb-2 w-56 py-1.5",
                 placeholder: "Search party\u2026",
                 value: q,
@@ -17934,7 +19659,7 @@ function PartyLedger() {
               }),
             ],
           }),
-          /* @__PURE__ */ jsx49(Table, {
+          /* @__PURE__ */ jsx51(Table, {
             head: [
               "SL",
               "Party Name",
@@ -17948,8 +19673,8 @@ function PartyLedger() {
             right: [3, 4, 5, 6, 7],
             rows: p.map((x, i) => [
               i + 1,
-              /* @__PURE__ */ jsx49("b", { children: x.name }, "n"),
-              /* @__PURE__ */ jsx49(
+              /* @__PURE__ */ jsx51("b", { children: x.name }, "n"),
+              /* @__PURE__ */ jsx51(
                 Badge,
                 {
                   value: x.type,
@@ -17984,7 +19709,7 @@ function DailyCashbook() {
   const [from, setFrom] = useState25(todayIso().slice(0, 8) + "01");
   const [to, setTo] = useState25(todayIso());
   const [cashOnly, setCashOnly] = useState25(true);
-  const rows = useMemo20(
+  const rows = useMemo21(
     () =>
       [
         ...d.creditVouchers.map((v) => ({ ...v, t: "C" })),
@@ -17999,7 +19724,7 @@ function DailyCashbook() {
         .sort((a, b) => a.billDate.localeCompare(b.billDate)),
     [d, from, to, cashOnly],
   );
-  if (loading) return /* @__PURE__ */ jsx49(Loader, {});
+  if (loading) return /* @__PURE__ */ jsx51(Loader, {});
   const prev = cashBalance(d, from).balance;
   const cr = rows
     .filter((r) => r.t === "C")
@@ -18007,16 +19732,16 @@ function DailyCashbook() {
   const dr = rows
     .filter((r) => r.t === "D")
     .reduce((s, r) => s + num(r.amount), 0);
-  return /* @__PURE__ */ jsxs44("div", {
+  return /* @__PURE__ */ jsxs46("div", {
     className: "page-enter",
     children: [
-      /* @__PURE__ */ jsx49(PageHeader, {
+      /* @__PURE__ */ jsx51(PageHeader, {
         icon: "FiBookOpen",
         title: "Daily Cash Book",
         subtitle: "Receipts and payments with opening and closing balance.",
-        actions: /* @__PURE__ */ jsxs44(Fragment13, {
+        actions: /* @__PURE__ */ jsxs46(Fragment14, {
           children: [
-            /* @__PURE__ */ jsxs44("button", {
+            /* @__PURE__ */ jsxs46("button", {
               className: "btn btn-outline",
               onClick: () =>
                 exportXlsx(
@@ -18040,31 +19765,31 @@ function DailyCashbook() {
                     r.remarks,
                   ]),
                 ),
-              children: [/* @__PURE__ */ jsx49(FiDownload5, {}), " Excel"],
+              children: [/* @__PURE__ */ jsx51(FiDownload5, {}), " Excel"],
             }),
-            /* @__PURE__ */ jsxs44("button", {
+            /* @__PURE__ */ jsxs46("button", {
               className: "btn btn-outline",
               onClick: () => window.print(),
-              children: [/* @__PURE__ */ jsx49(FiPrinter9, {}), " Print"],
+              children: [/* @__PURE__ */ jsx51(FiPrinter10, {}), " Print"],
             }),
           ],
         }),
       }),
-      /* @__PURE__ */ jsxs44("div", {
+      /* @__PURE__ */ jsxs46("div", {
         className: "card",
         children: [
-          /* @__PURE__ */ jsxs44("div", {
+          /* @__PURE__ */ jsxs46("div", {
             className:
               "no-print flex flex-wrap items-end gap-3 border-b border-ink-100 p-4",
             children: [
-              /* @__PURE__ */ jsxs44("label", {
+              /* @__PURE__ */ jsxs46("label", {
                 className: "flex flex-col gap-1",
                 children: [
-                  /* @__PURE__ */ jsx49("span", {
+                  /* @__PURE__ */ jsx51("span", {
                     className: "label !mb-0",
                     children: "From",
                   }),
-                  /* @__PURE__ */ jsx49("input", {
+                  /* @__PURE__ */ jsx51("input", {
                     type: "date",
                     className: "input py-1.5",
                     value: from,
@@ -18072,14 +19797,14 @@ function DailyCashbook() {
                   }),
                 ],
               }),
-              /* @__PURE__ */ jsxs44("label", {
+              /* @__PURE__ */ jsxs46("label", {
                 className: "flex flex-col gap-1",
                 children: [
-                  /* @__PURE__ */ jsx49("span", {
+                  /* @__PURE__ */ jsx51("span", {
                     className: "label !mb-0",
                     children: "To",
                   }),
-                  /* @__PURE__ */ jsx49("input", {
+                  /* @__PURE__ */ jsx51("input", {
                     type: "date",
                     className: "input py-1.5",
                     value: to,
@@ -18087,10 +19812,10 @@ function DailyCashbook() {
                   }),
                 ],
               }),
-              /* @__PURE__ */ jsxs44("label", {
+              /* @__PURE__ */ jsxs46("label", {
                 className: "flex items-center gap-2 pb-2 text-sm",
                 children: [
-                  /* @__PURE__ */ jsx49("input", {
+                  /* @__PURE__ */ jsx51("input", {
                     type: "checkbox",
                     checked: cashOnly,
                     onChange: (e) => setCashOnly(e.target.checked),
@@ -18101,7 +19826,7 @@ function DailyCashbook() {
               }),
             ],
           }),
-          /* @__PURE__ */ jsx49(Table, {
+          /* @__PURE__ */ jsx51(Table, {
             head: [
               "SL",
               "Date",
@@ -18127,7 +19852,7 @@ function DailyCashbook() {
             ]),
             foot: ["", "", "", "", "Total", fmtMoney(cr), "", fmtMoney(dr), ""],
           }),
-          /* @__PURE__ */ jsxs44("div", {
+          /* @__PURE__ */ jsxs46("div", {
             className: "ml-auto max-w-xs space-y-1 p-4 text-sm",
             children: [
               [
@@ -18136,27 +19861,27 @@ function DailyCashbook() {
                 ["Sub Total", prev + cr],
                 ["Total Expenses", dr],
               ].map(([k, v]) =>
-                /* @__PURE__ */ jsxs44(
+                /* @__PURE__ */ jsxs46(
                   "p",
                   {
                     className: "flex justify-between",
                     children: [
-                      /* @__PURE__ */ jsx49("span", {
+                      /* @__PURE__ */ jsx51("span", {
                         className: "text-ink-500",
                         children: k,
                       }),
-                      /* @__PURE__ */ jsx49("b", { children: fmtMoney(v) }),
+                      /* @__PURE__ */ jsx51("b", { children: fmtMoney(v) }),
                     ],
                   },
                   k,
                 ),
               ),
-              /* @__PURE__ */ jsxs44("p", {
+              /* @__PURE__ */ jsxs46("p", {
                 className:
                   "flex justify-between border-t border-ink-200 pt-1 text-base font-extrabold text-brand-700",
                 children: [
-                  /* @__PURE__ */ jsx49("span", { children: "Cash In Hand" }),
-                  /* @__PURE__ */ jsx49("span", {
+                  /* @__PURE__ */ jsx51("span", { children: "Cash In Hand" }),
+                  /* @__PURE__ */ jsx51("span", {
                     children: fmtMoney(prev + cr - dr),
                   }),
                 ],
@@ -18171,7 +19896,7 @@ function DailyCashbook() {
 function PartyDue() {
   const { d, loading } = useFin();
   const [tab, setTab] = useState25("buyers");
-  if (loading) return /* @__PURE__ */ jsx49(Loader, {});
+  if (loading) return /* @__PURE__ */ jsx51(Loader, {});
   const p = partyTotals(d);
   const list = p[tab] || [];
   const vouchers = tab === "credit" ? d.creditVouchers : d.debitVouchers;
@@ -18184,10 +19909,10 @@ function PartyDue() {
     }),
     { bill: 0, pay: 0, adv: 0, due: 0 },
   );
-  return /* @__PURE__ */ jsxs44("div", {
+  return /* @__PURE__ */ jsxs46("div", {
     className: "page-enter",
     children: [
-      /* @__PURE__ */ jsx49(PageHeader, {
+      /* @__PURE__ */ jsx51(PageHeader, {
         icon: "FiAlertCircle",
         title:
           tab === "buyers"
@@ -18197,38 +19922,38 @@ function PartyDue() {
               : tab === "credit"
                 ? "Credit Vouchers"
                 : "Debit Vouchers",
-        actions: /* @__PURE__ */ jsxs44("button", {
+        actions: /* @__PURE__ */ jsxs46("button", {
           className: "btn btn-outline",
           onClick: () => window.print(),
-          children: [/* @__PURE__ */ jsx49(FiPrinter9, {}), " Print"],
+          children: [/* @__PURE__ */ jsx51(FiPrinter10, {}), " Print"],
         }),
       }),
       (tab === "buyers" || tab === "suppliers") &&
-        /* @__PURE__ */ jsxs44("div", {
+        /* @__PURE__ */ jsxs46("div", {
           className: "mb-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-4 stagger",
           children: [
-            /* @__PURE__ */ jsx49(StatCard, {
+            /* @__PURE__ */ jsx51(StatCard, {
               label: "Total bill",
               value: t.bill,
               prefix: "$",
               icon: "FiFileText",
               tone: "navy",
             }),
-            /* @__PURE__ */ jsx49(StatCard, {
+            /* @__PURE__ */ jsx51(StatCard, {
               label: "Advance amount",
               value: t.adv,
               prefix: "$",
               icon: "FiTrendingUp",
               tone: "teal",
             }),
-            /* @__PURE__ */ jsx49(StatCard, {
+            /* @__PURE__ */ jsx51(StatCard, {
               label: "Pay amount",
               value: t.pay,
               prefix: "$",
               icon: "FiCheckCircle",
               tone: "brand",
             }),
-            /* @__PURE__ */ jsx49(StatCard, {
+            /* @__PURE__ */ jsx51(StatCard, {
               label: "Due amount",
               value: t.due,
               prefix: "$",
@@ -18237,12 +19962,12 @@ function PartyDue() {
             }),
           ],
         }),
-      /* @__PURE__ */ jsxs44("div", {
+      /* @__PURE__ */ jsxs46("div", {
         className: "card",
         children: [
-          /* @__PURE__ */ jsx49("div", {
+          /* @__PURE__ */ jsx51("div", {
             className: "no-print px-4 pt-2",
-            children: /* @__PURE__ */ jsx49(Tabs, {
+            children: /* @__PURE__ */ jsx51(Tabs, {
               active: tab,
               onChange: setTab,
               tabs: [
@@ -18254,7 +19979,7 @@ function PartyDue() {
             }),
           }),
           tab === "buyers" || tab === "suppliers"
-            ? /* @__PURE__ */ jsx49(Table, {
+            ? /* @__PURE__ */ jsx51(Table, {
                 head: [
                   "SL",
                   "Party Name",
@@ -18267,12 +19992,12 @@ function PartyDue() {
                 right: [3, 4, 5, 6],
                 rows: list.map((x, i) => [
                   i + 1,
-                  /* @__PURE__ */ jsx49("b", { children: x.name }, "n"),
+                  /* @__PURE__ */ jsx51("b", { children: x.name }, "n"),
                   x.phone,
                   fmtMoney(x.totalBill),
                   fmtMoney(x.advance),
                   fmtMoney(x.pay),
-                  /* @__PURE__ */ jsx49(
+                  /* @__PURE__ */ jsx51(
                     "b",
                     {
                       className: x.due > 0 ? "text-rose-600" : "",
@@ -18292,8 +20017,8 @@ function PartyDue() {
                 ],
               })
             : vouchers.length === 0
-              ? /* @__PURE__ */ jsx49(EmptyState, { title: "No vouchers" })
-              : /* @__PURE__ */ jsx49(Table, {
+              ? /* @__PURE__ */ jsx51(EmptyState, { title: "No vouchers" })
+              : /* @__PURE__ */ jsx51(Table, {
                   head: [
                     "SL",
                     "Bill No",
@@ -18327,7 +20052,7 @@ function LossProfit() {
   const [yr, setYr] = useState25(
     String(/* @__PURE__ */ new Date().getFullYear()),
   );
-  if (loading) return /* @__PURE__ */ jsx49(Loader, {});
+  if (loading) return /* @__PURE__ */ jsx51(Loader, {});
   const m = profitMatrix(d, yr);
   const sum2 = (a) => a.reduce((s, v) => s + v, 0);
   const rowDefs = [
@@ -18356,55 +20081,55 @@ function LossProfit() {
       inc[k][Number(String(v.billDate).slice(5, 7)) - 1] += num(v.amount);
     });
   const matrix = (rows, totalLabel) =>
-    /* @__PURE__ */ jsx49("div", {
+    /* @__PURE__ */ jsx51("div", {
       className: "table-scroll",
-      children: /* @__PURE__ */ jsxs44("table", {
+      children: /* @__PURE__ */ jsxs46("table", {
         className: "w-full min-w-max border-collapse",
         children: [
-          /* @__PURE__ */ jsx49("thead", {
-            children: /* @__PURE__ */ jsxs44("tr", {
+          /* @__PURE__ */ jsx51("thead", {
+            children: /* @__PURE__ */ jsxs46("tr", {
               children: [
-                /* @__PURE__ */ jsx49("th", {
+                /* @__PURE__ */ jsx51("th", {
                   className: "th",
                   children: "Category",
                 }),
                 MONTHS2.map((x) =>
-                  /* @__PURE__ */ jsx49(
+                  /* @__PURE__ */ jsx51(
                     "th",
                     { className: "th text-right", children: x },
                     x,
                   ),
                 ),
-                /* @__PURE__ */ jsx49("th", {
+                /* @__PURE__ */ jsx51("th", {
                   className: "th text-right",
                   children: "Total",
                 }),
               ],
             }),
           }),
-          /* @__PURE__ */ jsxs44("tbody", {
+          /* @__PURE__ */ jsxs46("tbody", {
             children: [
               rows.map(([k, a]) =>
-                /* @__PURE__ */ jsxs44(
+                /* @__PURE__ */ jsxs46(
                   "tr",
                   {
                     className: "row-hover",
                     children: [
-                      /* @__PURE__ */ jsx49("td", {
+                      /* @__PURE__ */ jsx51("td", {
                         className: "td font-semibold",
                         children: k,
                       }),
                       a.map((v, i) =>
-                        /* @__PURE__ */ jsx49(
+                        /* @__PURE__ */ jsx51(
                           "td",
                           {
                             className: "td text-right tabular-nums",
-                            children: v ? fmtNum(v, 0) : "\u2014",
+                            children: v ? fmtNum(v, 0) : " ",
                           },
                           i,
                         ),
                       ),
-                      /* @__PURE__ */ jsx49("td", {
+                      /* @__PURE__ */ jsx51("td", {
                         className: "td text-right font-bold",
                         children: fmtNum(sum2(a), 0),
                       }),
@@ -18413,15 +20138,15 @@ function LossProfit() {
                   k,
                 ),
               ),
-              /* @__PURE__ */ jsxs44("tr", {
+              /* @__PURE__ */ jsxs46("tr", {
                 className: "bg-accent-100",
                 children: [
-                  /* @__PURE__ */ jsx49("td", {
+                  /* @__PURE__ */ jsx51("td", {
                     className: "px-3 py-2 text-sm font-bold",
                     children: totalLabel,
                   }),
                   MONTHS2.map((_, i) =>
-                    /* @__PURE__ */ jsx49(
+                    /* @__PURE__ */ jsx51(
                       "td",
                       {
                         className: "px-3 py-2 text-right text-sm font-bold",
@@ -18433,7 +20158,7 @@ function LossProfit() {
                       i,
                     ),
                   ),
-                  /* @__PURE__ */ jsx49("td", {
+                  /* @__PURE__ */ jsx51("td", {
                     className: "px-3 py-2 text-right text-sm font-extrabold",
                     children: fmtNum(
                       rows.reduce((s, [, a]) => s + sum2(a), 0),
@@ -18447,44 +20172,44 @@ function LossProfit() {
         ],
       }),
     });
-  return /* @__PURE__ */ jsxs44("div", {
+  return /* @__PURE__ */ jsxs46("div", {
     className: "page-enter",
     children: [
-      /* @__PURE__ */ jsx49(PageHeader, {
+      /* @__PURE__ */ jsx51(PageHeader, {
         icon: "FiTrendingUp",
         title: "Loss / Profit",
         subtitle: `Financial year ${yr}`,
-        actions: /* @__PURE__ */ jsxs44("button", {
+        actions: /* @__PURE__ */ jsxs46("button", {
           className: "btn btn-outline",
           onClick: () => window.print(),
-          children: [/* @__PURE__ */ jsx49(FiPrinter9, {}), " Print"],
+          children: [/* @__PURE__ */ jsx51(FiPrinter10, {}), " Print"],
         }),
       }),
-      /* @__PURE__ */ jsxs44("div", {
+      /* @__PURE__ */ jsxs46("div", {
         className: "mb-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-4 stagger",
         children: [
-          /* @__PURE__ */ jsx49(StatCard, {
+          /* @__PURE__ */ jsx51(StatCard, {
             label: "Total sale (shipped)",
             value: sum2(m.sale),
             prefix: "$",
             icon: "FiShoppingCart",
             tone: "navy",
           }),
-          /* @__PURE__ */ jsx49(StatCard, {
+          /* @__PURE__ */ jsx51(StatCard, {
             label: "Total expense",
             value: sum2(m.totalExp),
             prefix: "$",
             icon: "FiTrendingDown",
             tone: "accent",
           }),
-          /* @__PURE__ */ jsx49(StatCard, {
+          /* @__PURE__ */ jsx51(StatCard, {
             label: "Total profit",
             value: Math.max(0, sum2(m.net)),
             prefix: "$",
             icon: "FiTrendingUp",
             tone: "brand",
           }),
-          /* @__PURE__ */ jsx49(StatCard, {
+          /* @__PURE__ */ jsx51(StatCard, {
             label: "Total loss",
             value: Math.max(0, -sum2(m.net)),
             prefix: "$",
@@ -18493,14 +20218,14 @@ function LossProfit() {
           }),
         ],
       }),
-      /* @__PURE__ */ jsxs44("div", {
+      /* @__PURE__ */ jsxs46("div", {
         className: "card",
         children: [
-          /* @__PURE__ */ jsxs44("div", {
+          /* @__PURE__ */ jsxs46("div", {
             className:
               "no-print flex flex-wrap items-center justify-between gap-3 px-4 pt-2",
             children: [
-              /* @__PURE__ */ jsx49(Tabs, {
+              /* @__PURE__ */ jsx51(Tabs, {
                 active: tab,
                 onChange: setTab,
                 tabs: [
@@ -18509,12 +20234,12 @@ function LossProfit() {
                   { key: "inc", label: "Income List" },
                 ],
               }),
-              /* @__PURE__ */ jsxs44("label", {
+              /* @__PURE__ */ jsxs46("label", {
                 className: "flex items-center gap-2 pb-2 text-sm",
                 children: [
                   "Year",
                   " ",
-                  /* @__PURE__ */ jsx49("input", {
+                  /* @__PURE__ */ jsx51("input", {
                     className: "input w-24 py-1.5",
                     value: yr,
                     onChange: (e) => setYr(e.target.value),
@@ -18523,7 +20248,7 @@ function LossProfit() {
               }),
             ],
           }),
-          /* @__PURE__ */ jsx49("div", {
+          /* @__PURE__ */ jsx51("div", {
             className: "p-4",
             children:
               tab === "lp"
@@ -18540,7 +20265,7 @@ function LossProfit() {
     ],
   });
 }
-var KEYS4, useFin, Table;
+var KEYS5, useFin, Table;
 var init_FinancePages = __esm({
   "src/Pages/modules/FinancePages.jsx"() {
     init_define_import_meta_env();
@@ -18556,7 +20281,7 @@ var init_FinancePages = __esm({
     init_EmptyState();
     init_Badge();
     init_finance();
-    KEYS4 = [
+    KEYS5 = [
       "buyers",
       "suppliers",
       "orders",
@@ -18573,22 +20298,22 @@ var init_FinancePages = __esm({
       "expenseCategories",
     ];
     useFin = () => {
-      const { data: data2, loading } = useCollections(KEYS4);
+      const { data: data2, loading } = useCollections(KEYS5);
       return {
-        d: Object.fromEntries(KEYS4.map((k) => [k, data2[k] || []])),
+        d: Object.fromEntries(KEYS5.map((k) => [k, data2[k] || []])),
         loading,
       };
     };
     Table = ({ head, rows, foot, right = [] }) =>
-      /* @__PURE__ */ jsx49("div", {
+      /* @__PURE__ */ jsx51("div", {
         className: "table-scroll",
-        children: /* @__PURE__ */ jsxs44("table", {
+        children: /* @__PURE__ */ jsxs46("table", {
           className: "w-full min-w-max border-collapse",
           children: [
-            /* @__PURE__ */ jsx49("thead", {
-              children: /* @__PURE__ */ jsx49("tr", {
+            /* @__PURE__ */ jsx51("thead", {
+              children: /* @__PURE__ */ jsx51("tr", {
                 children: head.map((h) =>
-                  /* @__PURE__ */ jsx49(
+                  /* @__PURE__ */ jsx51(
                     "th",
                     { className: "th", children: h },
                     h,
@@ -18596,27 +20321,27 @@ var init_FinancePages = __esm({
                 ),
               }),
             }),
-            /* @__PURE__ */ jsxs44("tbody", {
+            /* @__PURE__ */ jsxs46("tbody", {
               children: [
                 rows.length === 0 &&
-                  /* @__PURE__ */ jsx49("tr", {
-                    children: /* @__PURE__ */ jsx49("td", {
+                  /* @__PURE__ */ jsx51("tr", {
+                    children: /* @__PURE__ */ jsx51("td", {
                       colSpan: head.length,
                       className: "px-4 py-10 text-center text-sm text-ink-400",
                       children: "No records.",
                     }),
                   }),
                 rows.map((r, i) =>
-                  /* @__PURE__ */ jsx49(
+                  /* @__PURE__ */ jsx51(
                     "tr",
                     {
                       className: "row-hover",
                       children: r.map((c, k) =>
-                        /* @__PURE__ */ jsx49(
+                        /* @__PURE__ */ jsx51(
                           "td",
                           {
                             className: `td ${right.includes(k) ? "text-right tabular-nums" : ""}`,
-                            children: c ?? "\u2014",
+                            children: c ?? " ",
                           },
                           k,
                         ),
@@ -18628,15 +20353,15 @@ var init_FinancePages = __esm({
               ],
             }),
             foot &&
-              /* @__PURE__ */ jsx49("tfoot", {
-                children: /* @__PURE__ */ jsx49("tr", {
+              /* @__PURE__ */ jsx51("tfoot", {
+                children: /* @__PURE__ */ jsx51("tr", {
                   className: "bg-brand-50/70",
                   children: foot.map((c, k) =>
-                    /* @__PURE__ */ jsx49(
+                    /* @__PURE__ */ jsx51(
                       "td",
                       {
                         className: `px-3 py-2 text-sm font-bold text-brand-800 ${right.includes(k) ? "text-right" : ""}`,
-                        children: c === "" || c == null ? "\u2014" : c,
+                        children: c === "" || c == null ? " " : c,
                       },
                       k,
                     ),
@@ -18652,10 +20377,10 @@ var init_FinancePages = __esm({
 // src/Pages/modules/AdminPages.jsx
 import {
   useEffect as useEffect18,
-  useMemo as useMemo21,
+  useMemo as useMemo22,
   useState as useState26,
 } from "react";
-import { Link as Link19 } from "react-router-dom";
+import { Link as Link20 } from "react-router-dom";
 import {
   FiCheck as FiCheck4,
   FiTrash2 as FiTrash24,
@@ -18666,9 +20391,9 @@ import {
   FiSave as FiSave2,
 } from "react-icons/fi";
 import {
-  Fragment as Fragment14,
-  jsx as jsx50,
-  jsxs as jsxs45,
+  Fragment as Fragment15,
+  jsx as jsx52,
+  jsxs as jsxs47,
 } from "react/jsx-runtime";
 function NotificationsPage() {
   const { items, markRead, markAllRead, clearAll, unread } = useNotifications();
@@ -18682,79 +20407,80 @@ function NotificationsPage() {
       (!type || n2.type === type) &&
       (!only || !(n2.readBy || []).includes(user.id)),
   );
-  return /* @__PURE__ */ jsxs45("div", {
+  return /* @__PURE__ */ jsxs47("div", {
     className: "page-enter",
     children: [
-      /* @__PURE__ */ jsx50(PageHeader, {
+      /* @__PURE__ */ jsx52(PageHeader, {
         icon: "FiBell",
         title: "Notifications",
         subtitle: `${unread} unread \xB7 ${items.length} total`,
-        actions: /* @__PURE__ */ jsxs45(Fragment14, {
+        actions: /* @__PURE__ */ jsxs47(Fragment15, {
           children: [
-            /* @__PURE__ */ jsxs45("button", {
+            /* @__PURE__ */ jsxs47("button", {
               className: "btn btn-outline",
               onClick: markAllRead,
-              children: [/* @__PURE__ */ jsx50(FiCheck4, {}), " Mark all read"],
+              children: [/* @__PURE__ */ jsx52(FiCheck4, {}), " Mark all read"],
             }),
-            /* @__PURE__ */ jsxs45("button", {
+            /* @__PURE__ */ jsxs47("button", {
               className: "btn btn-outline text-rose-600",
               onClick: () => setConfirm(true),
-              children: [/* @__PURE__ */ jsx50(FiTrash24, {}), " Clear all"],
+              children: [/* @__PURE__ */ jsx52(FiTrash24, {}), " Clear all"],
             }),
           ],
         }),
       }),
-      /* @__PURE__ */ jsxs45("div", {
+      /* @__PURE__ */ jsxs47("div", {
         className: "card",
         children: [
-          /* @__PURE__ */ jsxs45("div", {
+          /* @__PURE__ */ jsxs47("div", {
             className:
               "flex flex-wrap items-center gap-3 border-b border-ink-100 p-4",
             children: [
-              /* @__PURE__ */ jsxs45("select", {
+              /* @__PURE__ */ jsxs47("select", {
                 className: "input w-44 py-1.5",
                 value: type,
                 onChange: (e) => setType(e.target.value),
                 children: [
-                  /* @__PURE__ */ jsx50("option", {
+                  /* @__PURE__ */ jsx52("option", {
                     value: "",
                     children: "All types",
                   }),
                   ["info", "success", "warning", "change", "error"].map((t) =>
-                    /* @__PURE__ */ jsx50("option", { children: t }, t),
+                    /* @__PURE__ */ jsx52("option", { children: t }, t),
                   ),
                 ],
               }),
-              /* @__PURE__ */ jsxs45("label", {
+              /* @__PURE__ */ jsxs47("label", {
                 className: "flex items-center gap-2 text-sm",
                 children: [
-                  /* @__PURE__ */ jsx50("input", {
+                  /* @__PURE__ */ jsx52("input", {
                     type: "checkbox",
                     checked: only,
                     onChange: (e) => setOnly(e.target.checked),
                   }),
-                  " Unread only",
+                  " ",
+                  "Unread only",
                 ],
               }),
             ],
           }),
           view.length === 0
-            ? /* @__PURE__ */ jsx50(EmptyState, {
+            ? /* @__PURE__ */ jsx52(EmptyState, {
                 icon: "FiBell",
                 title: "No notifications",
               })
-            : /* @__PURE__ */ jsx50("ul", {
+            : /* @__PURE__ */ jsx52("ul", {
                 className: "divide-y divide-ink-50",
                 children: view.map((n2) => {
                   const isNew = !(n2.readBy || []).includes(user.id);
-                  return /* @__PURE__ */ jsx50(
+                  return /* @__PURE__ */ jsx52(
                     "li",
                     {
                       className: "animate-fade-in",
-                      children: /* @__PURE__ */ jsxs45("div", {
+                      children: /* @__PURE__ */ jsxs47("div", {
                         className: `flex items-start gap-3 px-4 py-3 ${isNew ? "bg-brand-50/40" : ""}`,
                         children: [
-                          /* @__PURE__ */ jsx50(Badge, {
+                          /* @__PURE__ */ jsx52(Badge, {
                             value: n2.type,
                             tone: {
                               success: "success",
@@ -18764,19 +20490,19 @@ function NotificationsPage() {
                               info: "neutral",
                             }[n2.type],
                           }),
-                          /* @__PURE__ */ jsxs45("div", {
+                          /* @__PURE__ */ jsxs47("div", {
                             className: "min-w-0 flex-1",
                             children: [
-                              /* @__PURE__ */ jsx50("p", {
+                              /* @__PURE__ */ jsx52("p", {
                                 className: "text-sm font-bold text-ink-900",
                                 children: n2.title,
                               }),
-                              /* @__PURE__ */ jsx50("p", {
+                              /* @__PURE__ */ jsx52("p", {
                                 className: "text-sm text-ink-600",
                                 children: n2.message,
                               }),
                               n2.changes?.length > 0 &&
-                                /* @__PURE__ */ jsxs45("button", {
+                                /* @__PURE__ */ jsxs47("button", {
                                   className:
                                     "mt-1 text-xs font-semibold text-brand-700 hover:underline",
                                   onClick: () =>
@@ -18785,48 +20511,49 @@ function NotificationsPage() {
                                     open === n2.id ? "Hide" : "Show",
                                     " ",
                                     n2.changes.length,
-                                    " change(s) \u2014 was \u2192 now",
+                                    " ",
+                                    "change(s) was \u2192 now",
                                   ],
                                 }),
                               open === n2.id &&
-                                /* @__PURE__ */ jsxs45("table", {
+                                /* @__PURE__ */ jsxs47("table", {
                                   className:
                                     "mt-2 w-full max-w-xl animate-fade-in border-collapse text-xs",
                                   children: [
-                                    /* @__PURE__ */ jsx50("thead", {
-                                      children: /* @__PURE__ */ jsxs45("tr", {
+                                    /* @__PURE__ */ jsx52("thead", {
+                                      children: /* @__PURE__ */ jsxs47("tr", {
                                         children: [
-                                          /* @__PURE__ */ jsx50("th", {
+                                          /* @__PURE__ */ jsx52("th", {
                                             className: "th",
                                             children: "Field",
                                           }),
-                                          /* @__PURE__ */ jsx50("th", {
+                                          /* @__PURE__ */ jsx52("th", {
                                             className: "th",
                                             children: "Was",
                                           }),
-                                          /* @__PURE__ */ jsx50("th", {
+                                          /* @__PURE__ */ jsx52("th", {
                                             className: "th",
                                             children: "Now",
                                           }),
                                         ],
                                       }),
                                     }),
-                                    /* @__PURE__ */ jsx50("tbody", {
+                                    /* @__PURE__ */ jsx52("tbody", {
                                       children: n2.changes.map((c, i) =>
-                                        /* @__PURE__ */ jsxs45(
+                                        /* @__PURE__ */ jsxs47(
                                           "tr",
                                           {
                                             children: [
-                                              /* @__PURE__ */ jsx50("td", {
+                                              /* @__PURE__ */ jsx52("td", {
                                                 className: "td font-semibold",
                                                 children: c.label,
                                               }),
-                                              /* @__PURE__ */ jsx50("td", {
+                                              /* @__PURE__ */ jsx52("td", {
                                                 className:
                                                   "td text-rose-700 line-through",
                                                 children: c.from,
                                               }),
-                                              /* @__PURE__ */ jsx50("td", {
+                                              /* @__PURE__ */ jsx52("td", {
                                                 className:
                                                   "td font-semibold text-brand-700",
                                                 children: c.to,
@@ -18839,24 +20566,24 @@ function NotificationsPage() {
                                     }),
                                   ],
                                 }),
-                              /* @__PURE__ */ jsx50("p", {
+                              /* @__PURE__ */ jsx52("p", {
                                 className: "mt-1 text-[11px] text-ink-400",
                                 children: fmtDateTime(n2.createdAt),
                               }),
                             ],
                           }),
-                          /* @__PURE__ */ jsxs45("div", {
+                          /* @__PURE__ */ jsxs47("div", {
                             className: "flex shrink-0 gap-1",
                             children: [
                               n2.link &&
-                                /* @__PURE__ */ jsx50(Link19, {
+                                /* @__PURE__ */ jsx52(Link20, {
                                   to: n2.link,
                                   className: "btn btn-outline btn-sm",
                                   onClick: () => markRead(n2.id),
                                   children: "Open",
                                 }),
                               isNew &&
-                                /* @__PURE__ */ jsx50("button", {
+                                /* @__PURE__ */ jsx52("button", {
                                   className: "btn btn-ghost btn-sm",
                                   onClick: () => markRead(n2.id),
                                   children: "Read",
@@ -18872,7 +20599,7 @@ function NotificationsPage() {
               }),
         ],
       }),
-      /* @__PURE__ */ jsx50(ConfirmDialog, {
+      /* @__PURE__ */ jsx52(ConfirmDialog, {
         open: confirm,
         title: "Clear all notifications?",
         message: "This removes the notifications from your list.",
@@ -18909,38 +20636,38 @@ function ActivityLogPage() {
           .toLowerCase()
           .includes(q.toLowerCase())),
   );
-  return /* @__PURE__ */ jsxs45("div", {
+  return /* @__PURE__ */ jsxs47("div", {
     className: "page-enter",
     children: [
-      /* @__PURE__ */ jsx50(PageHeader, {
+      /* @__PURE__ */ jsx52(PageHeader, {
         icon: "FiActivity",
         title: "Activity & Change Log",
         subtitle:
           "Who created, changed or deleted each record, with the old and new value of every changed field.",
       }),
-      /* @__PURE__ */ jsxs45("div", {
+      /* @__PURE__ */ jsxs47("div", {
         className: "card",
         children: [
-          /* @__PURE__ */ jsxs45("div", {
+          /* @__PURE__ */ jsxs47("div", {
             className: "flex flex-wrap gap-3 border-b border-ink-100 p-4",
             children: [
-              /* @__PURE__ */ jsx50(SearchInput, {
+              /* @__PURE__ */ jsx52(SearchInput, {
                 className: "w-64",
                 value: q,
                 onChange: setQ,
                 placeholder: "Search user, record\u2026",
               }),
-              /* @__PURE__ */ jsxs45("select", {
+              /* @__PURE__ */ jsxs47("select", {
                 className: "input w-48 py-1.5",
                 value: ent,
                 onChange: (e) => setEnt(e.target.value),
                 children: [
-                  /* @__PURE__ */ jsx50("option", {
+                  /* @__PURE__ */ jsx52("option", {
                     value: "",
                     children: "All forms",
                   }),
                   ENTITIES.map((e) =>
-                    /* @__PURE__ */ jsx50(
+                    /* @__PURE__ */ jsx52(
                       "option",
                       { value: e.key, children: e.plural },
                       e.key,
@@ -18948,34 +20675,34 @@ function ActivityLogPage() {
                   ),
                 ],
               }),
-              /* @__PURE__ */ jsxs45("select", {
+              /* @__PURE__ */ jsxs47("select", {
                 className: "input w-40 py-1.5",
                 value: act,
                 onChange: (e) => setAct(e.target.value),
                 children: [
-                  /* @__PURE__ */ jsx50("option", {
+                  /* @__PURE__ */ jsx52("option", {
                     value: "",
                     children: "All actions",
                   }),
                   ["created", "updated", "deleted", "synchronised"].map((a) =>
-                    /* @__PURE__ */ jsx50("option", { children: a }, a),
+                    /* @__PURE__ */ jsx52("option", { children: a }, a),
                   ),
                 ],
               }),
             ],
           }),
           view.length === 0
-            ? /* @__PURE__ */ jsx50(EmptyState, {
+            ? /* @__PURE__ */ jsx52(EmptyState, {
                 icon: "FiActivity",
                 title: "No activity",
               })
-            : /* @__PURE__ */ jsx50("div", {
+            : /* @__PURE__ */ jsx52("div", {
                 className: "table-scroll",
-                children: /* @__PURE__ */ jsxs45("table", {
+                children: /* @__PURE__ */ jsxs47("table", {
                   className: "w-full min-w-max border-collapse",
                   children: [
-                    /* @__PURE__ */ jsx50("thead", {
-                      children: /* @__PURE__ */ jsx50("tr", {
+                    /* @__PURE__ */ jsx52("thead", {
+                      children: /* @__PURE__ */ jsx52("tr", {
                         children: [
                           "When",
                           "User",
@@ -18984,7 +20711,7 @@ function ActivityLogPage() {
                           "Record",
                           "Changes",
                         ].map((h) =>
-                          /* @__PURE__ */ jsx50(
+                          /* @__PURE__ */ jsx52(
                             "th",
                             { className: "th", children: h },
                             h,
@@ -18992,26 +20719,26 @@ function ActivityLogPage() {
                         ),
                       }),
                     }),
-                    /* @__PURE__ */ jsx50("tbody", {
+                    /* @__PURE__ */ jsx52("tbody", {
                       children: view.slice(0, 300).map((l) =>
-                        /* @__PURE__ */ jsxs45(Fragment14, {
+                        /* @__PURE__ */ jsxs47(Fragment15, {
                           children: [
-                            /* @__PURE__ */ jsxs45(
+                            /* @__PURE__ */ jsxs47(
                               "tr",
                               {
                                 className: "row-hover",
                                 children: [
-                                  /* @__PURE__ */ jsx50("td", {
+                                  /* @__PURE__ */ jsx52("td", {
                                     className: "td",
                                     children: fmtDateTime(l.at),
                                   }),
-                                  /* @__PURE__ */ jsx50("td", {
+                                  /* @__PURE__ */ jsx52("td", {
                                     className: "td font-semibold",
                                     children: l.userName,
                                   }),
-                                  /* @__PURE__ */ jsx50("td", {
+                                  /* @__PURE__ */ jsx52("td", {
                                     className: "td",
-                                    children: /* @__PURE__ */ jsx50(Badge, {
+                                    children: /* @__PURE__ */ jsx52(Badge, {
                                       value: l.action,
                                       tone: {
                                         created: "success",
@@ -19021,20 +20748,20 @@ function ActivityLogPage() {
                                       }[l.action],
                                     }),
                                   }),
-                                  /* @__PURE__ */ jsx50("td", {
+                                  /* @__PURE__ */ jsx52("td", {
                                     className: "td",
                                     children:
                                       ENTITIES.find((e) => e.key === l.entity)
                                         ?.label || l.entity,
                                   }),
-                                  /* @__PURE__ */ jsx50("td", {
+                                  /* @__PURE__ */ jsx52("td", {
                                     className: "td",
                                     children: l.recordLabel,
                                   }),
-                                  /* @__PURE__ */ jsx50("td", {
+                                  /* @__PURE__ */ jsx52("td", {
                                     className: "td",
                                     children: l.changes?.length
-                                      ? /* @__PURE__ */ jsxs45("button", {
+                                      ? /* @__PURE__ */ jsxs47("button", {
                                           className:
                                             "text-xs font-semibold text-brand-700 hover:underline",
                                           onClick: () =>
@@ -19046,9 +20773,9 @@ function ActivityLogPage() {
                                             " field(s)",
                                           ],
                                         })
-                                      : /* @__PURE__ */ jsx50("span", {
+                                      : /* @__PURE__ */ jsx52("span", {
                                           className: "text-ink-300",
-                                          children: "\u2014",
+                                          children: " ",
                                         }),
                                   }),
                                 ],
@@ -19056,30 +20783,30 @@ function ActivityLogPage() {
                               l.id,
                             ),
                             open === l.id &&
-                              /* @__PURE__ */ jsx50(
+                              /* @__PURE__ */ jsx52(
                                 "tr",
                                 {
-                                  children: /* @__PURE__ */ jsx50("td", {
+                                  children: /* @__PURE__ */ jsx52("td", {
                                     colSpan: 6,
                                     className: "bg-ink-50 px-6 py-3",
-                                    children: /* @__PURE__ */ jsxs45("table", {
+                                    children: /* @__PURE__ */ jsxs47("table", {
                                       className:
                                         "w-full max-w-2xl border-collapse text-xs",
                                       children: [
-                                        /* @__PURE__ */ jsx50("thead", {
-                                          children: /* @__PURE__ */ jsxs45(
+                                        /* @__PURE__ */ jsx52("thead", {
+                                          children: /* @__PURE__ */ jsxs47(
                                             "tr",
                                             {
                                               children: [
-                                                /* @__PURE__ */ jsx50("th", {
+                                                /* @__PURE__ */ jsx52("th", {
                                                   className: "th",
                                                   children: "Field",
                                                 }),
-                                                /* @__PURE__ */ jsx50("th", {
+                                                /* @__PURE__ */ jsx52("th", {
                                                   className: "th",
                                                   children: "Was",
                                                 }),
-                                                /* @__PURE__ */ jsx50("th", {
+                                                /* @__PURE__ */ jsx52("th", {
                                                   className: "th",
                                                   children: "Now",
                                                 }),
@@ -19087,23 +20814,23 @@ function ActivityLogPage() {
                                             },
                                           ),
                                         }),
-                                        /* @__PURE__ */ jsx50("tbody", {
+                                        /* @__PURE__ */ jsx52("tbody", {
                                           children: l.changes.map((c, i) =>
-                                            /* @__PURE__ */ jsxs45(
+                                            /* @__PURE__ */ jsxs47(
                                               "tr",
                                               {
                                                 children: [
-                                                  /* @__PURE__ */ jsx50("td", {
+                                                  /* @__PURE__ */ jsx52("td", {
                                                     className:
                                                       "td font-semibold",
                                                     children: c.label,
                                                   }),
-                                                  /* @__PURE__ */ jsx50("td", {
+                                                  /* @__PURE__ */ jsx52("td", {
                                                     className:
                                                       "td text-rose-700 line-through",
                                                     children: c.from,
                                                   }),
-                                                  /* @__PURE__ */ jsx50("td", {
+                                                  /* @__PURE__ */ jsx52("td", {
                                                     className:
                                                       "td font-semibold text-brand-700",
                                                     children: c.to,
@@ -19142,7 +20869,7 @@ function RolesPage() {
   useEffect18(() => {
     loadRoles().then(setRoles);
   }, []);
-  if (!roles) return /* @__PURE__ */ jsx50(Loader, {});
+  if (!roles) return /* @__PURE__ */ jsx52(Loader, {});
   const cur = roles.find((r) => r.id === role);
   const perms = cur?.permissions || defaultPermissions(role);
   const locked = role === ROLES.ADMIN;
@@ -19184,7 +20911,7 @@ function RolesPage() {
         r.id === role ? { ...r, permissions: defaultPermissions(role) } : r,
       ),
     );
-    push("Defaults restored \u2014 press Save to keep them.", "info");
+    push("Defaults restored   press Save to keep them.", "info");
   };
   const doAssign = async () => {
     if (!assign.userId || !assign.role)
@@ -19202,48 +20929,48 @@ function RolesPage() {
     ["masters", "Masters"],
     ["admin", "Admin"],
   ];
-  return /* @__PURE__ */ jsxs45("div", {
+  return /* @__PURE__ */ jsxs47("div", {
     className: "page-enter",
     children: [
-      /* @__PURE__ */ jsx50(PageHeader, {
+      /* @__PURE__ */ jsx52(PageHeader, {
         icon: "FiLock",
         title: "Roles & Permissions",
         subtitle:
           "Decide who can view, create, edit, delete, print and approve every form.",
         actions:
           !locked &&
-          /* @__PURE__ */ jsxs45(Fragment14, {
+          /* @__PURE__ */ jsxs47(Fragment15, {
             children: [
-              /* @__PURE__ */ jsxs45("button", {
+              /* @__PURE__ */ jsxs47("button", {
                 className: "btn btn-outline",
                 onClick: reset,
                 children: [
-                  /* @__PURE__ */ jsx50(FiRefreshCw4, {}),
+                  /* @__PURE__ */ jsx52(FiRefreshCw4, {}),
                   " Defaults",
                 ],
               }),
-              /* @__PURE__ */ jsxs45("button", {
+              /* @__PURE__ */ jsxs47("button", {
                 className: "btn btn-primary",
                 onClick: save,
-                children: [/* @__PURE__ */ jsx50(FiSave2, {}), " Save"],
+                children: [/* @__PURE__ */ jsx52(FiSave2, {}), " Save"],
               }),
             ],
           }),
       }),
-      /* @__PURE__ */ jsx50("div", {
+      /* @__PURE__ */ jsx52("div", {
         className: "mb-5 grid gap-3 sm:grid-cols-2 xl:grid-cols-3 stagger",
         children: Object.values(ROLES).map((r) =>
-          /* @__PURE__ */ jsxs45(
+          /* @__PURE__ */ jsxs47(
             "button",
             {
               onClick: () => setRole(r),
               className: `card card-hover p-4 text-left ${role === r ? "!border-brand-500 bg-brand-50/50" : ""}`,
               children: [
-                /* @__PURE__ */ jsx50("p", {
+                /* @__PURE__ */ jsx52("p", {
                   className: "font-display text-sm font-extrabold",
                   children: ROLE_LABELS[r],
                 }),
-                /* @__PURE__ */ jsxs45("p", {
+                /* @__PURE__ */ jsxs47("p", {
                   className: "text-xs text-ink-500",
                   children: [
                     users3.filter((u) => u.role === r).length,
@@ -19256,30 +20983,30 @@ function RolesPage() {
           ),
         ),
       }),
-      /* @__PURE__ */ jsxs45("div", {
+      /* @__PURE__ */ jsxs47("div", {
         className: "card mb-5 p-4",
         children: [
-          /* @__PURE__ */ jsx50("h3", {
+          /* @__PURE__ */ jsx52("h3", {
             className: "mb-3 font-display text-sm font-extrabold",
             children: "Assign role to user",
           }),
-          /* @__PURE__ */ jsxs45("div", {
+          /* @__PURE__ */ jsxs47("div", {
             className: "flex flex-wrap items-end gap-3",
             children: [
-              /* @__PURE__ */ jsx50(FormField, {
+              /* @__PURE__ */ jsx52(FormField, {
                 label: "User",
-                children: /* @__PURE__ */ jsxs45("select", {
+                children: /* @__PURE__ */ jsxs47("select", {
                   className: "input w-64",
                   value: assign.userId,
                   onChange: (e) =>
                     setAssign((a) => ({ ...a, userId: e.target.value })),
                   children: [
-                    /* @__PURE__ */ jsx50("option", {
+                    /* @__PURE__ */ jsx52("option", {
                       value: "",
                       children: "-Select User-",
                     }),
                     users3.map((u) =>
-                      /* @__PURE__ */ jsxs45(
+                      /* @__PURE__ */ jsxs47(
                         "option",
                         {
                           value: u.id,
@@ -19291,20 +21018,20 @@ function RolesPage() {
                   ],
                 }),
               }),
-              /* @__PURE__ */ jsx50(FormField, {
+              /* @__PURE__ */ jsx52(FormField, {
                 label: "Role",
-                children: /* @__PURE__ */ jsxs45("select", {
+                children: /* @__PURE__ */ jsxs47("select", {
                   className: "input w-64",
                   value: assign.role,
                   onChange: (e) =>
                     setAssign((a) => ({ ...a, role: e.target.value })),
                   children: [
-                    /* @__PURE__ */ jsx50("option", {
+                    /* @__PURE__ */ jsx52("option", {
                       value: "",
                       children: "-Select Role-",
                     }),
                     Object.values(ROLES).map((r) =>
-                      /* @__PURE__ */ jsx50(
+                      /* @__PURE__ */ jsx52(
                         "option",
                         { value: r, children: ROLE_LABELS[r] },
                         r,
@@ -19313,7 +21040,7 @@ function RolesPage() {
                   ],
                 }),
               }),
-              /* @__PURE__ */ jsx50("button", {
+              /* @__PURE__ */ jsx52("button", {
                 className: "btn btn-primary",
                 onClick: doAssign,
                 children: "Assign",
@@ -19322,39 +21049,40 @@ function RolesPage() {
           }),
         ],
       }),
-      /* @__PURE__ */ jsxs45("div", {
+      /* @__PURE__ */ jsxs47("div", {
         className: "card",
         children: [
-          /* @__PURE__ */ jsx50("div", {
+          /* @__PURE__ */ jsx52("div", {
             className: "border-b border-ink-100 px-4 py-3",
-            children: /* @__PURE__ */ jsxs45("h3", {
+            children: /* @__PURE__ */ jsxs47("h3", {
               className: "font-display text-sm font-extrabold",
               children: [
                 ROLE_LABELS[role],
-                " \u2014 permission matrix ",
+                " permission matrix",
+                " ",
                 locked &&
-                  /* @__PURE__ */ jsx50("span", {
+                  /* @__PURE__ */ jsx52("span", {
                     className: "pill pill-warning ml-2",
                     children: "locked: full access",
                   }),
               ],
             }),
           }),
-          /* @__PURE__ */ jsx50("div", {
+          /* @__PURE__ */ jsx52("div", {
             className: "table-scroll max-h-[60vh]",
-            children: /* @__PURE__ */ jsxs45("table", {
+            children: /* @__PURE__ */ jsxs47("table", {
               className: "w-full min-w-max border-collapse",
               children: [
-                /* @__PURE__ */ jsx50("thead", {
+                /* @__PURE__ */ jsx52("thead", {
                   className: "sticky top-0 z-10",
-                  children: /* @__PURE__ */ jsxs45("tr", {
+                  children: /* @__PURE__ */ jsxs47("tr", {
                     children: [
-                      /* @__PURE__ */ jsx50("th", {
+                      /* @__PURE__ */ jsx52("th", {
                         className: "th",
                         children: "Form",
                       }),
                       ACTIONS.map((a) =>
-                        /* @__PURE__ */ jsx50(
+                        /* @__PURE__ */ jsx52(
                           "th",
                           {
                             className: "th text-center",
@@ -19366,14 +21094,14 @@ function RolesPage() {
                     ],
                   }),
                 }),
-                /* @__PURE__ */ jsx50("tbody", {
+                /* @__PURE__ */ jsx52("tbody", {
                   children: groups.map(([mk, title]) => {
                     const list = ENTITIES.filter((e) => e.module === mk);
                     return [
-                      /* @__PURE__ */ jsx50(
+                      /* @__PURE__ */ jsx52(
                         "tr",
                         {
-                          children: /* @__PURE__ */ jsx50("td", {
+                          children: /* @__PURE__ */ jsx52("td", {
                             colSpan: ACTIONS.length + 1,
                             className:
                               "bg-accent-50 px-3 py-1.5 text-[11px] font-extrabold uppercase tracking-wider text-accent-800",
@@ -19383,21 +21111,21 @@ function RolesPage() {
                         mk,
                       ),
                       ...list.map((e) =>
-                        /* @__PURE__ */ jsxs45(
+                        /* @__PURE__ */ jsxs47(
                           "tr",
                           {
                             className: "row-hover",
                             children: [
-                              /* @__PURE__ */ jsx50("td", {
+                              /* @__PURE__ */ jsx52("td", {
                                 className: "td font-medium",
                                 children: e.plural,
                               }),
                               ACTIONS.map((a) =>
-                                /* @__PURE__ */ jsx50(
+                                /* @__PURE__ */ jsx52(
                                   "td",
                                   {
                                     className: "td text-center",
-                                    children: /* @__PURE__ */ jsx50("input", {
+                                    children: /* @__PURE__ */ jsx52("input", {
                                       type: "checkbox",
                                       className:
                                         "h-4 w-4 cursor-pointer accent-brand-600",
@@ -19464,7 +21192,7 @@ function SettingsPage() {
       recordLabel: form.name,
     });
     push(
-      "Company profile saved \u2014 the letterhead of every document is updated.",
+      "Company profile saved   the letterhead of every document is updated.",
       "success",
     );
   };
@@ -19481,7 +21209,7 @@ function SettingsPage() {
     r.onload = () => {
       try {
         dataStore.importAll(JSON.parse(r.result));
-        push("Backup imported \u2014 reloading\u2026", "success");
+        push("Backup imported   reloading\u2026", "success");
         setTimeout(() => window.location.reload(), 700);
       } catch {
         push("Invalid backup file.", "error");
@@ -19489,35 +21217,35 @@ function SettingsPage() {
     };
     r.readAsText(file);
   };
-  const field = (k, label2, o = {}) =>
-    /* @__PURE__ */ jsx50(FormField, {
+  const field2 = (k, label2, o = {}) =>
+    /* @__PURE__ */ jsx52(FormField, {
       label: label2,
       htmlFor: `c-${k}`,
       children: o.area
-        ? /* @__PURE__ */ jsx50("textarea", {
+        ? /* @__PURE__ */ jsx52("textarea", {
             id: `c-${k}`,
             rows: 2,
             className: "input",
             value: form[k] || "",
             onChange: (e) => set(k, e.target.value),
           })
-        : /* @__PURE__ */ jsx50("input", {
+        : /* @__PURE__ */ jsx52("input", {
             id: `c-${k}`,
             className: "input",
             value: form[k] || "",
             onChange: (e) => set(k, e.target.value),
           }),
     });
-  return /* @__PURE__ */ jsxs45("div", {
+  return /* @__PURE__ */ jsxs47("div", {
     className: "page-enter",
     children: [
-      /* @__PURE__ */ jsx50(PageHeader, {
+      /* @__PURE__ */ jsx52(PageHeader, {
         icon: "FiSettings",
         title: "Settings",
         subtitle:
           "Company letterhead, notifications, data tools and system information.",
       }),
-      /* @__PURE__ */ jsx50(Tabs, {
+      /* @__PURE__ */ jsx52(Tabs, {
         active: tab,
         onChange: setTab,
         tabs: [
@@ -19527,49 +21255,49 @@ function SettingsPage() {
           { key: "system", label: "System" },
         ],
       }),
-      /* @__PURE__ */ jsxs45("div", {
+      /* @__PURE__ */ jsxs47("div", {
         className: "card mt-4 p-5",
         children: [
           tab === "company" &&
-            /* @__PURE__ */ jsxs45("div", {
+            /* @__PURE__ */ jsxs47("div", {
               className: "animate-fade-in",
               children: [
-                /* @__PURE__ */ jsxs45("div", {
+                /* @__PURE__ */ jsxs47("div", {
                   className: "grid gap-4 md:grid-cols-2",
                   children: [
-                    field("name", "Company Name"),
-                    field("shortName", "Short Name"),
-                    field("tagline", "Tagline"),
-                    field("email", "Company Email"),
-                    field("phone", "Phone (BD)"),
-                    field("usPhone", "Phone (US)"),
-                    field("website", "Website"),
-                    field("bin", "BIN / Registration"),
-                    field("tin", "TIN"),
-                    field("usOffice", "US Office address", { area: true }),
-                    field("bdOffice", "Bangladesh Office address", {
+                    field2("name", "Company Name"),
+                    field2("shortName", "Short Name"),
+                    field2("tagline", "Tagline"),
+                    field2("email", "Company Email"),
+                    field2("phone", "Phone (BD)"),
+                    field2("usPhone", "Phone (US)"),
+                    field2("website", "Website"),
+                    field2("bin", "BIN / Registration"),
+                    field2("tin", "TIN"),
+                    field2("usOffice", "US Office address", { area: true }),
+                    field2("bdOffice", "Bangladesh Office address", {
                       area: true,
                     }),
-                    field("letterheadNote", "Footer note on every printout", {
+                    field2("letterheadNote", "Footer note on every printout", {
                       area: true,
                     }),
                   ],
                 }),
-                /* @__PURE__ */ jsxs45("div", {
+                /* @__PURE__ */ jsxs47("div", {
                   className: "mt-4 flex items-center gap-4",
                   children: [
-                    /* @__PURE__ */ jsx50("img", {
+                    /* @__PURE__ */ jsx52("img", {
                       src: form.logo || COMPANY_SEED.logo,
                       alt: "",
                       className:
                         "h-16 w-auto rounded border border-ink-100 bg-white p-1",
                     }),
-                    /* @__PURE__ */ jsxs45("label", {
+                    /* @__PURE__ */ jsxs47("label", {
                       className: "btn btn-outline cursor-pointer",
                       children: [
-                        /* @__PURE__ */ jsx50(FiUpload2, {}),
+                        /* @__PURE__ */ jsx52(FiUpload2, {}),
                         " Change logo",
-                        /* @__PURE__ */ jsx50("input", {
+                        /* @__PURE__ */ jsx52("input", {
                           type: "file",
                           accept: "image/*",
                           className: "hidden",
@@ -19580,17 +21308,17 @@ function SettingsPage() {
                         }),
                       ],
                     }),
-                    /* @__PURE__ */ jsxs45("button", {
+                    /* @__PURE__ */ jsxs47("button", {
                       className: "btn btn-primary ml-auto",
                       onClick: saveCompany,
-                      children: [/* @__PURE__ */ jsx50(FiSave2, {}), " Save"],
+                      children: [/* @__PURE__ */ jsx52(FiSave2, {}), " Save"],
                     }),
                   ],
                 }),
               ],
             }),
           tab === "notify" &&
-            /* @__PURE__ */ jsxs45("div", {
+            /* @__PURE__ */ jsxs47("div", {
               className: "animate-fade-in max-w-xl space-y-4",
               children: [
                 [
@@ -19601,14 +21329,14 @@ function SettingsPage() {
                     "Alert me when an order or a sheet is corrected (old value \u2192 new value)",
                   ],
                 ].map(([k, l]) =>
-                  /* @__PURE__ */ jsxs45(
+                  /* @__PURE__ */ jsxs47(
                     "label",
                     {
                       className:
                         "flex items-center justify-between rounded-xl border border-ink-100 p-3 text-sm",
                       children: [
-                        /* @__PURE__ */ jsx50("span", { children: l }),
-                        /* @__PURE__ */ jsx50("input", {
+                        /* @__PURE__ */ jsx52("span", { children: l }),
+                        /* @__PURE__ */ jsx52("input", {
                           type: "checkbox",
                           className: "h-5 w-5 accent-brand-600",
                           checked: !!prefs[k],
@@ -19619,9 +21347,9 @@ function SettingsPage() {
                     k,
                   ),
                 ),
-                /* @__PURE__ */ jsx50(FormField, {
-                  label: `Volume \u2014 ${Math.round((prefs.volume * 100) / 0.4)}%`,
-                  children: /* @__PURE__ */ jsx50("input", {
+                /* @__PURE__ */ jsx52(FormField, {
+                  label: `Volume   ${Math.round((prefs.volume * 100) / 0.4)}%`,
+                  children: /* @__PURE__ */ jsx52("input", {
                     type: "range",
                     min: "0.04",
                     max: "0.4",
@@ -19632,7 +21360,7 @@ function SettingsPage() {
                     className: "w-full accent-brand-600",
                   }),
                 }),
-                /* @__PURE__ */ jsx50("div", {
+                /* @__PURE__ */ jsx52("div", {
                   className: "flex flex-wrap gap-2",
                   children: [
                     "info",
@@ -19641,12 +21369,12 @@ function SettingsPage() {
                     "change",
                     "error",
                   ].map((t) =>
-                    /* @__PURE__ */ jsxs45(
+                    /* @__PURE__ */ jsxs47(
                       "button",
                       {
                         className: "btn btn-outline btn-sm",
                         onClick: () => playNotificationSound(t, prefs.volume),
-                        children: [/* @__PURE__ */ jsx50(FiPlay, {}), " ", t],
+                        children: [/* @__PURE__ */ jsx52(FiPlay, {}), " ", t],
                       },
                       t,
                     ),
@@ -19655,31 +21383,31 @@ function SettingsPage() {
               ],
             }),
           tab === "data" &&
-            /* @__PURE__ */ jsxs45("div", {
+            /* @__PURE__ */ jsxs47("div", {
               className: "animate-fade-in max-w-2xl space-y-4",
               children: [
-                /* @__PURE__ */ jsx50("p", {
+                /* @__PURE__ */ jsx52("p", {
                   className: "text-sm text-ink-600",
                   children:
                     "The demo build keeps all data in this browser (localStorage). Use backup / restore to move it, or reset to the original demo data.",
                 }),
-                /* @__PURE__ */ jsxs45("div", {
+                /* @__PURE__ */ jsxs47("div", {
                   className: "flex flex-wrap gap-2",
                   children: [
-                    /* @__PURE__ */ jsxs45("button", {
+                    /* @__PURE__ */ jsxs47("button", {
                       className: "btn btn-outline",
                       onClick: exportAll,
                       children: [
-                        /* @__PURE__ */ jsx50(FiDownload6, {}),
+                        /* @__PURE__ */ jsx52(FiDownload6, {}),
                         " Export backup (JSON)",
                       ],
                     }),
-                    /* @__PURE__ */ jsxs45("label", {
+                    /* @__PURE__ */ jsxs47("label", {
                       className: "btn btn-outline cursor-pointer",
                       children: [
-                        /* @__PURE__ */ jsx50(FiUpload2, {}),
+                        /* @__PURE__ */ jsx52(FiUpload2, {}),
                         " Import backup",
-                        /* @__PURE__ */ jsx50("input", {
+                        /* @__PURE__ */ jsx52("input", {
                           type: "file",
                           accept: "application/json",
                           className: "hidden",
@@ -19688,17 +21416,17 @@ function SettingsPage() {
                         }),
                       ],
                     }),
-                    /* @__PURE__ */ jsxs45("button", {
+                    /* @__PURE__ */ jsxs47("button", {
                       className: "btn btn-danger",
                       onClick: () => setConfirm(true),
                       children: [
-                        /* @__PURE__ */ jsx50(FiRefreshCw4, {}),
+                        /* @__PURE__ */ jsx52(FiRefreshCw4, {}),
                         " Reset demo data",
                       ],
                     }),
                   ],
                 }),
-                /* @__PURE__ */ jsxs45("p", {
+                /* @__PURE__ */ jsxs47("p", {
                   className: "text-xs text-ink-400",
                   children: [
                     "Storage used: ",
@@ -19709,7 +21437,7 @@ function SettingsPage() {
               ],
             }),
           tab === "system" &&
-            /* @__PURE__ */ jsx50("dl", {
+            /* @__PURE__ */ jsx52("dl", {
               className:
                 "animate-fade-in grid max-w-2xl grid-cols-2 gap-x-6 gap-y-3 text-sm",
               children: [
@@ -19726,15 +21454,15 @@ function SettingsPage() {
                 ["Technical partner", " "],
                 ["Signed in as", `${user.name} (${ROLE_LABELS[user.role]})`],
               ].map(([k, v]) =>
-                /* @__PURE__ */ jsxs45(
+                /* @__PURE__ */ jsxs47(
                   "div",
                   {
                     children: [
-                      /* @__PURE__ */ jsx50("dt", {
+                      /* @__PURE__ */ jsx52("dt", {
                         className: "label !mb-0",
                         children: k,
                       }),
-                      /* @__PURE__ */ jsx50("dd", {
+                      /* @__PURE__ */ jsx52("dd", {
                         className: "font-semibold",
                         children: v,
                       }),
@@ -19746,7 +21474,7 @@ function SettingsPage() {
             }),
         ],
       }),
-      /* @__PURE__ */ jsx50(ConfirmDialog, {
+      /* @__PURE__ */ jsx52(ConfirmDialog, {
         open: confirm,
         title: "Reset all demo data?",
         message:
@@ -19804,30 +21532,30 @@ __export(Router_exports, {
 import {
   createBrowserRouter,
   Navigate as Navigate4,
-  useParams as useParams15,
+  useParams as useParams16,
 } from "react-router-dom";
-import { jsx as jsx51 } from "react/jsx-runtime";
+import { jsx as jsx53 } from "react/jsx-runtime";
 function Entity({ view }) {
-  const { slug } = useParams15();
+  const { slug } = useParams16();
   const e = getEntityBySlug(slug);
-  if (!e) return /* @__PURE__ */ jsx51(NotFoundPage, {});
+  if (!e) return /* @__PURE__ */ jsx53(NotFoundPage, {});
   const key = e.key;
   if (view === "list")
-    return /* @__PURE__ */ jsx51(EntityList, { entityKey: key }, key);
+    return /* @__PURE__ */ jsx53(EntityList, { entityKey: key }, key);
   if (view === "new" || view === "edit")
-    return /* @__PURE__ */ jsx51(
+    return /* @__PURE__ */ jsx53(
       EntityForm,
       { entityKey: key },
       `${key}-${view}`,
     );
-  return /* @__PURE__ */ jsx51(EntityDetail, { entityKey: key }, key);
+  return /* @__PURE__ */ jsx53(EntityDetail, { entityKey: key }, key);
 }
 function RequireAuth({ children }) {
   const { user, loading } = useAuth();
-  if (loading) return /* @__PURE__ */ jsx51(Loader, {});
+  if (loading) return /* @__PURE__ */ jsx53(Loader, {});
   return user
     ? children
-    : /* @__PURE__ */ jsx51(Navigate4, { to: "/login", replace: true });
+    : /* @__PURE__ */ jsx53(Navigate4, { to: "/login", replace: true });
 }
 var Router, Router_default;
 var init_Router = __esm({
@@ -19851,6 +21579,7 @@ var init_Router = __esm({
     init_Dashboards();
     init_OrderTracker();
     init_OrderCentre();
+    init_OrderTrackerDetail();
     init_OrderDocuments();
     init_PrintOrderPack();
     init_TnaBoard();
@@ -19862,120 +21591,124 @@ var init_Router = __esm({
     Router = createBrowserRouter([
       {
         path: "/",
-        element: /* @__PURE__ */ jsx51(Root, {}),
-        children: [{ index: true, element: /* @__PURE__ */ jsx51(Home, {}) }],
+        element: /* @__PURE__ */ jsx53(Root, {}),
+        children: [{ index: true, element: /* @__PURE__ */ jsx53(Home, {}) }],
       },
-      { path: "/login", element: /* @__PURE__ */ jsx51(Login, {}) },
+      { path: "/login", element: /* @__PURE__ */ jsx53(Login, {}) },
       {
         path: "/unauthorized",
-        element: /* @__PURE__ */ jsx51(Unauthorized, {}),
+        element: /* @__PURE__ */ jsx53(Unauthorized, {}),
       },
-      { path: "/go/:slug/:id", element: /* @__PURE__ */ jsx51(GoRedirect, {}) },
+      { path: "/go/:slug/:id", element: /* @__PURE__ */ jsx53(GoRedirect, {}) },
       {
         path: "/print-order/:id",
-        element: /* @__PURE__ */ jsx51(RequireAuth, {
-          children: /* @__PURE__ */ jsx51(PrintOrderPack, {}),
+        element: /* @__PURE__ */ jsx53(RequireAuth, {
+          children: /* @__PURE__ */ jsx53(PrintOrderPack, {}),
         }),
       },
       {
         path: "/print/:slug/:id",
-        element: /* @__PURE__ */ jsx51(RequireAuth, {
-          children: /* @__PURE__ */ jsx51(PrintDocument, {}),
+        element: /* @__PURE__ */ jsx53(RequireAuth, {
+          children: /* @__PURE__ */ jsx53(PrintDocument, {}),
         }),
       },
       {
         path: "/app/:module",
-        element: /* @__PURE__ */ jsx51(RoleRoute, {
-          children: /* @__PURE__ */ jsx51(ModuleLayout, {}),
+        element: /* @__PURE__ */ jsx53(RoleRoute, {
+          children: /* @__PURE__ */ jsx53(ModuleLayout, {}),
         }),
         children: [
           {
             index: true,
-            element: /* @__PURE__ */ jsx51(Navigate4, {
+            element: /* @__PURE__ */ jsx53(Navigate4, {
               to: "dashboard",
               replace: true,
             }),
           },
           {
             path: "dashboard",
-            element: /* @__PURE__ */ jsx51(ModuleDashboard, {}),
+            element: /* @__PURE__ */ jsx53(ModuleDashboard, {}),
           },
           {
             path: "order-tracker",
-            element: /* @__PURE__ */ jsx51(OrderTracker, {}),
+            element: /* @__PURE__ */ jsx53(OrderTracker, {}),
           },
-          { path: "tna-board", element: /* @__PURE__ */ jsx51(TnaBoard, {}) },
+          {
+            path: "order-tracker/:id",
+            element: /* @__PURE__ */ jsx53(OrderTrackerDetail, {}),
+          },
+          { path: "tna-board", element: /* @__PURE__ */ jsx53(TnaBoard, {}) },
           {
             path: "quotation-compare",
-            element: /* @__PURE__ */ jsx51(QuotationCompare, {}),
+            element: /* @__PURE__ */ jsx53(QuotationCompare, {}),
           },
           {
             path: "documents-center",
-            element: /* @__PURE__ */ jsx51(DocumentsCenter, {}),
+            element: /* @__PURE__ */ jsx53(DocumentsCenter, {}),
           },
-          { path: "reports", element: /* @__PURE__ */ jsx51(Reports, {}) },
+          { path: "reports", element: /* @__PURE__ */ jsx53(Reports, {}) },
           {
             path: "monthly-transactions",
-            element: /* @__PURE__ */ jsx51(MonthlyTransactions, {}),
+            element: /* @__PURE__ */ jsx53(MonthlyTransactions, {}),
           },
           {
             path: "party-ledger",
-            element: /* @__PURE__ */ jsx51(PartyLedger, {}),
+            element: /* @__PURE__ */ jsx53(PartyLedger, {}),
           },
           {
             path: "daily-cashbook",
-            element: /* @__PURE__ */ jsx51(DailyCashbook, {}),
+            element: /* @__PURE__ */ jsx53(DailyCashbook, {}),
           },
-          { path: "party-due", element: /* @__PURE__ */ jsx51(PartyDue, {}) },
+          { path: "party-due", element: /* @__PURE__ */ jsx53(PartyDue, {}) },
           {
             path: "loss-profit",
-            element: /* @__PURE__ */ jsx51(LossProfit, {}),
+            element: /* @__PURE__ */ jsx53(LossProfit, {}),
           },
           {
             path: "notifications",
-            element: /* @__PURE__ */ jsx51(NotificationsPage, {}),
+            element: /* @__PURE__ */ jsx53(NotificationsPage, {}),
           },
           {
             path: "activity-log",
-            element: /* @__PURE__ */ jsx51(ActivityLogPage, {}),
+            element: /* @__PURE__ */ jsx53(ActivityLogPage, {}),
           },
-          { path: "roles", element: /* @__PURE__ */ jsx51(RolesPage, {}) },
+          { path: "roles", element: /* @__PURE__ */ jsx53(RolesPage, {}) },
           {
             path: "settings",
-            element: /* @__PURE__ */ jsx51(SettingsPage, {}),
+            element: /* @__PURE__ */ jsx53(SettingsPage, {}),
           },
           {
             path: "order-centre",
-            element: /* @__PURE__ */ jsx51(OrderCentre, {}),
+            element: /* @__PURE__ */ jsx53(OrderCentre, {}),
           },
           {
             path: "order-centre/:id",
-            element: /* @__PURE__ */ jsx51(OrderDocuments, {}),
+            element: /* @__PURE__ */ jsx53(OrderDocuments, {}),
           },
           {
             path: "orders/:id/hub",
-            element: /* @__PURE__ */ jsx51(OrderDocuments, {}),
+            element: /* @__PURE__ */ jsx53(OrderDocuments, {}),
           },
           {
             path: ":slug",
-            element: /* @__PURE__ */ jsx51(Entity, { view: "list" }),
+            element: /* @__PURE__ */ jsx53(Entity, { view: "list" }),
           },
           {
             path: ":slug/new",
-            element: /* @__PURE__ */ jsx51(Entity, { view: "new" }),
+            element: /* @__PURE__ */ jsx53(Entity, { view: "new" }),
           },
           {
             path: ":slug/:id",
-            element: /* @__PURE__ */ jsx51(Entity, { view: "detail" }),
+            element: /* @__PURE__ */ jsx53(Entity, { view: "detail" }),
           },
           {
             path: ":slug/:id/edit",
-            element: /* @__PURE__ */ jsx51(Entity, { view: "edit" }),
+            element: /* @__PURE__ */ jsx53(Entity, { view: "edit" }),
           },
         ],
       },
-      { path: "/500", element: /* @__PURE__ */ jsx51(ServerErrorPage, {}) },
-      { path: "*", element: /* @__PURE__ */ jsx51(NotFoundPage, {}) },
+      { path: "/500", element: /* @__PURE__ */ jsx53(ServerErrorPage, {}) },
+      { path: "*", element: /* @__PURE__ */ jsx53(NotFoundPage, {}) },
     ]);
     Router_default = Router;
   },
@@ -20132,6 +21865,8 @@ async function visit(url, label2, role = "admin") {
 }
 var U = (role) => users2.find((u) => u.role === role);
 await visit("/", "home");
+for (const slug of ["tank-tops", "sweaters-and-cardigans", "no-such-product"])
+  await visit(`/products/${slug}`, `product ${slug}`);
 await visit("/login", "login");
 login(U("admin"));
 await Router2.navigate("/app/admin/dashboard");
@@ -20184,7 +21919,6 @@ for (const e of ENTITIES2) {
 var ord = data("orders")[0];
 await visit(`/app/admin/orders/${ord.id}/hub`, "order hub");
 await visit("/app/admin/order-centre", "order centre");
-await visit(`/app/admin/order-tracker/${ord.id}`, "tracker detail");
 await visit(`/app/admin/order-centre/${ord.id}`, "order documents");
 await visit(`/print-order/${ord.id}`, "order print pack");
 for (const r of ["us_office", "bd_office", "factory", "accounts", "hr"]) {
