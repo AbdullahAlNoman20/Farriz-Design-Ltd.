@@ -216,7 +216,7 @@ export default function LineGrid({
               </tr>
             )}
             {rows.map((r, i) => (
-              <tr key={r._id || i} className="row-hover animate-fade-in">
+              <tr key={r.key} className="row-hover animate-fade-in cursor-pointer" title="Open this order" onClick={() => navigate(`/app/${module}/order-tracker/${r.order.id}`)}>
                 <td className="td text-center text-xs text-ink-400">{i + 1}</td>
                 {cols.map((c) => (
                   <td key={c.key} className="border-b border-ink-50 p-1">

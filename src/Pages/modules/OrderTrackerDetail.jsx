@@ -10,7 +10,7 @@ import Loader from '../../Components/Shared/Loader';
 import PageHeader from '../../Components/Shared/PageHeader';
 import TrackerPrintTable from './lib/TrackerPrintTable';
 import { MILESTONES } from './lib/TrackerPrintTable';
-import { buildTrackerRows, COMPLIANCE_COLS, SAMPLE_GROUPS, stageClass } from './lib/tracker';
+import { buildTrackerRows, SAMPLE_GROUPS, COMPLIANCE_COLS, stageClass } from './lib/tracker';
 import OrderRoadmap from './lib/OrderRoadmap';
 import { WORKFLOW_KEYS } from './lib/workflow';
 

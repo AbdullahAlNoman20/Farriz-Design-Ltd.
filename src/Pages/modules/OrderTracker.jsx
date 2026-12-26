@@ -1,6 +1,6 @@
 // FILE: src/Pages/modules/OrderTracker.jsx   the Excel "CORUS" tracker, live from system data
 import { useEffect, useMemo, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useNavigate, useParams } from 'react-router-dom';
 import { FiDownload, FiPrinter, FiPlus } from "react-icons/fi";
 import { useCollections } from "../../Components/hooks/useCollection";
 import { fmtDate, fmtMoney, fmtNum } from "../../Components/utils/format";
@@ -8,6 +8,7 @@ import { exportXlsx } from "../../Components/utils/exporters";
 import PageHeader from "../../Components/Shared/PageHeader";
 import SearchInput from "../../Components/Shared/SearchInput";
 import Loader from "../../Components/Shared/Loader";
+import TrackerPrintTable from './lib/TrackerPrintTable';
 import {
   buildTrackerRows,
   SAMPLE_GROUPS,
@@ -39,7 +40,7 @@ function usePrintLandscape() {
   useEffect(() => {
     const s = document.createElement("style");
     s.textContent =
-      "@media print{@page{size:A4 landscape;margin:10mm 8mm 12mm}}";
+      '@media print{@page{size:A4 landscape;margin:10mm 8mm 12mm}}';
     document.head.appendChild(s);
     return () => s.remove();
   }, []);
@@ -62,9 +63,7 @@ const Stage = ({ s }) => (
 
 export default function OrderTracker() {
   usePrintLandscape();
-  const { module } = useParams();
-  const navigate = useNavigate();
-  const { data, loading } = useCollections(KEYS);
+  const { module } = useParams(); const navigate = useNavigate(); const { data, loading } = useCollections(KEYS);
   const [q, setQ] = useState("");
   const [buyer, setBuyer] = useState("");
   const [season, setSeason] = useState("");
@@ -270,6 +269,7 @@ export default function OrderTracker() {
         totals={totals}
         filters={`Printed ${fmtDate(new Date().toISOString())} · ${view.length} order line(s)${buyer ? ` · Buyer: ${(data.buyers || []).find((b) => b.id === buyer)?.name || ""}` : ""}${season ? ` · Season: ${season}` : ""}${status ? ` · Status: ${status}` : ""}${q ? ` · Search: “${q}”` : ""}`}
       />
+            <TrackerPrintTable rows={view} totals={totals} filters={`Printed ${fmtDate(new Date().toISOString())} · ${view.length} order line(s)${buyer ? ` · Buyer: ${(data.buyers || []).find((b) => b.id === buyer)?.name || ''}` : ''}${season ? ` · Season: ${season}` : ''}${status ? ` · Status: ${status}` : ''}${q ? ` · Search: “${q}”` : ''}`} />
       <div className="card no-print overflow-hidden">
         <div className="table-scroll max-h-[70vh]">
           <table className="w-max min-w-full border-separate border-spacing-0">
