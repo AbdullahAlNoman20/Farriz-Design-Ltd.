@@ -1,26 +1,26 @@
-// FILE: src/Components/Shared/Photo.jsx — one Unsplash photo, optionally blurred on one side (photographer credit is not shown)
+// FILE: src/Components/Shared/Photo.jsx — one Unsplash photo (photographer credit is not shown on screen)
+// `soft` turns the photo into a very blurry background (use it together with SoftBg); without it the photo is sharp.
 import { sizedUrl, useImage } from '../hooks/useImages';
 import { referencePhotoKey } from '../constants/imageQueries';
 
-// `blur` softens only part of the photo, so text sits on a calm area while the rest stays sharp
-const MASKS = {
-  left: 'linear-gradient(to right, #000 0%, #000 38%, transparent 78%)',
-  right: 'linear-gradient(to left, #000 0%, #000 38%, transparent 78%)',
-  bottom: 'linear-gradient(to top, #000 0%, #000 30%, transparent 72%)',
-  top: 'linear-gradient(to bottom, #000 0%, #000 30%, transparent 72%)',
-  center: 'radial-gradient(circle at center, #000 0%, #000 30%, transparent 72%)',
-  edges: 'radial-gradient(circle at center, transparent 30%, #000 85%)'
-};
-
-export default function Photo({ name, className = '', w = 1200, alt, blur, children }) {
+export default function Photo({ name, className = '', w = 1200, alt, soft = false, children }) {
   const img = useImage(name);
   if (!img) return <div className={`relative flex items-center justify-center bg-ink-100 text-xs text-ink-400 ${className}`}>{children ? <div className="absolute inset-0">{children}</div> : 'Photo not loaded yet'}</div>;
   return (
     <figure className={`relative m-0 overflow-hidden bg-ink-100 ${className}`}>
-      <img src={sizedUrl(img.url, w)} alt={alt || img.alt || ''} loading="lazy" className="h-full w-full object-cover" />
-      {blur && MASKS[blur] && <div className="absolute inset-0 backdrop-blur-md" style={{ WebkitMaskImage: MASKS[blur], maskImage: MASKS[blur] }} />}
+      <img src={sizedUrl(img.url, w)} alt={soft ? '' : alt || img.alt || ''} loading="lazy" className={`h-full w-full object-cover ${soft ? 'scale-110 blur-lg' : ''}`} />
       {children && <div className="absolute inset-0">{children}</div>}
     </figure>
+  );
+}
+
+// a very blurry fabric photo under a colour layer: the background of dark and green sections
+export function SoftBg({ name = 'login', tone = 'bg-navy-950/85', w = 1200 }) {
+  return (
+    <div aria-hidden="true" className="absolute inset-0 overflow-hidden">
+      <Photo name={name} w={w} soft className="absolute inset-0 h-full w-full" />
+      <div className={`absolute inset-0 ${tone}`} />
+    </div>
   );
 }
 

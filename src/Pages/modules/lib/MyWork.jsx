@@ -1,7 +1,7 @@
 // FILE: src/Pages/modules/lib/MyWork.jsx — "Your work now": what is waiting for this role, each item opens the work itself
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { FiArrowRight, FiCheckCircle, FiMap } from 'react-icons/fi';
+import { FiCheckCircle, FiClipboard, FiMap } from 'react-icons/fi';
 import { can } from '../../../Components/constants/permissions';
 import { getEntity } from '../../../Components/constants/schema';
 import { useAuth } from '../../../Components/hooks/useAuth';
@@ -37,13 +37,13 @@ export default function MyWork({ module }) {
         <ul className="divide-y divide-ink-50">{shown.map((t) => { const e = getEntity(t.entityKey); const ok = t.to.mode === 'create' ? can(user.role, t.entityKey, 'create') : t.to.mode === 'edit' ? can(user.role, t.entityKey, 'edit') : true;
           return (
             <li key={t.id} className="flex flex-wrap items-center gap-3 px-4 py-3 transition-colors hover:bg-ink-50">
-              <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${t.kind === 'order' ? 'bg-accent-100 text-accent-700' : 'bg-brand-50 text-brand-700'}`}><FiArrowRight size={17} /></span>
+              <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${t.kind === 'order' ? 'bg-accent-100 text-accent-700' : 'bg-brand-50 text-brand-700'}`}><FiClipboard size={17} /></span>
               <div className="min-w-0 flex-1"><p className="truncate text-sm font-semibold text-ink-900">{t.title}</p>
                 <p className="truncate text-xs text-ink-500">{t.sub}{t.progress ? ` · ${t.progress}` : ''}{!moduleRole ? ` · ${roleLabel(t.roleId)}` : ''}</p></div>
               {t.waitMs !== null && <span className={`rounded-full px-2.5 py-1 text-[11px] font-semibold ${tone(t.waitMs)}`}>waiting {fmtSpan(t.waitMs)}</span>}
               <div className="flex gap-2">
                 {t.orderId && <Link to={`${base}/order-tracker/${t.orderId}`} className="btn btn-outline btn-sm" title="See where this order is"><FiMap /> Roadmap</Link>}
-                {ok && <Link to={t.kind === 'order' ? actionPath(t.to, base, t.orderId) : `${base}/${e.slug}/${t.to.id}`} className="btn btn-primary btn-sm">{t.kind === 'order' && t.to.mode === 'create' ? 'Create' : 'Open'} <FiArrowRight /></Link>}
+                {ok && <Link to={t.kind === 'order' ? actionPath(t.to, base, t.orderId) : `${base}/${e.slug}/${t.to.id}`} className="btn btn-primary btn-sm">{t.kind === 'order' && t.to.mode === 'create' ? 'Create' : 'Open'}</Link>}
               </div>
             </li>); })}</ul>)}
       {mine.length > 6 && <button type="button" onClick={() => setAll((a) => !a)} className="w-full border-t border-ink-100 px-4 py-2.5 text-center text-xs font-semibold text-brand-700 hover:bg-ink-50">{all ? 'Show fewer' : `Show all ${mine.length}`}</button>}

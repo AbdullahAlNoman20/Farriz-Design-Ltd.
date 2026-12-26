@@ -181,7 +181,7 @@ export default function ModuleDashboard() {
     to: `${base}/orders/${o.id}`,
   });
   const banner = (
-    <Photo name={`dash-${module}`} blur="left" className="mb-5 h-36 rounded-2xl">
+    <Photo name={`dash-${module}`} className="mb-5 h-36 rounded-2xl">
       <div className="absolute inset-0 bg-navy-950/60" />
       <div className="absolute inset-x-0 bottom-0 p-5 text-white">
         <h1 className="font-display text-xl font-extrabold">{`${mod.label}   ${module === "admin" ? "Executive overview" : "Dashboard"}`}</h1>

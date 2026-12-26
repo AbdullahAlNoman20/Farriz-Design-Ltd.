@@ -1,7 +1,7 @@
 // FILE: src/Pages/Login/Login.jsx — full-screen photo, centred glass sign-in card
 import { useEffect, useState } from 'react';
 import { useNavigate, useLocation, Navigate, Link } from 'react-router-dom';
-import { FiEye, FiEyeOff, FiLogIn, FiArrowLeft, FiChevronDown } from 'react-icons/fi';
+import { FiEye, FiEyeOff, FiLogIn, FiChevronDown } from 'react-icons/fi';
 import { useAuth } from '../../Components/hooks/useAuth';
 import { useToast } from '../../Components/hooks/useToast';
 import { validateLoginForm } from '../../Components/utils/validators';
@@ -31,8 +31,8 @@ export default function Login() {
   }
   return (
     <div className="relative min-h-screen bg-navy-950">
-      <div className="fixed inset-0"><Photo name="login" w={2000} blur="center" className="h-full w-full !bg-navy-900"><div className="absolute inset-0 bg-navy-950/55" /></Photo></div>
-      <Link to="/" className="absolute left-5 top-5 z-10 inline-flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-semibold text-white/90 transition-colors hover:bg-white/10"><FiArrowLeft /> Home</Link>
+      <div className="fixed inset-0"><Photo name="login" w={2000} className="h-full w-full !bg-navy-900"><div className="absolute inset-0 bg-navy-950/55" /></Photo></div>
+      <Link to="/" className="absolute left-5 top-5 z-10 inline-flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-semibold text-white/90 transition-colors hover:bg-white/10">Home</Link>
       <div className="relative z-10 flex min-h-screen items-center justify-center px-4 py-10">
         <div className="w-full max-w-md animate-fade-up rounded-3xl border border-white/30 bg-white/15 p-8 text-white shadow-2xl backdrop-blur-xl">
           <div className="mb-6 flex flex-col items-center gap-2 text-center">

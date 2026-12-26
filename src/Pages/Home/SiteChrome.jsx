@@ -1,11 +1,12 @@
 // FILE: src/Pages/Home/SiteChrome.jsx — parts shared by the public pages: header, footer, floating contact button, helpers
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { FiArrowUp, FiMail, FiMapPin, FiMenu, FiMessageCircle, FiPhone, FiPhoneCall, FiX, FiLogIn, FiArrowRight, FiGlobe } from 'react-icons/fi';
+import { FiMail, FiMapPin, FiMenu, FiMessageCircle, FiPhone, FiPhoneCall, FiX, FiLogIn, FiGlobe } from 'react-icons/fi';
 import { FaWhatsapp } from 'react-icons/fa';
 import { TECH_PARTNER } from '../../Components/constants/appConfig';
 import { PRODUCTS } from '../../Components/constants/products';
 import { useCompany } from '../../Components/hooks/useCompany';
+import { SoftBg } from '../../Components/Shared/Photo';
 
 export function useReveal() {
   const ref = useRef(null); const [on, setOn] = useState(false);
@@ -72,7 +73,7 @@ export function ContactFab() {
 export function BackToTop() {
   const [show, setShow] = useState(false);
   useEffect(() => { const f = () => setShow(window.scrollY > 400); f(); window.addEventListener('scroll', f, { passive: true }); return () => window.removeEventListener('scroll', f); }, []);
-  return <a href="#top" aria-label="Back to top" className={`fixed bottom-6 right-6 z-50 flex h-12 w-12 items-center justify-center rounded-full bg-navy-800 text-white shadow-xl transition-all duration-300 hover:-translate-y-1 hover:bg-navy-700 ${show ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-4 opacity-0'}`}><FiArrowUp size={20} /></a>;
+  return <a href="#top" aria-label="Back to top" className={`fixed bottom-6 right-6 z-50 flex h-12 w-12 items-center justify-center rounded-full bg-navy-800 text-[11px] font-bold text-white shadow-xl transition-all duration-300 hover:-translate-y-1 hover:bg-navy-700 ${show ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-4 opacity-0'}`}>Top</a>;
 }
 
 export function SiteFooter({ home = false }) {
@@ -81,11 +82,11 @@ export function SiteFooter({ home = false }) {
   const link = 'block py-1 text-sm text-ink-300 transition-colors hover:text-accent-300';
   return (
     <footer className="relative overflow-hidden bg-navy-950 text-ink-300">
-      <KnitPattern id="ft" opacity={0.035} />
+      <SoftBg name="hero" tone="bg-navy-950/90" />
       <div className="relative border-b border-navy-800 bg-gradient-to-r from-brand-800 to-brand-700">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-5 px-5 py-9">
           <div><h3 className="font-display text-2xl font-extrabold text-white">Have a style in mind?</h3><p className="mt-1 text-sm text-brand-100">Send us the tech pack or a reference. We reply with a costing and a sampling plan.</p></div>
-          <a href={`${base}#contact`} className="btn btn-accent px-7 py-3 text-base">Contact us <FiArrowRight /></a>
+          <a href={`${base}#contact`} className="btn btn-accent px-7 py-3 text-base">Contact us</a>
         </div>
       </div>
       <div className="relative mx-auto grid max-w-7xl gap-10 px-5 py-14 md:grid-cols-2 lg:grid-cols-12">
@@ -96,7 +97,7 @@ export function SiteFooter({ home = false }) {
           <p className="mt-3 max-w-sm text-sm leading-relaxed">A buying house for sweaters and other knitwear, with an office in the United States for buyers and an office in Bangladesh for technical work and factory follow-up.</p>
         </div>
         <div className="lg:col-span-2"><h4 className={col}>Company</h4>{NAV_LINKS.map(([l, id]) => <a key={id} href={`${base}#${id}`} className={link}>{l}</a>)}<Link to="/login" className={link}>Staff sign in</Link></div>
-        <div className="lg:col-span-3"><h4 className={col}>Products</h4>{PRODUCTS.slice(0, 8).map((p) => <Link key={p.slug} to={`/products/${p.slug}`} className={link}>{p.name}</Link>)}<a href={`${base}#products`} className="mt-1 block py-1 text-sm font-semibold text-accent-300 hover:underline">All {PRODUCTS.length} products →</a></div>
+        <div className="lg:col-span-3"><h4 className={col}>Products</h4>{PRODUCTS.slice(0, 8).map((p) => <Link key={p.slug} to={`/products/${p.slug}`} className={link}>{p.name}</Link>)}<a href={`${base}#products`} className="mt-1 block py-1 text-sm font-semibold text-accent-300 hover:underline">All {PRODUCTS.length} products</a></div>
         <div className="lg:col-span-3"><h4 className={col}>Contact</h4>
           <ul className="space-y-3 text-sm">
             {c.usOffice && <li className="flex gap-2.5"><FiMapPin className="mt-0.5 shrink-0 text-accent-300" /><span><b className="block text-white">US office</b>{c.usOffice}</span></li>}

@@ -1,7 +1,7 @@
 // FILE: src/Pages/modules/PrintOrderPack.jsx   /print-order/:id  every document of one order, one after another, ready to print
 import { useMemo } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import { FiArrowLeft, FiPrinter } from "react-icons/fi";
+import { FiPrinter } from "react-icons/fi";
 import {
   allFields,
   getEntity,
@@ -74,8 +74,7 @@ export default function PrintOrderPack() {
     <div className="mx-auto max-w-[210mm] p-4 print:p-0">
       <div className="no-print mb-4 flex items-center gap-2">
         <button className="btn btn-outline" onClick={() => navigate(-1)}>
-          <FiArrowLeft /> Back
-        </button>
+          Back</button>
         <button
           className="btn btn-primary ml-auto"
           onClick={() => window.print()}

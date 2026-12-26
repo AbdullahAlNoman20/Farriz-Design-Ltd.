@@ -1,7 +1,7 @@
 // FILE: src/Pages/modules/lib/OrderRoadmap.jsx — pipeline of one order: where it started, where it is now, what is waiting
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { FiArrowRight, FiCheck, FiClock, FiUser } from 'react-icons/fi';
+import { FiCheck, FiClock, FiUser } from 'react-icons/fi';
 import { can } from '../../../Components/constants/permissions';
 import { getEntity } from '../../../Components/constants/schema';
 import { useAuth } from '../../../Components/hooks/useAuth';
@@ -51,7 +51,7 @@ export default function OrderRoadmap({ order, data, base }) {
                   <div className="flex flex-wrap items-center gap-2"><b className="font-display text-sm text-navy-900">{s.label}</b><span className="pill pill-neutral">{roleLabel(s.owner)}</span></div>
                   {s.state === 'done' && <p className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-xs text-ink-700"><span className="flex items-center gap-1"><FiUser size={12} /> {s.by || 'Name not recorded'}</span><span>{s.at ? fmtDateTime(s.at) : 'Date not recorded'}</span>{s.tookMs !== null && <span className="rounded-full bg-white px-2 py-0.5 font-semibold text-brand-700">took {fmtSpan(s.tookMs)}</span>}</p>}
                   {s.state === 'ready' && !ev.cancelled && <div className="mt-1.5 flex flex-wrap items-center justify-between gap-2"><p className="text-xs text-ink-800">Waiting for <b>{roleLabel(s.owner)}</b>: {s.task}{s.waitMs !== null && <span className="ml-2 rounded-full bg-white px-2 py-0.5 font-semibold text-accent-700">waiting {fmtSpan(s.waitMs)}</span>}</p>
-                    {canDo(s.action) && <Link to={actionPath(s.action, base, order.id)} className="btn btn-accent btn-sm no-print">{s.action.mode === 'create' ? `Create ${getEntity(s.action.entity)?.label || ''}` : 'Open'} <FiArrowRight /></Link>}</div>}
+                    {canDo(s.action) && <Link to={actionPath(s.action, base, order.id)} className="btn btn-accent btn-sm no-print">{s.action.mode === 'create' ? `Create ${getEntity(s.action.entity)?.label || ''}` : 'Open'}</Link>}</div>}
                   {s.state === 'skipped' && <p className="mt-1.5 text-xs text-ink-600">Not recorded in the system. A later step of this order is already done.</p>}
                   {s.state === 'blocked' && <p className="mt-1.5 text-xs text-ink-600">{s.task}. Starts after: {s.blockedBy.join(', ')}.</p>}
                   {s.note && s.state !== 'blocked' && s.state !== 'skipped' && <p className="mt-1 text-[11px] text-ink-500">{s.note}</p>}

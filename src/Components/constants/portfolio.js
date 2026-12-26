@@ -7,6 +7,16 @@ export const PORTFOLIO = {
     text: 'Farriz Design Ltd. works between US buyers and Bangladeshi knitwear factories. We take a design brief through costing, sampling and approvals, place the order with a factory, follow production, and arrange the shipment.',
     cta1: 'Contact us', cta2: 'Staff sign in'
   },
+  orbit: [
+    { icon: 'GiTShirt', label: 'Tops and sweaters', text: 'Tank tops, tube tops, sweaters and cardigans.' },
+    { icon: 'GiTrousers', label: 'Pants', text: 'Wide-leg knit pants and matching bottoms for co-ord sets.' },
+    { icon: 'GiYarn', label: 'Yarn', text: 'Yarn quality, shade and lab-dip approval before knitting starts.' },
+    { icon: 'GiSewingMachine', label: 'Knitting and making', text: 'Knitting, linking and finishing at the factory, followed daily.' },
+    { icon: 'GiRolledCloth', label: 'Fabric', text: 'Rib, jersey, pointelle, bouclé and jacquard knits.' },
+    { icon: 'GiSewingNeedle', label: 'Samples', text: 'Fit, pre-production and top-of-production samples with the buyer’s comment recorded.' },
+    { icon: 'FiTriangle', label: 'Skirts', text: 'Mini, midi and maxi knit skirts.' },
+    { icon: 'FiMoon', label: 'Dresses', text: 'Maxi dresses, sleeveless or with sleeves.' }
+  ],
   highlights: [
     { icon: 'FiGlobe', title: 'Two offices', text: 'US buyer desk and Bangladesh merchandising' },
     { icon: 'FiLayers', title: 'Style to shipment', text: 'Tech pack, BOM, samples, TNA, shipping' },

@@ -721,7 +721,7 @@ export function SettingsPage() {
               ["toast", "Show pop-up messages"],
               [
                 "changeAlerts",
-                "Alert me when an order or a sheet is corrected (old value → new value)",
+                "Alert me when an order or a sheet is corrected (with the old and the new value)",
               ],
             ].map(([k, l]) => (
               <label

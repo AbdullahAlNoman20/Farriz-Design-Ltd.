@@ -2,7 +2,6 @@
 import { Fragment, useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import {
-  FiArrowLeft,
   FiEdit2,
   FiEye,
   FiPaperclip,
@@ -157,7 +156,7 @@ export default function OrderDocuments() {
               to={`/app/${module}/order-centre`}
               className="btn btn-outline"
             >
-              <FiArrowLeft /> All orders
+              All orders
             </Link>
             <Link
               to={`/app/${module}/orders/${id}`}
